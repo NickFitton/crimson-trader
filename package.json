@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "oxfmt --check",
+    "format": "oxfmt"
   },
   "dependencies": {
     "@tabler/icons-react": "^3.41.1",
@@ -27,6 +28,7 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.2.4",
+    "oxfmt": "^0.46.0",
     "tailwindcss": "^4",
     "typescript": "^5"
   }

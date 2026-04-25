@@ -1,0 +1,11 @@
+.OverlapGrid {
+  display: grid;
+  grid-template: "container";
+  place-items: center;
+  place-content: center;
+  overflow: hidden;
+}
+
+.OverlapGrid > * {
+  grid-area: container;
+}
