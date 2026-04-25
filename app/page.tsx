@@ -35,6 +35,7 @@ import {
   type TraderBuyOrder,
   type TraderSellOrder,
 } from "./data/packagedGoods";
+import { locationNodeEdges } from "./data/locationNodeEdge";
 import { locations, regionLabels, type Location, typeLabels } from "./locations";
 import styles from "./page.module.css";
 
@@ -56,6 +57,21 @@ const ROUTE_COLORS = [
   "#4338ca",
 ] as const;
 
+const locationById = new Map(locations.map((location) => [location.id, location]));
+
+const routeGraph = locationNodeEdges.reduce<Map<string, string[]>>((graph, [left, right]) => {
+  const leftNeighbors = graph.get(left) ?? [];
+  const rightNeighbors = graph.get(right) ?? [];
+
+  leftNeighbors.push(right);
+  rightNeighbors.push(left);
+
+  graph.set(left, leftNeighbors);
+  graph.set(right, rightNeighbors);
+
+  return graph;
+}, new Map<string, string[]>());
+
 type GoodsByLocation = Record<string, StoredGoods>;
 
 type BestRoute = {
@@ -67,6 +83,11 @@ type BestRoute = {
   sellPrice: number;
   profit: number;
   color: string;
+};
+
+type MapPoint = {
+  x: number;
+  y: number;
 };
 
 const createEmptyStoredGoods = (): StoredGoods => ({
@@ -165,6 +186,112 @@ const loadTradesFromStorage = (): GoodsByLocation => {
   }
 
   return next;
+};
+
+const findRouteNodePath = (startId: string, endId: string): string[] | null => {
+  if (startId === endId) {
+    return [startId];
+  }
+
+  const visited = new Set([startId]);
+  const queue: Array<{ current: string; path: string[] }> = [{ current: startId, path: [startId] }];
+
+  while (queue.length > 0) {
+    const next = queue.shift();
+    if (!next) {
+      continue;
+    }
+
+    const neighbors = routeGraph.get(next.current) ?? [];
+    for (const neighbor of neighbors) {
+      if (visited.has(neighbor)) {
+        continue;
+      }
+
+      const path = [...next.path, neighbor];
+      if (neighbor === endId) {
+        return path;
+      }
+
+      visited.add(neighbor);
+      queue.push({ current: neighbor, path });
+    }
+  }
+
+  return null;
+};
+
+const toLocationPoints = (path: string[]): MapPoint[] =>
+  path
+    .map((locationId) => locationById.get(locationId))
+    .filter((location): location is Location => Boolean(location))
+    .map((location) => ({
+      x: location.position[0],
+      y: location.position[1],
+    }));
+
+const getPolylineLength = (points: MapPoint[]): number => {
+  let total = 0;
+
+  for (let index = 1; index < points.length; index += 1) {
+    total += Math.hypot(points[index].x - points[index - 1].x, points[index].y - points[index - 1].y);
+  }
+
+  return total;
+};
+
+const getPointAlongPolyline = (points: MapPoint[], distance: number): MapPoint => {
+  if (points.length === 0) {
+    return { x: 0, y: 0 };
+  }
+
+  if (points.length === 1) {
+    return points[0];
+  }
+
+  let remaining = distance;
+
+  for (let index = 1; index < points.length; index += 1) {
+    const start = points[index - 1];
+    const end = points[index];
+    const segmentLength = Math.hypot(end.x - start.x, end.y - start.y);
+
+    if (remaining <= segmentLength) {
+      const ratio = segmentLength === 0 ? 0 : remaining / segmentLength;
+      return {
+        x: start.x + (end.x - start.x) * ratio,
+        y: start.y + (end.y - start.y) * ratio,
+      };
+    }
+
+    remaining -= segmentLength;
+  }
+
+  return points[points.length - 1];
+};
+
+const getDirectionAngleAtDistance = (points: MapPoint[], distance: number): number => {
+  if (points.length < 2) {
+    return 0;
+  }
+
+  let remaining = distance;
+
+  for (let index = 1; index < points.length; index += 1) {
+    const start = points[index - 1];
+    const end = points[index];
+    const segmentLength = Math.hypot(end.x - start.x, end.y - start.y);
+
+    if (remaining <= segmentLength) {
+      return Math.atan2(end.y - start.y, end.x - start.x);
+    }
+
+    remaining -= segmentLength;
+  }
+
+  const penultimate = points[points.length - 2];
+  const last = points[points.length - 1];
+  return Math.atan2(last.y - penultimate.y, last.x - penultimate.x);
 };
 
 const calculateBestRoutes = (allTrades: GoodsByLocation): BestRoute[] => {
@@ -304,7 +431,7 @@ export default function Home() {
             priority
             className="h-full w-full"
           />
-          {/* <TradeRouteOverlay routes={routes} /> */}
+          <TradeRouteOverlay routes={routes} />
           <div className="relative z-10 h-full w-full border border-black/20" onClick={logPosition}>
             {buttons}
           </div>
@@ -359,36 +486,46 @@ const TradeRouteOverlay = ({ routes }: { routes: BestRoute[] }) => {
         ))}
       </defs>
       {routes.map((route) => {
-        const [x1, y1] = route.buyFrom.position;
-        const [x2, y2] = route.sellTo.position;
-        const midX = (x1 + x2) / 2;
-        const midY = (y1 + y2) / 2;
-        const angle = Math.atan2(y2 - y1, x2 - x1);
-        const labelOffsetX = Math.cos(angle + Math.PI / 2) * 34;
-        const labelOffsetY = Math.sin(angle + Math.PI / 2) * 34;
-        const startLabelX = x1 + Math.cos(angle) * 42;
-        const startLabelY = y1 + Math.sin(angle) * 42;
-        const endLabelX = x2 - Math.cos(angle) * 42;
-        const endLabelY = y2 - Math.sin(angle) * 42;
+        const pathIds = findRouteNodePath(route.buyFrom.id, route.sellTo.id);
+        if (!pathIds) {
+          return null;
+        }
+
+        const points = toLocationPoints(pathIds);
+        if (points.length < 2) {
+          return null;
+        }
+
+        const totalLength = getPolylineLength(points);
+        const midPoint = getPointAlongPolyline(points, totalLength / 2);
+        const midAngle = getDirectionAngleAtDistance(points, totalLength / 2);
+        const labelOffsetX = Math.cos(midAngle + Math.PI / 2) * 34;
+        const labelOffsetY = Math.sin(midAngle + Math.PI / 2) * 34;
+        const startLabelPoint = getPointAlongPolyline(points, Math.min(52, totalLength * 0.18));
+        const endLabelPoint = getPointAlongPolyline(points, Math.max(totalLength - 52, totalLength * 0.82));
+        const pathValue = points
+          .map((point, index) => `${index === 0 ? "M" : "L"} ${point.x} ${point.y}`)
+          .join(" ");
+        const firstPoint = points[0];
+        const lastPoint = points[points.length - 1];
 
         return (
           <g key={route.good}>
-            <line
-              x1={x1}
-              y1={y1}
-              x2={x2}
-              y2={y2}
+            <path
+              d={pathValue}
               stroke={route.color}
               strokeWidth="10"
               strokeOpacity="0.7"
               strokeLinecap="round"
+              strokeLinejoin="round"
+              fill="none"
               markerEnd={`url(#route-arrow-${route.good})`}
             />
-            <circle cx={x1} cy={y1} r="12" fill={route.color} fillOpacity="0.95" />
-            <circle cx={x2} cy={y2} r="12" fill={route.color} fillOpacity="0.95" />
+            <circle cx={firstPoint.x} cy={firstPoint.y} r="12" fill={route.color} fillOpacity="0.95" />
+            <circle cx={lastPoint.x} cy={lastPoint.y} r="12" fill={route.color} fillOpacity="0.95" />
             <text
-              x={startLabelX}
-              y={startLabelY}
+              x={startLabelPoint.x}
+              y={startLabelPoint.y}
               textAnchor="middle"
               dominantBaseline="central"
               fill={route.color}
@@ -397,8 +534,8 @@ const TradeRouteOverlay = ({ routes }: { routes: BestRoute[] }) => {
               Buy
             </text>
             <text
-              x={endLabelX}
-              y={endLabelY}
+              x={endLabelPoint.x}
+              y={endLabelPoint.y}
               textAnchor="middle"
               dominantBaseline="central"
               fill={route.color}
@@ -407,8 +544,8 @@ const TradeRouteOverlay = ({ routes }: { routes: BestRoute[] }) => {
               Sell
             </text>
             <text
-              x={midX + labelOffsetX}
-              y={midY + labelOffsetY}
+              x={midPoint.x + labelOffsetX}
+              y={midPoint.y + labelOffsetY}
               textAnchor="middle"
               dominantBaseline="central"
               fill={route.color}
