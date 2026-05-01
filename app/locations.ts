@@ -36,6 +36,7 @@ const factionMap = {
   thorel: "House Thorel",
   silvermoon: "Silvermoon Trade Group",
   redwind: "Redwind Merchant Guild",
+  marni: "Marni",
   unknown: "Unknown"
 } as const;
 type Faction = keyof typeof factionMap;
@@ -122,15 +123,6 @@ export const locations: Location[] = [
     faction: "silvermoon",
     character: "Skaldar",
   },
-  // {
-  //   id: "10",
-  //   name: "Redwind Merchant Guild Trading Center",
-  //   position: [1646, 1865],
-  //   region: "delesyia",
-  //   type: "center",
-  //   faction: "redwind",
-  //   character: "Herbert",
-  // },
   {
     id: "11",
     name: "Mechaloop Ironcrawler Station",

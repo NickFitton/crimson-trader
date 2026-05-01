@@ -72,6 +72,12 @@ const routeGraph = locationNodeEdges.reduce<Map<string, string[]>>((graph, [left
   return graph;
 }, new Map<string, string[]>());
 
+const directedEdgeBitIndex = locationNodeEdges.reduce<Map<string, number>>((graph, [left, right], index) => {
+  graph.set(`${left}->${right}`, index * 2);
+  graph.set(`${right}->${left}`, index * 2 + 1);
+  return graph;
+}, new Map<string, number>());
+
 type GoodsByLocation = Record<string, StoredGoods>;
 
 type BestRoute = {
@@ -81,6 +87,7 @@ type BestRoute = {
   sellTo: Location;
   buyPrice: number;
   sellPrice: number;
+  availableQuantity: number;
   profit: number;
   color: string;
 };
@@ -88,6 +95,31 @@ type BestRoute = {
 type MapPoint = {
   x: number;
   y: number;
+};
+
+type BestRun = {
+  nodePath: string[];
+  plannedTrades: PlannedTrade[];
+  totalProfit: number;
+  start: Location;
+  end: Location;
+};
+
+type PlannedTrade = {
+  route: BestRoute;
+  units: number;
+  slots: number;
+  buyStepIndex: number;
+  sellStepIndex: number;
+  profit: number;
+};
+
+type BestRunStep = {
+  index: number;
+  location: Location;
+  nextLocation: Location | null;
+  buys: PlannedTrade[];
+  sells: PlannedTrade[];
 };
 
 const createEmptyStoredGoods = (): StoredGoods => ({
@@ -302,6 +334,7 @@ const calculateBestRoutes = (allTrades: GoodsByLocation): BestRoute[] => {
         | {
             location: Location;
             price: number;
+            quantity: number;
           }
         | undefined;
 
@@ -326,6 +359,7 @@ const calculateBestRoutes = (allTrades: GoodsByLocation): BestRoute[] => {
             bestBuy = {
               location,
               price: sellOrder.price,
+              quantity: sellOrder.quantity,
             };
           }
         }
@@ -360,6 +394,7 @@ const calculateBestRoutes = (allTrades: GoodsByLocation): BestRoute[] => {
         sellTo: bestSell.location,
         buyPrice: bestBuy.price,
         sellPrice: bestSell.price,
+        availableQuantity: bestBuy.quantity,
         profit,
         color: ROUTE_COLORS[index % ROUTE_COLORS.length],
       });
@@ -367,6 +402,298 @@ const calculateBestRoutes = (allTrades: GoodsByLocation): BestRoute[] => {
 
   return routes.sort((left, right) => right.profit - left.profit);
 };
+
+const WAGON_SLOT_COUNT = 12;
+const WAGON_SLOT_CAPACITY = 50;
+
+type TradeBatch = {
+  id: string;
+  route: BestRoute;
+  buyStepIndex: number;
+  sellStepIndex: number;
+  units: number;
+  profit: number;
+};
+
+type FlowEdge = {
+  to: number;
+  rev: number;
+  capacity: number;
+  cost: number;
+  batch?: TradeBatch;
+};
+
+const getTradeWindow = (
+  nodePath: string[],
+  buyLocationId: string,
+  sellLocationId: string,
+): { buyStepIndex: number; sellStepIndex: number } | null => {
+  let latestBuyIndex: number | null = null;
+
+  for (let index = 0; index < nodePath.length; index += 1) {
+    const locationId = nodePath[index];
+
+    if (locationId === buyLocationId) {
+      latestBuyIndex = index;
+    }
+
+    if (locationId === sellLocationId && latestBuyIndex !== null && latestBuyIndex < index) {
+      return {
+        buyStepIndex: latestBuyIndex,
+        sellStepIndex: index,
+      };
+    }
+  }
+
+  return null;
+};
+
+const buildTradeBatches = (nodePath: string[], routes: BestRoute[]): TradeBatch[] => {
+  const batches: TradeBatch[] = [];
+
+  for (const route of routes) {
+    const window = getTradeWindow(nodePath, route.buyFrom.id, route.sellTo.id);
+    if (!window) {
+      continue;
+    }
+
+    let remainingUnits = route.availableQuantity;
+    let batchIndex = 0;
+
+    while (remainingUnits > 0) {
+      const units = Math.min(WAGON_SLOT_CAPACITY, remainingUnits);
+      batches.push({
+        id: `${route.good}-${window.buyStepIndex}-${window.sellStepIndex}-${batchIndex}`,
+        route,
+        buyStepIndex: window.buyStepIndex,
+        sellStepIndex: window.sellStepIndex,
+        units,
+        profit: units * route.profit,
+      });
+
+      remainingUnits -= units;
+      batchIndex += 1;
+    }
+  }
+
+  return batches;
+};
+
+const addFlowEdge = (graph: FlowEdge[][], from: number, to: number, capacity: number, cost: number, batch?: TradeBatch) => {
+  const forward: FlowEdge = {
+    to,
+    rev: graph[to].length,
+    capacity,
+    cost,
+    batch,
+  };
+  const backward: FlowEdge = {
+    to: from,
+    rev: graph[from].length,
+    capacity: 0,
+    cost: -cost,
+  };
+
+  graph[from].push(forward);
+  graph[to].push(backward);
+};
+
+const planTradesForNodePath = (nodePath: string[], routes: BestRoute[]): Omit<BestRun, "nodePath" | "start" | "end"> => {
+  if (nodePath.length < 2) {
+    return { plannedTrades: [], totalProfit: 0 };
+  }
+
+  const batches = buildTradeBatches(nodePath, routes);
+  const nodeCount = nodePath.length;
+  const graph: FlowEdge[][] = Array.from({ length: nodeCount }, () => []);
+
+  for (let index = 0; index < nodeCount - 1; index += 1) {
+    addFlowEdge(graph, index, index + 1, WAGON_SLOT_COUNT, 0);
+  }
+
+  for (const batch of batches) {
+    addFlowEdge(graph, batch.buyStepIndex, batch.sellStepIndex, 1, -batch.profit, batch);
+  }
+
+  let totalProfit = 0;
+
+  for (let flow = 0; flow < WAGON_SLOT_COUNT; flow += 1) {
+    const dist = Array(nodeCount).fill(Number.POSITIVE_INFINITY);
+    const inQueue = Array(nodeCount).fill(false);
+    const prevNode = Array(nodeCount).fill(-1);
+    const prevEdge = Array(nodeCount).fill(-1);
+    const queue: number[] = [0];
+
+    dist[0] = 0;
+    inQueue[0] = true;
+
+    while (queue.length > 0) {
+      const current = queue.shift()!;
+      inQueue[current] = false;
+
+      for (let edgeIndex = 0; edgeIndex < graph[current].length; edgeIndex += 1) {
+        const edge = graph[current][edgeIndex];
+        if (edge.capacity <= 0) {
+          continue;
+        }
+
+        const nextCost = dist[current] + edge.cost;
+        if (nextCost >= dist[edge.to]) {
+          continue;
+        }
+
+        dist[edge.to] = nextCost;
+        prevNode[edge.to] = current;
+        prevEdge[edge.to] = edgeIndex;
+
+        if (!inQueue[edge.to]) {
+          queue.push(edge.to);
+          inQueue[edge.to] = true;
+        }
+      }
+    }
+
+    if (prevNode[nodeCount - 1] === -1 || dist[nodeCount - 1] >= 0) {
+      break;
+    }
+
+    totalProfit += -dist[nodeCount - 1];
+
+    let current = nodeCount - 1;
+    while (current !== 0) {
+      const from = prevNode[current];
+      const edge = graph[from][prevEdge[current]];
+      edge.capacity -= 1;
+      graph[current][edge.rev].capacity += 1;
+      current = from;
+    }
+  }
+
+  const selectedBatches = graph
+    .flatMap((edges) => edges)
+    .filter((edge) => edge.batch && edge.capacity === 0)
+    .map((edge) => edge.batch as TradeBatch);
+
+  const plannedTradeMap = new Map<string, PlannedTrade>();
+
+  for (const batch of selectedBatches) {
+    const existing = plannedTradeMap.get(batch.route.good);
+    if (existing) {
+      existing.units += batch.units;
+      existing.slots += 1;
+      existing.profit += batch.profit;
+      continue;
+    }
+
+    plannedTradeMap.set(batch.route.good, {
+      route: batch.route,
+      units: batch.units,
+      slots: 1,
+      buyStepIndex: batch.buyStepIndex,
+      sellStepIndex: batch.sellStepIndex,
+      profit: batch.profit,
+    });
+  }
+
+  const plannedTrades = [...plannedTradeMap.values()].sort((left, right) => {
+    if (left.buyStepIndex !== right.buyStepIndex) {
+      return left.buyStepIndex - right.buyStepIndex;
+    }
+
+    return left.sellStepIndex - right.sellStepIndex;
+  });
+
+  return {
+    plannedTrades,
+    totalProfit,
+  };
+};
+
+const calculateBestRun = (routes: BestRoute[]): BestRun | null => {
+  const graphNodes = [...routeGraph.keys()];
+  if (routes.length === 0 || graphNodes.length === 0) {
+    return null;
+  }
+
+  let bestRun: BestRun | null = null;
+
+  const considerPath = (nodePath: string[]) => {
+    const start = locationById.get(nodePath[0]);
+    const end = locationById.get(nodePath[nodePath.length - 1]);
+
+    if (!start || !end) {
+      return;
+    }
+
+    const scored = planTradesForNodePath(nodePath, routes);
+    if (scored.totalProfit <= 0) {
+      return;
+    }
+
+    const candidate: BestRun = {
+      nodePath: [...nodePath],
+      plannedTrades: scored.plannedTrades,
+      totalProfit: scored.totalProfit,
+      start,
+      end,
+    };
+
+    if (
+      !bestRun ||
+      candidate.totalProfit > bestRun.totalProfit ||
+      (candidate.totalProfit === bestRun.totalProfit && candidate.plannedTrades.length > bestRun.plannedTrades.length) ||
+      (candidate.totalProfit === bestRun.totalProfit &&
+        candidate.plannedTrades.length === bestRun.plannedTrades.length &&
+        candidate.nodePath.length < bestRun.nodePath.length)
+    ) {
+      bestRun = candidate;
+    }
+  };
+
+  const search = (currentId: string, nodePath: string[], usedMask: number) => {
+    considerPath(nodePath);
+
+    for (const neighborId of routeGraph.get(currentId) ?? []) {
+      const bit = directedEdgeBitIndex.get(`${currentId}->${neighborId}`);
+      if (bit === undefined) {
+        continue;
+      }
+
+      if ((usedMask & (1 << bit)) !== 0) {
+        continue;
+      }
+
+      search(neighborId, [...nodePath, neighborId], usedMask | (1 << bit));
+    }
+  };
+
+  for (const startId of graphNodes) {
+    search(startId, [startId], 0);
+  }
+
+  return bestRun;
+};
+
+const buildBestRunSteps = (bestRun: BestRun): BestRunStep[] =>
+  bestRun.nodePath
+    .map((locationId, index) => {
+      const location = locationById.get(locationId);
+      if (!location) {
+        return null;
+      }
+
+      const nextLocationId = bestRun.nodePath[index + 1];
+      const nextLocation = nextLocationId ? locationById.get(nextLocationId) ?? null : null;
+
+      return {
+        index,
+        location,
+        nextLocation,
+        buys: bestRun.plannedTrades.filter((trade) => trade.buyStepIndex === index),
+        sells: bestRun.plannedTrades.filter((trade) => trade.sellStepIndex === index),
+      } satisfies BestRunStep;
+    })
+    .filter((step): step is BestRunStep => step !== null);
 
 export default function Home() {
   const [selectedLocation, setSelectedLocation] = useState<Location | null>(null);
@@ -377,6 +704,7 @@ export default function Home() {
   }, []);
 
   const routes = useMemo(() => calculateBestRoutes(allTrades), [allTrades]);
+  const bestRun = useMemo(() => calculateBestRun(routes), [routes]);
 
   const updateLocationTrades = (locationId: string, nextTrades: StoredGoods) => {
     saveStoredGoods(locationId, nextTrades);
@@ -431,7 +759,7 @@ export default function Home() {
             priority
             className="h-full w-full"
           />
-          <TradeRouteOverlay routes={routes} />
+          <TradeRouteOverlay bestRun={bestRun} />
           <div className="relative z-10 h-full w-full border border-black/20" onClick={logPosition}>
             {buttons}
           </div>
@@ -444,13 +772,16 @@ export default function Home() {
             goods={allTrades[selectedLocation.id] ?? createEmptyStoredGoods()}
             onChange={(nextGoods) => updateLocationTrades(selectedLocation.id, nextGoods)}
             onClear={() => setSelectedLocation(null)}
-            routeCount={routes.filter(
-              (route) =>
-                route.buyFrom.id === selectedLocation.id || route.sellTo.id === selectedLocation.id,
-            ).length}
+            routeCount={
+              bestRun?.plannedTrades.filter(
+                (trade) =>
+                  trade.route.buyFrom.id === selectedLocation.id ||
+                  trade.route.sellTo.id === selectedLocation.id,
+              ).length ?? 0
+            }
           />
         ) : (
-          <RouteSummarySidebar routes={routes} />
+          <RouteSummarySidebar bestRun={bestRun} />
         )}
       </Sidebar>
       <GoodsCatalog />
@@ -458,10 +789,29 @@ export default function Home() {
   );
 }
 
-const TradeRouteOverlay = ({ routes }: { routes: BestRoute[] }) => {
-  if (routes.length === 0) {
+const TradeRouteOverlay = ({ bestRun }: { bestRun: BestRun | null }) => {
+  if (!bestRun) {
     return null;
   }
+
+  const points = toLocationPoints(bestRun.nodePath);
+  if (points.length < 2) {
+    return null;
+  }
+
+  const totalLength = getPolylineLength(points);
+  const midPoint = getPointAlongPolyline(points, totalLength / 2);
+  const midAngle = getDirectionAngleAtDistance(points, totalLength / 2);
+  const labelOffsetX = Math.cos(midAngle + Math.PI / 2) * 36;
+  const labelOffsetY = Math.sin(midAngle + Math.PI / 2) * 36;
+  const startLabelPoint = getPointAlongPolyline(points, Math.min(60, totalLength * 0.12));
+  const endLabelPoint = getPointAlongPolyline(points, Math.max(totalLength - 60, totalLength * 0.88));
+  const pathValue = points
+    .map((point, index) => `${index === 0 ? "M" : "L"} ${point.x} ${point.y}`)
+    .join(" ");
+  const firstPoint = points[0];
+  const lastPoint = points[points.length - 1];
+  const overlayColor = "#9a3412";
 
   return (
     <svg
@@ -470,92 +820,68 @@ const TradeRouteOverlay = ({ routes }: { routes: BestRoute[] }) => {
       aria-hidden="true"
     >
       <defs>
-        {routes.map((route) => (
-          <marker
-            key={`marker-${route.good}`}
-            id={`route-arrow-${route.good}`}
-            viewBox="0 0 10 10"
-            refX="9"
-            refY="5"
-            markerWidth="5"
-            markerHeight="5"
-            orient="auto-start-reverse"
-          >
-            <path d="M 0 0 L 10 5 L 0 10 z" fill={route.color} />
-          </marker>
-        ))}
+        <marker
+          id="best-run-arrow"
+          viewBox="0 0 10 10"
+          refX="9"
+          refY="5"
+          markerWidth="5"
+          markerHeight="5"
+          orient="auto-start-reverse"
+        >
+          <path d="M 0 0 L 10 5 L 0 10 z" fill={overlayColor} />
+        </marker>
       </defs>
-      {routes.map((route) => {
-        const pathIds = findRouteNodePath(route.buyFrom.id, route.sellTo.id);
-        if (!pathIds) {
-          return null;
-        }
-
-        const points = toLocationPoints(pathIds);
-        if (points.length < 2) {
-          return null;
-        }
-
-        const totalLength = getPolylineLength(points);
-        const midPoint = getPointAlongPolyline(points, totalLength / 2);
-        const midAngle = getDirectionAngleAtDistance(points, totalLength / 2);
-        const labelOffsetX = Math.cos(midAngle + Math.PI / 2) * 34;
-        const labelOffsetY = Math.sin(midAngle + Math.PI / 2) * 34;
-        const startLabelPoint = getPointAlongPolyline(points, Math.min(52, totalLength * 0.18));
-        const endLabelPoint = getPointAlongPolyline(points, Math.max(totalLength - 52, totalLength * 0.82));
-        const pathValue = points
-          .map((point, index) => `${index === 0 ? "M" : "L"} ${point.x} ${point.y}`)
-          .join(" ");
-        const firstPoint = points[0];
-        const lastPoint = points[points.length - 1];
-
-        return (
-          <g key={route.good}>
-            <path
-              d={pathValue}
-              stroke={route.color}
-              strokeWidth="10"
-              strokeOpacity="0.7"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              fill="none"
-              markerEnd={`url(#route-arrow-${route.good})`}
-            />
-            <circle cx={firstPoint.x} cy={firstPoint.y} r="12" fill={route.color} fillOpacity="0.95" />
-            <circle cx={lastPoint.x} cy={lastPoint.y} r="12" fill={route.color} fillOpacity="0.95" />
-            <text
-              x={startLabelPoint.x}
-              y={startLabelPoint.y}
-              textAnchor="middle"
-              dominantBaseline="central"
-              fill={route.color}
-              className="font-sans text-[24px] font-semibold"
-            >
-              Buy
-            </text>
-            <text
-              x={endLabelPoint.x}
-              y={endLabelPoint.y}
-              textAnchor="middle"
-              dominantBaseline="central"
-              fill={route.color}
-              className="font-sans text-[24px] font-semibold"
-            >
-              Sell
-            </text>
-            <text
-              x={midPoint.x + labelOffsetX}
-              y={midPoint.y + labelOffsetY}
-              textAnchor="middle"
-              dominantBaseline="central"
-              fill={route.color}
-              className="font-sans text-[42px] font-semibold"
-            >
-              {route.goodName}
-            </text>
-          </g>
-        );
-      })}
+      <path
+        d={pathValue}
+        stroke={overlayColor}
+        strokeWidth="12"
+        strokeOpacity="0.82"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        fill="none"
+        markerEnd="url(#best-run-arrow)"
+      />
+      {points.map((point, index) => (
+        <circle
+          key={`${point.x}-${point.y}-${index}`}
+          cx={point.x}
+          cy={point.y}
+          r={index === 0 || index === points.length - 1 ? 13 : 8}
+          fill={overlayColor}
+          fillOpacity={index === 0 || index === points.length - 1 ? "0.95" : "0.55"}
+        />
+      ))}
+      <text
+        x={startLabelPoint.x}
+        y={startLabelPoint.y}
+        textAnchor="middle"
+        dominantBaseline="central"
+        fill={overlayColor}
+        className="font-sans text-[24px] font-semibold"
+      >
+        Start
+      </text>
+      <text
+        x={endLabelPoint.x}
+        y={endLabelPoint.y}
+        textAnchor="middle"
+        dominantBaseline="central"
+        fill={overlayColor}
+        className="font-sans text-[24px] font-semibold"
+      >
+        End
+      </text>
+      <text
+        x={midPoint.x + labelOffsetX}
+        y={midPoint.y + labelOffsetY}
+        textAnchor="middle"
+        dominantBaseline="central"
+        fill={overlayColor}
+        className="font-sans text-[38px] font-semibold"
+      >
+        Best Run
+      </text>
     </svg>
   );
 };
@@ -616,7 +942,9 @@ const SelectedLocationSidebarItems = ({
           {regionLabels[location.region]} · {typeLabels[location.type]}
         </span>
         <span className="text-sm text-muted-foreground">{traderSummary}</span>
-        <span className="text-sm text-muted-foreground">{routeCount} route lines touch this trader</span>
+        <span className="text-sm text-muted-foreground">
+          {routeCount} planned trade{routeCount === 1 ? "" : "s"} use this trader on the best run
+        </span>
       </SidebarHeader>
       <SidebarSeparator />
       <SidebarContent>
@@ -668,25 +996,42 @@ const SelectedLocationSidebarItems = ({
   );
 };
 
-const RouteSummarySidebar = ({ routes }: { routes: BestRoute[] }) => {
+const RouteSummarySidebar = ({ bestRun }: { bestRun: BestRun | null }) => {
+  if (!bestRun) {
+    return (
+      <>
+        <SidebarHeader className="gap-2">
+          <span className="text-base font-semibold">Best Run</span>
+          <span className="text-sm text-muted-foreground">
+            Add buying and selling data to connected locations to generate a profitable route.
+          </span>
+        </SidebarHeader>
+      </>
+    );
+  }
+
   return (
     <>
       <SidebarHeader className="gap-2">
-        <span className="text-base font-semibold">Trade Routes</span>
+        <span className="text-base font-semibold">Best Run</span>
         <span className="text-sm text-muted-foreground">
-          Click a tradepost marker to edit what that trader buys and sells.
+          A single traversable route that captures the highest total profit from your current data.
         </span>
         <span className="inline-flex items-center gap-2 text-sm text-muted-foreground">
           <IconRoute className="size-4" />
-          {routes.length} profitable route{routes.length === 1 ? "" : "s"} currently visible on the map
+          {bestRun.start.name} to {bestRun.end.name} · {bestRun.totalProfit} total profit
+        </span>
+        <span className="text-sm text-muted-foreground">
+          {bestRun.plannedTrades.length} cargo move{bestRun.plannedTrades.length === 1 ? "" : "s"} across{" "}
+          {bestRun.nodePath.length} stops · {WAGON_SLOT_COUNT} slots max
         </span>
       </SidebarHeader>
       <SidebarSeparator />
       <SidebarContent>
         <SidebarGroup>
-          <SidebarGroupLabel>Best Routes By Good</SidebarGroupLabel>
+          <SidebarGroupLabel>Route Walkthrough</SidebarGroupLabel>
           <SidebarGroupContent>
-            <BestRoutesTable routes={routes} />
+            <BestRunItinerary bestRun={bestRun} />
           </SidebarGroupContent>
         </SidebarGroup>
       </SidebarContent>
@@ -694,55 +1039,58 @@ const RouteSummarySidebar = ({ routes }: { routes: BestRoute[] }) => {
   );
 };
 
-const BestRoutesTable = ({ routes }: { routes: BestRoute[] }) => {
-  if (routes.length === 0) {
+const BestRunItinerary = ({ bestRun }: { bestRun: BestRun }) => {
+  const steps = buildBestRunSteps(bestRun);
+
+  if (bestRun.plannedTrades.length === 0) {
     return (
       <div className="px-4 py-3 text-sm text-muted-foreground">
-        No profitable routes yet. Add buying and selling data to locations to populate the map and
-        this summary.
+        No profitable trades fit on the current best run yet.
       </div>
     );
   }
 
   return (
-    <Table>
-      <TableCaption>
-        Each route connects the cheapest known source to the highest-paying buyer for that good.
-      </TableCaption>
-      <TableHeader>
-        <TableRow>
-          <TableHead>Good</TableHead>
-          <TableHead>Buy</TableHead>
-          <TableHead>Sell</TableHead>
-          <TableHead className="text-right">Profit</TableHead>
-        </TableRow>
-      </TableHeader>
-      <TableBody>
-        {routes.map((route) => (
-          <TableRow key={route.good}>
-            <TableCell>
-              <div className="flex items-center gap-2">
-                <span
-                  className="inline-block size-2.5 shrink-0"
-                  style={{ backgroundColor: route.color }}
-                  aria-hidden="true"
-                />
-                <span>{route.goodName}</span>
+    <div className="space-y-3 px-3 py-2">
+      {steps.map((step) => (
+        <div key={`${step.location.id}-${step.index}`} className="border border-border bg-background/70 p-3">
+          <div className="flex items-center justify-between gap-3">
+            <div className="font-medium">
+              Step {step.index + 1}: {step.index === 0 ? "Start at" : "Arrive at"} {step.location.name}
+            </div>
+            <div className="text-xs text-muted-foreground">{regionLabels[step.location.region]}</div>
+          </div>
+
+          <div className="mt-2 space-y-1 text-sm text-muted-foreground">
+            {step.buys.length === 0 && step.sells.length === 0 ? (
+              <div>Pass through this stop without trading.</div>
+            ) : null}
+
+            {step.buys.map((route) => (
+              <div key={`buy-${route.route.good}`}>
+                Buy {route.units} {route.route.goodName} at {route.route.buyPrice} from{" "}
+                {route.route.buyFrom.name} using {route.slots} slot{route.slots === 1 ? "" : "s"}.
               </div>
-            </TableCell>
-            <TableCell>
-              <div>{route.buyFrom.name}</div>
-              <div className="text-muted-foreground">{route.buyPrice}</div>
-            </TableCell>
-            <TableCell>
-              <div>{route.sellTo.name}</div>
-              <div className="text-muted-foreground">{route.sellPrice}</div>
-            </TableCell>
-            <TableCell className="text-right font-medium">{route.profit}</TableCell>
-          </TableRow>
-        ))}
-      </TableBody>
-    </Table>
+            ))}
+
+            {step.sells.map((route) => (
+              <div key={`sell-${route.route.good}`}>
+                Sell {route.units} {route.route.goodName} at {route.route.sellPrice} to{" "}
+                {route.route.sellTo.name} for +{route.profit} profit.
+              </div>
+            ))}
+
+            {step.nextLocation ? (
+              <div className="pt-1 font-medium text-foreground">
+                Next destination: {step.nextLocation.name}
+              </div>
+            ) : (
+              <div className="pt-1 font-medium text-foreground">Route ends here.</div>
+            )}
+          </div>
+        </div>
+      ))}
+    </div>
   );
 };
 
