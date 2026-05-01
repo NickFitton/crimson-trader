@@ -78,6 +78,9 @@ const directedEdgeBitIndex = locationNodeEdges.reduce<Map<string, number>>((grap
   return graph;
 }, new Map<string, number>());
 
+const WAGON_HOME_LOCATION =
+  locations.find((location) => location.region === "hernand" && location.type === "center") ?? null;
+
 type GoodsByLocation = Record<string, StoredGoods>;
 
 type BestRoute = {
@@ -610,8 +613,7 @@ const planTradesForNodePath = (nodePath: string[], routes: BestRoute[]): Omit<Be
 };
 
 const calculateBestRun = (routes: BestRoute[]): BestRun | null => {
-  const graphNodes = [...routeGraph.keys()];
-  if (routes.length === 0 || graphNodes.length === 0) {
+  if (routes.length === 0 || !WAGON_HOME_LOCATION || !routeGraph.has(WAGON_HOME_LOCATION.id)) {
     return null;
   }
 
@@ -667,9 +669,7 @@ const calculateBestRun = (routes: BestRoute[]): BestRun | null => {
     }
   };
 
-  for (const startId of graphNodes) {
-    search(startId, [startId], 0);
-  }
+  search(WAGON_HOME_LOCATION.id, [WAGON_HOME_LOCATION.id], 0);
 
   return bestRun;
 };
@@ -1015,7 +1015,8 @@ const RouteSummarySidebar = ({ bestRun }: { bestRun: BestRun | null }) => {
       <SidebarHeader className="gap-2">
         <span className="text-base font-semibold">Best Run</span>
         <span className="text-sm text-muted-foreground">
-          A single traversable route that captures the highest total profit from your current data.
+          A single traversable route that starts from the Hernand trading center and captures the
+          highest total profit from your current data.
         </span>
         <span className="inline-flex items-center gap-2 text-sm text-muted-foreground">
           <IconRoute className="size-4" />
