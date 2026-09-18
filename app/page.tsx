@@ -14,6 +14,8 @@ import {
   SidebarGroupLabel,
   SidebarHeader,
   SidebarSeparator,
+  SidebarTrigger,
+  useSidebar,
 } from "@/components/ui/sidebar";
 import {
   Table,
@@ -36,7 +38,14 @@ import {
   type TraderSellOrder,
 } from "./data/packagedGoods";
 import { locationNodeEdges } from "./data/locationNodeEdge";
-import { locations, regionLabels, type Location, typeLabels } from "./locations";
+import { tradeDataSource, type CatalogTrader } from "./data/traderCatalog";
+import {
+  buildInitialTrades,
+  getStorageKey,
+  loadTradesFromStorage,
+  type GoodsByLocation,
+} from "./data/tradeStorage";
+import { factionMap, locations, regionLabels, type Location, typeLabels } from "./locations";
 import styles from "./page.module.css";
 
 const MAP_WIDTH = 2500;
@@ -72,16 +81,17 @@ const routeGraph = locationNodeEdges.reduce<Map<string, string[]>>((graph, [left
   return graph;
 }, new Map<string, string[]>());
 
-const directedEdgeBitIndex = locationNodeEdges.reduce<Map<string, number>>((graph, [left, right], index) => {
-  graph.set(`${left}->${right}`, index * 2);
-  graph.set(`${right}->${left}`, index * 2 + 1);
-  return graph;
-}, new Map<string, number>());
+const directedEdgeBitIndex = locationNodeEdges.reduce<Map<string, number>>(
+  (graph, [left, right], index) => {
+    graph.set(`${left}->${right}`, index * 2);
+    graph.set(`${right}->${left}`, index * 2 + 1);
+    return graph;
+  },
+  new Map<string, number>(),
+);
 
 const WAGON_HOME_LOCATION =
   locations.find((location) => location.region === "hernand" && location.type === "center") ?? null;
-
-type GoodsByLocation = Record<string, StoredGoods>;
 
 type BestRoute = {
   good: GoodsKey;
@@ -130,49 +140,6 @@ const createEmptyStoredGoods = (): StoredGoods => ({
   selling: [],
 });
 
-const getStorageKey = (locationId: string) => `trades:${locationId}`;
-
-const buildInitialTrades = (): GoodsByLocation =>
-  Object.fromEntries(locations.map((location) => [location.id, createEmptyStoredGoods()]));
-
-const parseStoredGoods = (value: string | null): StoredGoods => {
-  if (!value) {
-    return createEmptyStoredGoods();
-  }
-
-  try {
-    const parsed = JSON.parse(value) as unknown;
-
-    if (
-      typeof parsed === "object" &&
-      parsed !== null &&
-      "data" in parsed &&
-      typeof parsed.data === "object" &&
-      parsed.data !== null
-    ) {
-      const nested = parsed.data as Partial<StoredGoods>;
-
-      return {
-        buying: Array.isArray(nested.buying) ? nested.buying : [],
-        selling: Array.isArray(nested.selling) ? nested.selling : [],
-      };
-    }
-
-    if (typeof parsed !== "object" || parsed === null) {
-      return createEmptyStoredGoods();
-    }
-
-    const base = parsed as Partial<StoredGoods>;
-
-    return {
-      buying: Array.isArray(base.buying) ? base.buying : [],
-      selling: Array.isArray(base.selling) ? base.selling : [],
-    };
-  } catch {
-    return createEmptyStoredGoods();
-  }
-};
-
 const saveStoredGoods = (locationId: string, goods: StoredGoods) => {
   window.localStorage.setItem(
     getStorageKey(locationId),
@@ -184,7 +151,7 @@ const saveStoredGoods = (locationId: string, goods: StoredGoods) => {
 };
 
 const normalizeGoodInput = (value: string): string => {
-  const trimmed = value.trim();
+  const trimmed = value.trim().replace(/^Packaged\s+/i, "");
   if (!trimmed) {
     return "";
   }
@@ -211,16 +178,6 @@ const parseNumberInput = (value: string): number | null => {
 
   const parsed = Number(value);
   return Number.isFinite(parsed) ? parsed : null;
-};
-
-const loadTradesFromStorage = (): GoodsByLocation => {
-  const next = buildInitialTrades();
-
-  for (const location of locations) {
-    next[location.id] = parseStoredGoods(window.localStorage.getItem(getStorageKey(location.id)));
-  }
-
-  return next;
 };
 
 const findRouteNodePath = (startId: string, endId: string): string[] | null => {
@@ -259,7 +216,9 @@ const findRouteNodePath = (startId: string, endId: string): string[] | null => {
 const toLocationPoints = (path: string[]): MapPoint[] =>
   path
     .map((locationId) => locationById.get(locationId))
-    .filter((location): location is Location => Boolean(location))
+    .filter((location): location is Location & { position: [number, number] } =>
+      Boolean(location?.position),
+    )
     .map((location) => ({
       x: location.position[0],
       y: location.position[1],
@@ -269,7 +228,10 @@ const getPolylineLength = (points: MapPoint[]): number => {
   let total = 0;
 
   for (let index = 1; index < points.length; index += 1) {
-    total += Math.hypot(points[index].x - points[index - 1].x, points[index].y - points[index - 1].y);
+    total += Math.hypot(
+      points[index].x - points[index - 1].x,
+      points[index].y - points[index - 1].y,
+    );
   }
 
   return total;
@@ -333,81 +295,81 @@ const calculateBestRoutes = (allTrades: GoodsByLocation): BestRoute[] => {
   const routes: BestRoute[] = [];
 
   packagedGoods.forEach((good, index) => {
-      let bestBuy:
-        | {
-            location: Location;
-            price: number;
-            quantity: number;
-          }
-        | undefined;
-
-      let bestSell:
-        | {
-            location: Location;
-            price: number;
-          }
-        | undefined;
-
-      for (const location of locations) {
-        const locationTrades = allTrades[location.id] ?? createEmptyStoredGoods();
-
-        for (const sellOrder of locationTrades.selling) {
-          if (
-            asGoodsKey(sellOrder.good) === good.value &&
-            sellOrder.price !== null &&
-            sellOrder.quantity !== null &&
-            sellOrder.quantity > 0 &&
-            (!bestBuy || sellOrder.price < bestBuy.price)
-          ) {
-            bestBuy = {
-              location,
-              price: sellOrder.price,
-              quantity: sellOrder.quantity,
-            };
-          }
+    let bestBuy:
+      | {
+          location: Location;
+          price: number;
+          quantity: number;
         }
+      | undefined;
 
-        for (const buyOrder of locationTrades.buying) {
-          if (
-            asGoodsKey(buyOrder.good) === good.value &&
-            buyOrder.price !== null &&
-            (!bestSell || buyOrder.price > bestSell.price)
-          ) {
-            bestSell = {
-              location,
-              price: buyOrder.price,
-            };
-          }
+    let bestSell:
+      | {
+          location: Location;
+          price: number;
+        }
+      | undefined;
+
+    for (const location of locations) {
+      if (!routeGraph.has(location.id)) continue;
+      const locationTrades = allTrades[location.id] ?? createEmptyStoredGoods();
+
+      for (const sellOrder of locationTrades.selling) {
+        if (
+          asGoodsKey(sellOrder.good) === good.value &&
+          sellOrder.price !== null &&
+          sellOrder.quantity !== null &&
+          sellOrder.quantity > 0 &&
+          (!bestBuy || sellOrder.price < bestBuy.price)
+        ) {
+          bestBuy = {
+            location,
+            price: sellOrder.price,
+            quantity: sellOrder.quantity,
+          };
         }
       }
 
-      if (!bestBuy || !bestSell || bestBuy.location.id === bestSell.location.id) {
-        return null;
+      for (const buyOrder of locationTrades.buying) {
+        if (
+          asGoodsKey(buyOrder.good) === good.value &&
+          buyOrder.price !== null &&
+          (!bestSell || buyOrder.price > bestSell.price)
+        ) {
+          bestSell = {
+            location,
+            price: buyOrder.price,
+          };
+        }
       }
+    }
 
-      const profit = bestSell.price - bestBuy.price;
-      if (profit <= 0) {
-        return;
-      }
+    if (!bestBuy || !bestSell || bestBuy.location.id === bestSell.location.id) {
+      return null;
+    }
 
-      routes.push({
-        good: good.value,
-        goodName: good.name,
-        buyFrom: bestBuy.location,
-        sellTo: bestSell.location,
-        buyPrice: bestBuy.price,
-        sellPrice: bestSell.price,
-        availableQuantity: bestBuy.quantity,
-        profit,
-        color: ROUTE_COLORS[index % ROUTE_COLORS.length],
-      });
+    const profit = bestSell.price - bestBuy.price;
+    if (profit <= 0) {
+      return;
+    }
+
+    routes.push({
+      good: good.value,
+      goodName: good.name,
+      buyFrom: bestBuy.location,
+      sellTo: bestSell.location,
+      buyPrice: bestBuy.price,
+      sellPrice: bestSell.price,
+      availableQuantity: bestBuy.quantity,
+      profit,
+      color: ROUTE_COLORS[index % ROUTE_COLORS.length],
     });
+  });
 
   return routes.sort((left, right) => right.profit - left.profit);
 };
 
 const WAGON_SLOT_COUNT = 12;
-const WAGON_SLOT_CAPACITY = 50;
 
 type TradeBatch = {
   id: string;
@@ -462,9 +424,10 @@ const buildTradeBatches = (nodePath: string[], routes: BestRoute[]): TradeBatch[
 
     let remainingUnits = route.availableQuantity;
     let batchIndex = 0;
+    const capacity = packagedGoods.find((good) => good.value === route.good)!.stackSize;
 
     while (remainingUnits > 0) {
-      const units = Math.min(WAGON_SLOT_CAPACITY, remainingUnits);
+      const units = Math.min(capacity, remainingUnits);
       batches.push({
         id: `${route.good}-${window.buyStepIndex}-${window.sellStepIndex}-${batchIndex}`,
         route,
@@ -482,7 +445,14 @@ const buildTradeBatches = (nodePath: string[], routes: BestRoute[]): TradeBatch[
   return batches;
 };
 
-const addFlowEdge = (graph: FlowEdge[][], from: number, to: number, capacity: number, cost: number, batch?: TradeBatch) => {
+const addFlowEdge = (
+  graph: FlowEdge[][],
+  from: number,
+  to: number,
+  capacity: number,
+  cost: number,
+  batch?: TradeBatch,
+) => {
   const forward: FlowEdge = {
     to,
     rev: graph[to].length,
@@ -501,7 +471,10 @@ const addFlowEdge = (graph: FlowEdge[][], from: number, to: number, capacity: nu
   graph[to].push(backward);
 };
 
-const planTradesForNodePath = (nodePath: string[], routes: BestRoute[]): Omit<BestRun, "nodePath" | "start" | "end"> => {
+const planTradesForNodePath = (
+  nodePath: string[],
+  routes: BestRoute[],
+): Omit<BestRun, "nodePath" | "start" | "end"> => {
   if (nodePath.length < 2) {
     return { plannedTrades: [], totalProfit: 0 };
   }
@@ -643,7 +616,8 @@ const calculateBestRun = (routes: BestRoute[]): BestRun | null => {
     if (
       !bestRun ||
       candidate.totalProfit > bestRun.totalProfit ||
-      (candidate.totalProfit === bestRun.totalProfit && candidate.plannedTrades.length > bestRun.plannedTrades.length) ||
+      (candidate.totalProfit === bestRun.totalProfit &&
+        candidate.plannedTrades.length > bestRun.plannedTrades.length) ||
       (candidate.totalProfit === bestRun.totalProfit &&
         candidate.plannedTrades.length === bestRun.plannedTrades.length &&
         candidate.nodePath.length < bestRun.nodePath.length)
@@ -683,7 +657,7 @@ const buildBestRunSteps = (bestRun: BestRun): BestRunStep[] =>
       }
 
       const nextLocationId = bestRun.nodePath[index + 1];
-      const nextLocation = nextLocationId ? locationById.get(nextLocationId) ?? null : null;
+      const nextLocation = nextLocationId ? (locationById.get(nextLocationId) ?? null) : null;
 
       return {
         index,
@@ -696,15 +670,21 @@ const buildBestRunSteps = (bestRun: BestRun): BestRunStep[] =>
     .filter((step): step is BestRunStep => step !== null);
 
 export default function Home() {
+  const { isMobile, setOpenMobile } = useSidebar();
   const [selectedLocation, setSelectedLocation] = useState<Location | null>(null);
-  const [allTrades, setAllTrades] = useState<GoodsByLocation>(buildInitialTrades);
+  const [allTrades, setAllTrades] = useState<GoodsByLocation>(() => buildInitialTrades(locations));
 
   useEffect(() => {
-    setAllTrades(loadTradesFromStorage());
+    setAllTrades(loadTradesFromStorage(locations, window.localStorage));
   }, []);
 
   const routes = useMemo(() => calculateBestRoutes(allTrades), [allTrades]);
   const bestRun = useMemo(() => calculateBestRun(routes), [routes]);
+
+  const selectLocation = (location: Location) => {
+    setSelectedLocation(location);
+    if (isMobile) setOpenMobile(true);
+  };
 
   const updateLocationTrades = (locationId: string, nextTrades: StoredGoods) => {
     saveStoredGoods(locationId, nextTrades);
@@ -715,6 +695,7 @@ export default function Home() {
   };
 
   const buttons = locations.map((location) => {
+    if (!location.position) return null;
     const [x, y] = location.position;
     const relativeX = (x / MAP_WIDTH) * 100;
     const relativeY = (y / MAP_HEIGHT) * 100;
@@ -729,11 +710,19 @@ export default function Home() {
           }}
           asChild
         >
-          <Button variant="outline" size="icon" onClick={() => setSelectedLocation(location)}>
+          <Button
+            variant="outline"
+            size="icon"
+            aria-label={`Select ${location.name}${location.character ? ` · ${location.character}` : ""}`}
+            onClick={() => selectLocation(location)}
+          >
             <IconMapPin />
           </Button>
         </TooltipTrigger>
-        <TooltipContent>{location.name}</TooltipContent>
+        <TooltipContent>
+          {location.name}
+          {location.character ? ` · ${location.character}` : ""}
+        </TooltipContent>
       </Tooltip>
     );
   });
@@ -745,6 +734,10 @@ export default function Home() {
 
   return (
     <>
+      <SidebarTrigger
+        aria-label="Open trader directory"
+        className="fixed right-3 top-3 z-30 bg-background md:hidden"
+      />
       <div className="min-h-screen min-w-screen max-h-screen max-w-screen overflow-hidden bg-[radial-gradient(circle_at_top,#f3eee4_0%,#ddd8ca_46%,#c4cec8_100%)]">
         <div
           className={
@@ -766,6 +759,8 @@ export default function Home() {
         </div>
       </div>
       <Sidebar side="right" variant="floating">
+        <TraderDirectory selectedId={selectedLocation?.id} onSelect={selectLocation} />
+        <SidebarSeparator />
         {selectedLocation ? (
           <SelectedLocationSidebarItems
             location={selectedLocation}
@@ -805,7 +800,10 @@ const TradeRouteOverlay = ({ bestRun }: { bestRun: BestRun | null }) => {
   const labelOffsetX = Math.cos(midAngle + Math.PI / 2) * 36;
   const labelOffsetY = Math.sin(midAngle + Math.PI / 2) * 36;
   const startLabelPoint = getPointAlongPolyline(points, Math.min(60, totalLength * 0.12));
-  const endLabelPoint = getPointAlongPolyline(points, Math.max(totalLength - 60, totalLength * 0.88));
+  const endLabelPoint = getPointAlongPolyline(
+    points,
+    Math.max(totalLength - 60, totalLength * 0.88),
+  );
   const pathValue = points
     .map((point, index) => `${index === 0 ? "M" : "L"} ${point.x} ${point.y}`)
     .join(" ");
@@ -886,6 +884,115 @@ const TradeRouteOverlay = ({ bestRun }: { bestRun: BestRun | null }) => {
   );
 };
 
+const TraderDirectory = ({
+  selectedId,
+  onSelect,
+}: {
+  selectedId?: string;
+  onSelect: (location: Location) => void;
+}) => {
+  const [query, setQuery] = useState("");
+  const matches = locations.filter((location) => {
+    const goods = location.catalog?.inventory
+      .map((entry) => packagedGoods.find((good) => good.value === entry.good)?.name)
+      .join(" ");
+    return [
+      location.name,
+      location.character,
+      regionLabels[location.region],
+      location.catalog?.description,
+      location.catalog?.area,
+      factionMap[location.faction],
+      goods,
+    ]
+      .join(" ")
+      .toLowerCase()
+      .includes(query.trim().toLowerCase());
+  });
+
+  return (
+    <SidebarHeader className="gap-2">
+      <div className="text-base font-semibold">Traders & trade goods</div>
+      <Input
+        aria-label="Search traders and trade goods"
+        placeholder="Trader, place, faction or good"
+        value={query}
+        onChange={(event) => setQuery(event.target.value)}
+      />
+      <select
+        aria-label="Select trader"
+        className="h-9 w-full rounded-md border border-input bg-background px-2 text-sm"
+        value={matches.some((location) => location.id === selectedId) ? selectedId : ""}
+        onChange={(event) => {
+          const location = locationById.get(event.target.value);
+          if (location) onSelect(location);
+        }}
+      >
+        <option value="">Choose a trader ({matches.length})</option>
+        {matches.map((location) => (
+          <option key={location.id} value={location.id}>
+            {location.name}
+            {location.character && location.character !== "Trade Manager"
+              ? ` · ${location.character}`
+              : ""}
+          </option>
+        ))}
+      </select>
+      {matches.length === 0 ? (
+        <span className="text-sm text-muted-foreground">No matching traders.</span>
+      ) : null}
+      <span className="text-xs text-muted-foreground">
+        {locations.length} locations · {packagedGoods.length} goods · refreshed{" "}
+        {tradeDataSource.scrapedAt}
+      </span>
+    </SidebarHeader>
+  );
+};
+
+const SourceInventory = ({ trader }: { trader: CatalogTrader }) => (
+  <SidebarGroup>
+    <SidebarGroupLabel>Catalog inventory</SidebarGroupLabel>
+    <SidebarGroupContent>
+      <p className="px-2 pb-2 text-xs text-muted-foreground">
+        Reference prices in camp funds; restocks every {trader.restockDays} days. Confirm live
+        quotes and stock before planning. A dash means stock is unspecified. Buy prices must be
+        entered from your game.
+      </p>
+      <Table>
+        <TableHeader>
+          <TableRow>
+            <TableHead>Good</TableHead>
+            <TableHead>Price</TableHead>
+            <TableHead>Stock</TableHead>
+          </TableRow>
+        </TableHeader>
+        <TableBody>
+          {trader.inventory.map((entry, index) => {
+            const good = packagedGoods.find((good) => good.value === entry.good)!;
+            return (
+              <TableRow key={`${entry.good}-${index}`}>
+                <TableCell>
+                  <a
+                    href={good.sourceUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="underline underline-offset-2"
+                  >
+                    {good.name}
+                  </a>
+                  <div className="text-xs text-muted-foreground">{good.stackSize} per slot</div>
+                </TableCell>
+                <TableCell>{entry.price.toLocaleString("en-GB")}</TableCell>
+                <TableCell>{entry.quantity ?? "—"}</TableCell>
+              </TableRow>
+            );
+          })}
+        </TableBody>
+      </Table>
+    </SidebarGroupContent>
+  </SidebarGroup>
+);
+
 const SelectedLocationSidebarItems = ({
   location,
   goods,
@@ -900,7 +1007,9 @@ const SelectedLocationSidebarItems = ({
   routeCount: number;
 }) => {
   const traderSummary = useMemo(() => {
-    const validBuying = goods.buying.filter((entry) => entry.good.trim() && entry.price !== null).length;
+    const validBuying = goods.buying.filter(
+      (entry) => entry.good.trim() && entry.price !== null,
+    ).length;
     const validSelling = goods.selling.filter(
       (entry) => entry.good.trim() && entry.price !== null && entry.quantity !== null,
     ).length;
@@ -941,6 +1050,48 @@ const SelectedLocationSidebarItems = ({
         <span className="text-sm text-muted-foreground">
           {regionLabels[location.region]} · {typeLabels[location.type]}
         </span>
+        {location.character ? (
+          <span className="text-sm font-medium">
+            {location.character} · {factionMap[location.faction]}
+          </span>
+        ) : null}
+        {location.catalog ? (
+          <>
+            <p className="text-xs text-muted-foreground">{location.catalog.description}</p>
+            <a
+              href={location.catalog.sourceUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="text-xs underline underline-offset-2"
+            >
+              Source: gaming.tools
+              {location.catalog.gameVersion ? ` · v${location.catalog.gameVersion}` : ""}
+            </a>
+            {location.catalog.sourceUpdatedAt ? (
+              <span className="text-xs text-muted-foreground">
+                Source updated {location.catalog.sourceUpdatedAt}
+              </span>
+            ) : null}
+            {location.catalog.sourceLanguage === "ko" ? (
+              <span className="text-xs text-muted-foreground">
+                Location description translated from the Korean source; place names may differ in
+                game.
+              </span>
+            ) : null}
+          </>
+        ) : (
+          <span className="text-xs text-muted-foreground">
+            Existing map location; catalog data unavailable.
+          </span>
+        )}
+        {!location.position ? (
+          <span className="text-xs text-muted-foreground">Map coordinates unavailable.</span>
+        ) : null}
+        {!routeGraph.has(location.id) ? (
+          <span className="text-xs text-muted-foreground">
+            This trader has no mapped road connection and is excluded from route planning.
+          </span>
+        ) : null}
         <span className="text-sm text-muted-foreground">{traderSummary}</span>
         <span className="text-sm text-muted-foreground">
           {routeCount} planned trade{routeCount === 1 ? "" : "s"} use this trader on the best run
@@ -948,6 +1099,12 @@ const SelectedLocationSidebarItems = ({
       </SidebarHeader>
       <SidebarSeparator />
       <SidebarContent>
+        {location.catalog ? (
+          <>
+            <SourceInventory trader={location.catalog} />
+            <SidebarSeparator />
+          </>
+        ) : null}
         <SidebarGroup>
           <SidebarGroupLabel>Goods This Trader Buys From You</SidebarGroupLabel>
           <SidebarGroupContent>
@@ -1023,8 +1180,8 @@ const RouteSummarySidebar = ({ bestRun }: { bestRun: BestRun | null }) => {
           {bestRun.start.name} to {bestRun.end.name} · {bestRun.totalProfit} total profit
         </span>
         <span className="text-sm text-muted-foreground">
-          {bestRun.plannedTrades.length} cargo move{bestRun.plannedTrades.length === 1 ? "" : "s"} across{" "}
-          {bestRun.nodePath.length} stops · {WAGON_SLOT_COUNT} slots max
+          {bestRun.plannedTrades.length} cargo move{bestRun.plannedTrades.length === 1 ? "" : "s"}{" "}
+          across {bestRun.nodePath.length} stops · {WAGON_SLOT_COUNT} slots max
         </span>
       </SidebarHeader>
       <SidebarSeparator />
@@ -1054,12 +1211,18 @@ const BestRunItinerary = ({ bestRun }: { bestRun: BestRun }) => {
   return (
     <div className="space-y-3 px-3 py-2">
       {steps.map((step) => (
-        <div key={`${step.location.id}-${step.index}`} className="border border-border bg-background/70 p-3">
+        <div
+          key={`${step.location.id}-${step.index}`}
+          className="border border-border bg-background/70 p-3"
+        >
           <div className="flex items-center justify-between gap-3">
             <div className="font-medium">
-              Step {step.index + 1}: {step.index === 0 ? "Start at" : "Arrive at"} {step.location.name}
+              Step {step.index + 1}: {step.index === 0 ? "Start at" : "Arrive at"}{" "}
+              {step.location.name}
             </div>
-            <div className="text-xs text-muted-foreground">{regionLabels[step.location.region]}</div>
+            <div className="text-xs text-muted-foreground">
+              {regionLabels[step.location.region]}
+            </div>
           </div>
 
           <div className="mt-2 space-y-1 text-sm text-muted-foreground">
@@ -1109,7 +1272,9 @@ const BuyingGoodsTable = ({
   return (
     <div className="space-y-3">
       <Table>
-        <TableCaption>Buying is unlimited volume, so each row only needs a good and price.</TableCaption>
+        <TableCaption>
+          Buying is unlimited volume, so each row only needs a good and price.
+        </TableCaption>
         <TableHeader>
           <TableRow>
             <TableHead>Good</TableHead>

@@ -1,0 +1,6325 @@
+{
+  "source": "https://crimsondesert.gaming.tools",
+  "scrapedAt": "2026-09-18",
+  "gameVersion": "2.0.0",
+  "sourceUpdatedAt": "2026-08-25",
+  "traders": [
+    {
+      "sourceId": "ngm_unique_grundak_200090023",
+      "name": "Delesyia Trade Manager - Grond",
+      "description": "A trade manager of Mechaloop Station. The Goldleaf Merchant Guild has yet to secure a strong foothold in Delesyia, but it invested heavily to claim prime ground beside the station. Grond, one of the guild's most capable merchants, was dispatched to oversee this crucial location.",
+      "region": "delesyia",
+      "area": null,
+      "faction": "goldleaf",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/ngm_unique_grundak_200090023",
+      "inventory": [
+        {
+          "good": "pepper",
+          "price": 216,
+          "quantity": 150
+        },
+        {
+          "good": "wine",
+          "price": 264,
+          "quantity": 75
+        },
+        {
+          "good": "fish",
+          "price": 172,
+          "quantity": 100
+        },
+        {
+          "good": "nutritious-jerky",
+          "price": 204,
+          "quantity": 100
+        },
+        {
+          "good": "honey",
+          "price": 164,
+          "quantity": 100
+        },
+        {
+          "good": "lacquer",
+          "price": 372,
+          "quantity": null
+        },
+        {
+          "good": "sword",
+          "price": 384,
+          "quantity": null
+        },
+        {
+          "good": "jade",
+          "price": 456,
+          "quantity": null
+        },
+        {
+          "good": "tobacco",
+          "price": 288,
+          "quantity": null
+        },
+        {
+          "good": "ivory",
+          "price": 480,
+          "quantity": null
+        },
+        {
+          "good": "brimstone",
+          "price": 180,
+          "quantity": null
+        },
+        {
+          "good": "clothArmor",
+          "price": 190,
+          "quantity": null
+        },
+        {
+          "good": "silk",
+          "price": 348,
+          "quantity": null
+        },
+        {
+          "good": "wool",
+          "price": 156,
+          "quantity": null
+        },
+        {
+          "good": "pelt",
+          "price": 194,
+          "quantity": null
+        },
+        {
+          "good": "brimstone-crystal",
+          "price": 43200,
+          "quantity": null
+        },
+        {
+          "good": "resin",
+          "price": 28840,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "ngm_unique_zarkon_200090023",
+      "name": "Demeniss Trade Manager - Zargon",
+      "description": "A trade manager of the Golden Trading Post. With enormous sums changing hands through countless daily transactions, Zargon is considered one of the most capable merchants in the Goldleaf Merchant Guild. Remarkably, he personally oversees every traded item, from verifying suppliers to tracking market prices.",
+      "region": "demeniss",
+      "area": null,
+      "faction": "goldleaf",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/ngm_unique_zarkon_200090023",
+      "inventory": [
+        {
+          "good": "flour",
+          "price": 120,
+          "quantity": 150
+        },
+        {
+          "good": "sugar",
+          "price": 228,
+          "quantity": 100
+        },
+        {
+          "good": "ginseng",
+          "price": 312,
+          "quantity": 75
+        },
+        {
+          "good": "nutritious-jerky",
+          "price": 204,
+          "quantity": 75
+        },
+        {
+          "good": "salt",
+          "price": 144,
+          "quantity": 150
+        },
+        {
+          "good": "pepper",
+          "price": 216,
+          "quantity": null
+        },
+        {
+          "good": "silk",
+          "price": 348,
+          "quantity": null
+        },
+        {
+          "good": "glass",
+          "price": 252,
+          "quantity": null
+        },
+        {
+          "good": "paintings",
+          "price": 200,
+          "quantity": null
+        },
+        {
+          "good": "lacquer",
+          "price": 372,
+          "quantity": null
+        },
+        {
+          "good": "horseshoe",
+          "price": 282,
+          "quantity": null
+        },
+        {
+          "good": "clothArmor",
+          "price": 190,
+          "quantity": null
+        },
+        {
+          "good": "jade",
+          "price": 456,
+          "quantity": null
+        },
+        {
+          "good": "ivory",
+          "price": 480,
+          "quantity": null
+        },
+        {
+          "good": "carpets",
+          "price": 396,
+          "quantity": null
+        },
+        {
+          "good": "code-of-solumen",
+          "price": 86400,
+          "quantity": null
+        },
+        {
+          "good": "varnian-water",
+          "price": 46080,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "ngm_unique_ugmum_200090023",
+      "name": "Hernand Trade Manager - Ugmon",
+      "description": "The director of the trading center of the Goldleaf Merchant Guild headquarters. A merchant who thrives on wit and smooth talk, he makes even haggling feel like entertainment and wins customers over. He wants to turn the honey supplied by a nearby apiary into the Goldleaf Merchant Guild's flagship product.",
+      "region": "hernand",
+      "area": null,
+      "faction": "goldleaf",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/ngm_unique_ugmum_200090023",
+      "inventory": [
+        {
+          "good": "pepper",
+          "price": 216,
+          "quantity": 100
+        },
+        {
+          "good": "cheese",
+          "price": 130,
+          "quantity": 150
+        },
+        {
+          "good": "salt",
+          "price": 144,
+          "quantity": 150
+        },
+        {
+          "good": "sugar",
+          "price": 228,
+          "quantity": 100
+        },
+        {
+          "good": "honey",
+          "price": 164,
+          "quantity": 100
+        },
+        {
+          "good": "wool",
+          "price": 156,
+          "quantity": null
+        },
+        {
+          "good": "paintings",
+          "price": 200,
+          "quantity": null
+        },
+        {
+          "good": "pelt",
+          "price": 194,
+          "quantity": null
+        },
+        {
+          "good": "glass",
+          "price": 252,
+          "quantity": null
+        },
+        {
+          "good": "jade",
+          "price": 456,
+          "quantity": null
+        },
+        {
+          "good": "chainmail",
+          "price": 324,
+          "quantity": null
+        },
+        {
+          "good": "silk",
+          "price": 348,
+          "quantity": null
+        },
+        {
+          "good": "gun",
+          "price": 408,
+          "quantity": null
+        },
+        {
+          "good": "ivory",
+          "price": 480,
+          "quantity": null
+        },
+        {
+          "good": "brimstone",
+          "price": 180,
+          "quantity": null
+        },
+        {
+          "good": "frost-ghost-s-tear",
+          "price": 81600,
+          "quantity": null
+        },
+        {
+          "good": "wind-up-table-clock",
+          "price": 76800,
+          "quantity": null
+        },
+        {
+          "good": "pearl",
+          "price": 24000,
+          "quantity": null
+        },
+        {
+          "good": "scorpion-in-amber",
+          "price": 47040,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_unique_esperd_528",
+      "name": "Redwind Merchant Guild Trading Center - Esford",
+      "description": "A trade manager of Varnia Saltroad Camp. He is responsible enough to hold his post even amidst desert threats like bandits and hyena packs. He never lets his guard down, regularly asking travelers for local news as he watches for danger.",
+      "region": "pywel",
+      "area": null,
+      "faction": "redwind",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_unique_esperd_528",
+      "inventory": [
+        {
+          "good": "gunpowder",
+          "price": 336,
+          "quantity": 75
+        },
+        {
+          "good": "tobacco",
+          "price": 288,
+          "quantity": 75
+        },
+        {
+          "good": "armor",
+          "price": 432,
+          "quantity": 50
+        },
+        {
+          "good": "gun",
+          "price": 408,
+          "quantity": 50
+        },
+        {
+          "good": "cannon-powder",
+          "price": 360,
+          "quantity": 75
+        },
+        {
+          "good": "carpets",
+          "price": 396,
+          "quantity": 75
+        },
+        {
+          "good": "cheese",
+          "price": 130,
+          "quantity": null
+        },
+        {
+          "good": "wine",
+          "price": 264,
+          "quantity": null
+        },
+        {
+          "good": "ginseng",
+          "price": 312,
+          "quantity": null
+        },
+        {
+          "good": "fish",
+          "price": 172,
+          "quantity": null
+        },
+        {
+          "good": "pepper",
+          "price": 216,
+          "quantity": null
+        },
+        {
+          "good": "nutritious-jerky",
+          "price": 204,
+          "quantity": null
+        },
+        {
+          "good": "silk",
+          "price": 348,
+          "quantity": null
+        },
+        {
+          "good": "glass",
+          "price": 252,
+          "quantity": null
+        },
+        {
+          "good": "paintings",
+          "price": 200,
+          "quantity": null
+        },
+        {
+          "good": "chainmail",
+          "price": 324,
+          "quantity": null
+        },
+        {
+          "good": "ceramic",
+          "price": 184,
+          "quantity": null
+        },
+        {
+          "good": "eversnow-root",
+          "price": 96000,
+          "quantity": null
+        },
+        {
+          "good": "coolant",
+          "price": 22640,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "ntm_unique_skaldar_528",
+      "name": "Stoneward Trade Manager - Skaldar",
+      "description": "A trade manager of Stoneward Harbor. While everyone was preoccupied with Marni, the Silvermoon Trade Group spotted an opportunity in nearby Dewhaven. Skaldar, known for his strong sense of duty, volunteered to open a trading post in Stoneward. He manages every deal with care and checks the details again and again to make sure nothing slips through.",
+      "region": "delesyia",
+      "area": null,
+      "faction": "silvermoon",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/ntm_unique_skaldar_528",
+      "inventory": [
+        {
+          "good": "paintings",
+          "price": 200,
+          "quantity": 100
+        },
+        {
+          "good": "wool",
+          "price": 156,
+          "quantity": 150
+        },
+        {
+          "good": "tobacco",
+          "price": 288,
+          "quantity": 75
+        },
+        {
+          "good": "chainmail",
+          "price": 324,
+          "quantity": 75
+        },
+        {
+          "good": "clothArmor",
+          "price": 190,
+          "quantity": 100
+        },
+        {
+          "good": "ceramic",
+          "price": 184,
+          "quantity": null
+        },
+        {
+          "good": "gunpowder",
+          "price": 336,
+          "quantity": null
+        },
+        {
+          "good": "cannon-powder",
+          "price": 360,
+          "quantity": null
+        },
+        {
+          "good": "honey",
+          "price": 164,
+          "quantity": null
+        },
+        {
+          "good": "glass",
+          "price": 252,
+          "quantity": null
+        },
+        {
+          "good": "silk",
+          "price": 348,
+          "quantity": null
+        },
+        {
+          "good": "cheese",
+          "price": 130,
+          "quantity": null
+        },
+        {
+          "good": "ginseng",
+          "price": 312,
+          "quantity": null
+        },
+        {
+          "good": "horseshoe",
+          "price": 282,
+          "quantity": null
+        },
+        {
+          "good": "pepper",
+          "price": 216,
+          "quantity": null
+        },
+        {
+          "good": "telescope",
+          "price": 19200,
+          "quantity": null
+        },
+        {
+          "good": "compass",
+          "price": 38400,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "ngm_unique_sniks_200090023",
+      "name": "Tommaso Trade Manager - Nix",
+      "description": "A trade manager of Redsand Farm. Nix pursues profit aggressively and never hesitates to get his hands dirty, which may be exactly why he fits so well with Tommaso. Lately, he has focused on local specialties and thrown himself into developing new products.",
+      "region": "pywel",
+      "area": null,
+      "faction": "goldleaf",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/ngm_unique_sniks_200090023",
+      "inventory": [
+        {
+          "good": "flour",
+          "price": 120,
+          "quantity": 150
+        },
+        {
+          "good": "ginseng",
+          "price": 312,
+          "quantity": 75
+        },
+        {
+          "good": "fish",
+          "price": 172,
+          "quantity": 100
+        },
+        {
+          "good": "sugar",
+          "price": 228,
+          "quantity": 150
+        },
+        {
+          "good": "pepper",
+          "price": 216,
+          "quantity": 100
+        },
+        {
+          "good": "wool",
+          "price": 156,
+          "quantity": null
+        },
+        {
+          "good": "ceramic",
+          "price": 184,
+          "quantity": null
+        },
+        {
+          "good": "brimstone",
+          "price": 180,
+          "quantity": null
+        },
+        {
+          "good": "gunpowder",
+          "price": 336,
+          "quantity": null
+        },
+        {
+          "good": "carpets",
+          "price": 396,
+          "quantity": null
+        },
+        {
+          "good": "tobacco",
+          "price": 288,
+          "quantity": null
+        },
+        {
+          "good": "sword",
+          "price": 384,
+          "quantity": null
+        },
+        {
+          "good": "gun",
+          "price": 408,
+          "quantity": null
+        },
+        {
+          "good": "cannon-powder",
+          "price": 360,
+          "quantity": null
+        },
+        {
+          "good": "flint-kit",
+          "price": 260,
+          "quantity": null
+        },
+        {
+          "good": "divine-mushrooms",
+          "price": 28800,
+          "quantity": null
+        },
+        {
+          "good": "glowing-mushroom",
+          "price": 6400,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_11",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Silvermoon trade manager in southern Pywel who trades goods along the road to Inksworth Bindery, where all kinds of texts are written and bound into beautifully crafted books.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "silvermoon",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_11",
+      "inventory": [
+        {
+          "good": "lacquer",
+          "price": 372,
+          "quantity": 37
+        },
+        {
+          "good": "paintings",
+          "price": 200,
+          "quantity": 80
+        },
+        {
+          "good": "sugar",
+          "price": 228,
+          "quantity": null
+        },
+        {
+          "good": "pepper",
+          "price": 216,
+          "quantity": null
+        },
+        {
+          "good": "carpets",
+          "price": 396,
+          "quantity": null
+        },
+        {
+          "good": "honey",
+          "price": 164,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_17",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Silvermoon trade manager in southern Pywel who trades goods along the path of the Emberwind Workshop, an area brimming with bustling energy and the intense heat of cloudcarts and equipment crafting.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "silvermoon",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_17",
+      "inventory": [
+        {
+          "good": "ceramic",
+          "price": 184,
+          "quantity": 40
+        },
+        {
+          "good": "flour",
+          "price": 120,
+          "quantity": 50
+        },
+        {
+          "good": "fish",
+          "price": 172,
+          "quantity": null
+        },
+        {
+          "good": "tobacco",
+          "price": 288,
+          "quantity": null
+        },
+        {
+          "good": "wine",
+          "price": 264,
+          "quantity": null
+        },
+        {
+          "good": "pepper",
+          "price": 216,
+          "quantity": null
+        },
+        {
+          "good": "premium-tool-bundle",
+          "price": 21120,
+          "quantity": null
+        },
+        {
+          "good": "brimstone-crystal",
+          "price": 43200,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_20",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Silvermoon trade manager in southern Pywel who trades goods near the Golden Plains, where lush golden crops stretch endlessly and the vitality of the fertile land can be sensed.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "silvermoon",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_20",
+      "inventory": [
+        {
+          "good": "wool",
+          "price": 156,
+          "quantity": 48
+        },
+        {
+          "good": "pelt",
+          "price": 194,
+          "quantity": 35
+        },
+        {
+          "good": "flour",
+          "price": 120,
+          "quantity": 90
+        },
+        {
+          "good": "gunpowder",
+          "price": 336,
+          "quantity": null
+        },
+        {
+          "good": "gun",
+          "price": 408,
+          "quantity": null
+        },
+        {
+          "good": "pepper",
+          "price": 216,
+          "quantity": null
+        },
+        {
+          "good": "carpets",
+          "price": 396,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_23",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Silvermoon trade manager in southern Pywel who trades a variety of goods near Halssius Ranch, which produces goat milk popular among clergy.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "silvermoon",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_23",
+      "inventory": [
+        {
+          "good": "ceramic",
+          "price": 184,
+          "quantity": 45
+        },
+        {
+          "good": "wool",
+          "price": 156,
+          "quantity": 50
+        },
+        {
+          "good": "cheese",
+          "price": 130,
+          "quantity": 120
+        },
+        {
+          "good": "fish",
+          "price": 172,
+          "quantity": null
+        },
+        {
+          "good": "salt",
+          "price": 144,
+          "quantity": null
+        },
+        {
+          "good": "honey",
+          "price": 164,
+          "quantity": null
+        },
+        {
+          "good": "pepper",
+          "price": 216,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_36",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A free trade manager in southern Pywel who trades goods at the Grey Rock Dock entrance, where rough stone dust and bitter river winds meet.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "unknown",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_36",
+      "inventory": [
+        {
+          "good": "flint-kit",
+          "price": 260,
+          "quantity": 50
+        },
+        {
+          "good": "fish",
+          "price": 172,
+          "quantity": 85
+        },
+        {
+          "good": "pepper",
+          "price": 216,
+          "quantity": null
+        },
+        {
+          "good": "salt",
+          "price": 144,
+          "quantity": null
+        },
+        {
+          "good": "ceramic",
+          "price": 184,
+          "quantity": null
+        },
+        {
+          "good": "ginseng",
+          "price": 312,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_51",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Redwind trade manager in northern Pywel who trades goods at the entrance of Svinholt Ranch, a place filled with enough warmth to help survive the winter despite the bitter snowstorms.",
+      "region": "pywel",
+      "area": "northern",
+      "faction": "redwind",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_51",
+      "inventory": [
+        {
+          "good": "carpets",
+          "price": 396,
+          "quantity": 15
+        },
+        {
+          "good": "nutritious-jerky",
+          "price": 204,
+          "quantity": 35
+        },
+        {
+          "good": "pelt",
+          "price": 194,
+          "quantity": 75
+        },
+        {
+          "good": "ginseng",
+          "price": 312,
+          "quantity": null
+        },
+        {
+          "good": "pepper",
+          "price": 216,
+          "quantity": null
+        },
+        {
+          "good": "horseshoe",
+          "price": 282,
+          "quantity": null
+        },
+        {
+          "good": "glass",
+          "price": 252,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_58",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Goldleaf trade manager in southern Pywel who trades a variety of goods at Estuary Dock, a quiet anchorage where the river meets the sea.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "goldleaf",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_58",
+      "inventory": [
+        {
+          "good": "fish",
+          "price": 172,
+          "quantity": 95
+        },
+        {
+          "good": "pepper",
+          "price": 216,
+          "quantity": 37
+        },
+        {
+          "good": "salt",
+          "price": 144,
+          "quantity": null
+        },
+        {
+          "good": "ivory",
+          "price": 480,
+          "quantity": null
+        },
+        {
+          "good": "lacquer",
+          "price": 372,
+          "quantity": null
+        },
+        {
+          "good": "flour",
+          "price": 120,
+          "quantity": null
+        },
+        {
+          "good": "premium-lubricant",
+          "price": 26400,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_67",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Goldleaf trade manager in southern Pywel who trades goods along the research outpost road, which is bustling with scholars researching aerial machines.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "goldleaf",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_67",
+      "inventory": [
+        {
+          "good": "ginseng",
+          "price": 312,
+          "quantity": 45
+        },
+        {
+          "good": "salt",
+          "price": 144,
+          "quantity": 60
+        },
+        {
+          "good": "pepper",
+          "price": 216,
+          "quantity": 70
+        },
+        {
+          "good": "wine",
+          "price": 264,
+          "quantity": null
+        },
+        {
+          "good": "fish",
+          "price": 172,
+          "quantity": null
+        },
+        {
+          "good": "gun",
+          "price": 408,
+          "quantity": null
+        },
+        {
+          "good": "clothArmor",
+          "price": 190,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_71",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Silvermoon trade manager in southern Pywel who trades goods along the road to the fertile and prosperous Hayroof Farm, an area overflowing with harvested goods.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "silvermoon",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_71",
+      "inventory": [
+        {
+          "good": "pelt",
+          "price": 194,
+          "quantity": 26
+        },
+        {
+          "good": "glass",
+          "price": 252,
+          "quantity": 27
+        },
+        {
+          "good": "tobacco",
+          "price": 288,
+          "quantity": 60
+        },
+        {
+          "good": "sugar",
+          "price": 228,
+          "quantity": null
+        },
+        {
+          "good": "pepper",
+          "price": 216,
+          "quantity": null
+        },
+        {
+          "good": "salt",
+          "price": 144,
+          "quantity": null
+        },
+        {
+          "good": "ginseng",
+          "price": 312,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_72",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Redwind trade manager in southern Pywel who trades goods in the middle of the road traversing the vast, fertile, and peaceful Golden Plains.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "redwind",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_72",
+      "inventory": [
+        {
+          "good": "sword",
+          "price": 384,
+          "quantity": 20
+        },
+        {
+          "good": "armor",
+          "price": 432,
+          "quantity": 20
+        },
+        {
+          "good": "flour",
+          "price": 120,
+          "quantity": 90
+        },
+        {
+          "good": "pepper",
+          "price": 216,
+          "quantity": null
+        },
+        {
+          "good": "cheese",
+          "price": 130,
+          "quantity": null
+        },
+        {
+          "good": "lacquer",
+          "price": 372,
+          "quantity": null
+        },
+        {
+          "good": "wine",
+          "price": 264,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_87",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Redwind trade manager in Crimson Desert who trades goods around the Sandshift Basin ironcrawler station, amidst the loud noise of steam trains and relentless desert sandstorms.",
+      "region": "crimson desert",
+      "area": null,
+      "faction": "redwind",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_87",
+      "inventory": [
+        {
+          "good": "tobacco",
+          "price": 288,
+          "quantity": 19
+        },
+        {
+          "good": "ivory",
+          "price": 480,
+          "quantity": 35
+        },
+        {
+          "good": "sword",
+          "price": 384,
+          "quantity": 19
+        },
+        {
+          "good": "sugar",
+          "price": 228,
+          "quantity": null
+        },
+        {
+          "good": "pepper",
+          "price": 216,
+          "quantity": null
+        },
+        {
+          "good": "silk",
+          "price": 348,
+          "quantity": null
+        },
+        {
+          "good": "paintings",
+          "price": 200,
+          "quantity": null
+        },
+        {
+          "good": "lacquer",
+          "price": 372,
+          "quantity": null
+        },
+        {
+          "good": "scorpion-in-amber",
+          "price": 47040,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_90",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A free trade manager in Crimson Desert who trades goods along the roadside of lonely, desolate ruins that have been reduced to mere remnants by sweeping sandstorms.",
+      "region": "crimson desert",
+      "area": null,
+      "faction": "unknown",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_90",
+      "inventory": [
+        {
+          "good": "brimstone",
+          "price": 180,
+          "quantity": 35
+        },
+        {
+          "good": "flint-kit",
+          "price": 260,
+          "quantity": 16
+        },
+        {
+          "good": "ginseng",
+          "price": 312,
+          "quantity": null
+        },
+        {
+          "good": "pepper",
+          "price": 216,
+          "quantity": null
+        },
+        {
+          "good": "pelt",
+          "price": 194,
+          "quantity": null
+        },
+        {
+          "good": "horseshoe",
+          "price": 282,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_114",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Silvermoon trade manager in southern Pywel who trades goods at Deepwoods Beacon, where travel requires caution due to the dim shadows and silent thickets.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "silvermoon",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_114",
+      "inventory": [
+        {
+          "good": "gunpowder",
+          "price": 336,
+          "quantity": 29
+        },
+        {
+          "good": "gun",
+          "price": 408,
+          "quantity": 20
+        },
+        {
+          "good": "sword",
+          "price": 384,
+          "quantity": null
+        },
+        {
+          "good": "cheese",
+          "price": 130,
+          "quantity": null
+        },
+        {
+          "good": "armor",
+          "price": 432,
+          "quantity": null
+        },
+        {
+          "good": "pepper",
+          "price": 216,
+          "quantity": null
+        },
+        {
+          "good": "freezing-stone",
+          "price": 57600,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_116",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Silvermoon trade manager located in northern Pywel, trading goods in the barren Frost Camp where frozen debris and fierce blizzards obscure all traces.",
+      "region": "pywel",
+      "area": "northern",
+      "faction": "silvermoon",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_116",
+      "inventory": [
+        {
+          "good": "frost-ghost-s-tear",
+          "price": 81600,
+          "quantity": 1
+        },
+        {
+          "good": "gun",
+          "price": 408,
+          "quantity": null
+        },
+        {
+          "good": "cannon-powder",
+          "price": 360,
+          "quantity": null
+        },
+        {
+          "good": "pepper",
+          "price": 216,
+          "quantity": null
+        },
+        {
+          "good": "cheese",
+          "price": 130,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_131",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Silvermoon trade manager in Crimson Desert who trades goods along the Saltroad, which is constantly bustling with the mass transport of precious desert resources.",
+      "region": "crimson desert",
+      "area": null,
+      "faction": "silvermoon",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_131",
+      "inventory": [
+        {
+          "good": "glass",
+          "price": 252,
+          "quantity": 30
+        },
+        {
+          "good": "pelt",
+          "price": 194,
+          "quantity": 36
+        },
+        {
+          "good": "jade",
+          "price": 456,
+          "quantity": 30
+        },
+        {
+          "good": "ginseng",
+          "price": 312,
+          "quantity": null
+        },
+        {
+          "good": "pepper",
+          "price": 216,
+          "quantity": null
+        },
+        {
+          "good": "brimstone",
+          "price": 180,
+          "quantity": null
+        },
+        {
+          "good": "gun",
+          "price": 408,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "ngm_unique_nolpix_200090023",
+      "name": "Urdavah Trade Manager - Norfix",
+      "description": "A trade manager of Saltroad Trading Post. Trade with Varnia through the Saltroad is already firmly controlled by the Redwind Merchant Guild, leaving little room for the Goldleaf Merchant Guild to wedge in. Even so, Norfix holds his post and patiently watches for the right opening.",
+      "region": "pywel",
+      "area": null,
+      "faction": "goldleaf",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/ngm_unique_nolpix_200090023",
+      "inventory": [
+        {
+          "good": "flour",
+          "price": 120,
+          "quantity": 150
+        },
+        {
+          "good": "honey",
+          "price": 164,
+          "quantity": 100
+        },
+        {
+          "good": "wine",
+          "price": 264,
+          "quantity": 75
+        },
+        {
+          "good": "fish",
+          "price": 172,
+          "quantity": 100
+        },
+        {
+          "good": "salt",
+          "price": 144,
+          "quantity": 150
+        },
+        {
+          "good": "pepper",
+          "price": 216,
+          "quantity": 100
+        },
+        {
+          "good": "ivory",
+          "price": 480,
+          "quantity": null
+        },
+        {
+          "good": "gunpowder",
+          "price": 336,
+          "quantity": null
+        },
+        {
+          "good": "carpets",
+          "price": 396,
+          "quantity": null
+        },
+        {
+          "good": "tobacco",
+          "price": 288,
+          "quantity": null
+        },
+        {
+          "good": "sword",
+          "price": 384,
+          "quantity": null
+        },
+        {
+          "good": "armor",
+          "price": 432,
+          "quantity": null
+        },
+        {
+          "good": "cannon-powder",
+          "price": 360,
+          "quantity": null
+        },
+        {
+          "good": "silk",
+          "price": 348,
+          "quantity": null
+        },
+        {
+          "good": "ceramic",
+          "price": 184,
+          "quantity": null
+        },
+        {
+          "good": "horseshoe",
+          "price": 282,
+          "quantity": null
+        },
+        {
+          "good": "queen-bee-honey-extract",
+          "price": 48000,
+          "quantity": null
+        },
+        {
+          "good": "premium-lubricant",
+          "price": 26400,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_1",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Goldleaf trade manager in southern Pywel who trades a variety of goods at the Anvil Hill, where the fort is situated.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "goldleaf",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_1",
+      "inventory": [
+        {
+          "good": "salt",
+          "price": 144,
+          "quantity": 49
+        },
+        {
+          "good": "honey",
+          "price": 164,
+          "quantity": 36
+        },
+        {
+          "good": "cannon-powder",
+          "price": 360,
+          "quantity": null
+        },
+        {
+          "good": "chainmail",
+          "price": 324,
+          "quantity": null
+        },
+        {
+          "good": "clothArmor",
+          "price": 190,
+          "quantity": null
+        },
+        {
+          "good": "brimstone",
+          "price": 180,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_2",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Silvermoon trade manager in southern Pywel who trades goods along a road overshadowed by the strict and solemn atmosphere unique to the Flame Knights Castle.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "silvermoon",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_2",
+      "inventory": [
+        {
+          "good": "wool",
+          "price": 156,
+          "quantity": 38
+        },
+        {
+          "good": "chainmail",
+          "price": 324,
+          "quantity": 25
+        },
+        {
+          "good": "cheese",
+          "price": 130,
+          "quantity": null
+        },
+        {
+          "good": "wine",
+          "price": 264,
+          "quantity": null
+        },
+        {
+          "good": "tobacco",
+          "price": 288,
+          "quantity": null
+        },
+        {
+          "good": "carpets",
+          "price": 396,
+          "quantity": null
+        },
+        {
+          "good": "resin",
+          "price": 28840,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_4",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Goldleaf trade manager in southern Pywel who trades goods along the path to Arboria Craftshop, an area always bustling with travelers and wagons coming and going.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "goldleaf",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_4",
+      "inventory": [
+        {
+          "good": "fish",
+          "price": 172,
+          "quantity": 39
+        },
+        {
+          "good": "nutritious-jerky",
+          "price": 204,
+          "quantity": 40
+        },
+        {
+          "good": "silk",
+          "price": 348,
+          "quantity": 65
+        },
+        {
+          "good": "horseshoe",
+          "price": 282,
+          "quantity": 60
+        },
+        {
+          "good": "glass",
+          "price": 252,
+          "quantity": null
+        },
+        {
+          "good": "ceramic",
+          "price": 184,
+          "quantity": null
+        },
+        {
+          "good": "carpets",
+          "price": 396,
+          "quantity": null
+        },
+        {
+          "good": "tobacco",
+          "price": 288,
+          "quantity": null
+        },
+        {
+          "good": "premium-lubricant",
+          "price": 26400,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "1.16.04",
+      "sourceUpdatedAt": "August 3, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_5",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Silvermoon trade manager in southern Pywel who trades goods at Hook Rapids, where the river meanders and roads have grown narrow due to erosion.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "silvermoon",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_5",
+      "inventory": [
+        {
+          "good": "ceramic",
+          "price": 184,
+          "quantity": 35
+        },
+        {
+          "good": "lacquer",
+          "price": 372,
+          "quantity": 36
+        },
+        {
+          "good": "jade",
+          "price": 456,
+          "quantity": null
+        },
+        {
+          "good": "ivory",
+          "price": 480,
+          "quantity": null
+        },
+        {
+          "good": "sugar",
+          "price": 228,
+          "quantity": null
+        },
+        {
+          "good": "gun",
+          "price": 408,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_7",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Goldleaf trade manager in southern Pywel who trades goods at Haunted Hill, a location bustling with hunters and where the harshness of Everfrost's edges lingers.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "goldleaf",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_7",
+      "inventory": [
+        {
+          "good": "flour",
+          "price": 120,
+          "quantity": 45
+        },
+        {
+          "good": "cheese",
+          "price": 130,
+          "quantity": 49
+        },
+        {
+          "good": "fish",
+          "price": 172,
+          "quantity": 80
+        },
+        {
+          "good": "pelt",
+          "price": 194,
+          "quantity": null
+        },
+        {
+          "good": "clothArmor",
+          "price": 190,
+          "quantity": null
+        },
+        {
+          "good": "jade",
+          "price": 456,
+          "quantity": null
+        },
+        {
+          "good": "ivory",
+          "price": 480,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_8",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Silvermoon trade manager in southern Pywel who trades goods near Rodbel Fishing Dock, a popular spot among fishermen thanks to its plentiful catch.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "silvermoon",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_8",
+      "inventory": [
+        {
+          "good": "silk",
+          "price": 348,
+          "quantity": 29
+        },
+        {
+          "good": "paintings",
+          "price": 200,
+          "quantity": 40
+        },
+        {
+          "good": "fish",
+          "price": 172,
+          "quantity": 80
+        },
+        {
+          "good": "sugar",
+          "price": 228,
+          "quantity": null
+        },
+        {
+          "good": "gun",
+          "price": 408,
+          "quantity": null
+        },
+        {
+          "good": "flint-kit",
+          "price": 260,
+          "quantity": null
+        },
+        {
+          "good": "jade",
+          "price": 456,
+          "quantity": null
+        },
+        {
+          "good": "bottled-ship",
+          "price": 33600,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_9",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Redwind trade manager in southern Pywel who trades goods near Perwin Quarry, where sheer ashen cliffs and the white woods crowning them create a chilling atmosphere.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "redwind",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_9",
+      "inventory": [
+        {
+          "good": "cannon-powder",
+          "price": 360,
+          "quantity": 30
+        },
+        {
+          "good": "jade",
+          "price": 456,
+          "quantity": 17
+        },
+        {
+          "good": "flint-kit",
+          "price": 260,
+          "quantity": 65
+        },
+        {
+          "good": "ceramic",
+          "price": 184,
+          "quantity": null
+        },
+        {
+          "good": "fish",
+          "price": 172,
+          "quantity": null
+        },
+        {
+          "good": "tobacco",
+          "price": 288,
+          "quantity": null
+        },
+        {
+          "good": "wine",
+          "price": 264,
+          "quantity": null
+        },
+        {
+          "good": "prickly-pear-chocolate",
+          "price": 21500,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_10",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A free trade manager in southern Pywel who trades goods on the road just outside Fort Perwin, an area thick with military conflict and frequent garrison patrols.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "unknown",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_10",
+      "inventory": [
+        {
+          "good": "clothArmor",
+          "price": 190,
+          "quantity": 36
+        },
+        {
+          "good": "chainmail",
+          "price": 324,
+          "quantity": 28
+        },
+        {
+          "good": "ceramic",
+          "price": 184,
+          "quantity": null
+        },
+        {
+          "good": "paintings",
+          "price": 200,
+          "quantity": null
+        },
+        {
+          "good": "gunpowder",
+          "price": 336,
+          "quantity": null
+        },
+        {
+          "good": "tobacco",
+          "price": 288,
+          "quantity": null
+        },
+        {
+          "good": "eversnow-root",
+          "price": 96000,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_13",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Goldleaf trade manager in southern Pywel who trades a variety of goods at Grace Estate, home to vast farms and workshops run by skilled artisans.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "goldleaf",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_13",
+      "inventory": [
+        {
+          "good": "ginseng",
+          "price": 312,
+          "quantity": 35
+        },
+        {
+          "good": "salt",
+          "price": 144,
+          "quantity": 70
+        },
+        {
+          "good": "paintings",
+          "price": 200,
+          "quantity": null
+        },
+        {
+          "good": "silk",
+          "price": 348,
+          "quantity": null
+        },
+        {
+          "good": "ivory",
+          "price": 480,
+          "quantity": null
+        },
+        {
+          "good": "brimstone",
+          "price": 180,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "1.18.01",
+      "sourceUpdatedAt": "August 16, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_14",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Silvermoon trade manager in southern Pywel who trades goods at Pollengarth Apiary, where uniquely flavored honey is produced between lush meadows and dense forests.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "silvermoon",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_14",
+      "inventory": [
+        {
+          "good": "honey",
+          "price": 164,
+          "quantity": 75
+        },
+        {
+          "good": "lacquer",
+          "price": 372,
+          "quantity": 19
+        },
+        {
+          "good": "silk",
+          "price": 348,
+          "quantity": null
+        },
+        {
+          "good": "pelt",
+          "price": 194,
+          "quantity": null
+        },
+        {
+          "good": "fish",
+          "price": 172,
+          "quantity": null
+        },
+        {
+          "good": "flour",
+          "price": 120,
+          "quantity": null
+        },
+        {
+          "good": "queen-bee-honey-extract",
+          "price": 48000,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_15",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A free trade manager in southern Pywel who trades goods along the road outside Fort Warspike, which guards the western border beneath the treacherous winter mountains.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "unknown",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_15",
+      "inventory": [
+        {
+          "good": "telescope",
+          "price": 19200,
+          "quantity": 3
+        },
+        {
+          "good": "carpets",
+          "price": 396,
+          "quantity": null
+        },
+        {
+          "good": "ceramic",
+          "price": 184,
+          "quantity": null
+        },
+        {
+          "good": "brimstone",
+          "price": 180,
+          "quantity": null
+        },
+        {
+          "good": "sugar",
+          "price": 228,
+          "quantity": null
+        },
+        {
+          "good": "varnian-water",
+          "price": 46080,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_16",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Goldleaf trade manager in southern Pywel who trades a variety of goods along the pass of the Mountain of Frozen Souls, where the paths are slippery with snow and the biting winds are fierce.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "goldleaf",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_16",
+      "inventory": [
+        {
+          "good": "sugar",
+          "price": 228,
+          "quantity": 40
+        },
+        {
+          "good": "wine",
+          "price": 264,
+          "quantity": 48
+        },
+        {
+          "good": "paintings",
+          "price": 200,
+          "quantity": null
+        },
+        {
+          "good": "wool",
+          "price": 156,
+          "quantity": null
+        },
+        {
+          "good": "salt",
+          "price": 144,
+          "quantity": null
+        },
+        {
+          "good": "ceramic",
+          "price": 184,
+          "quantity": null
+        },
+        {
+          "good": "varnian-water",
+          "price": 46080,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_19",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Goldleaf trade manager in southern Pywel who trades goods on the path to Hayscent Farm, a location always brimming with abundant crops and vibrant life.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "goldleaf",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_19",
+      "inventory": [
+        {
+          "good": "flour",
+          "price": 120,
+          "quantity": 100
+        },
+        {
+          "good": "cheese",
+          "price": 130,
+          "quantity": 48
+        },
+        {
+          "good": "ceramic",
+          "price": 184,
+          "quantity": null
+        },
+        {
+          "good": "glass",
+          "price": 252,
+          "quantity": null
+        },
+        {
+          "good": "horseshoe",
+          "price": 282,
+          "quantity": null
+        },
+        {
+          "good": "lacquer",
+          "price": 372,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_21",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Redwind trade manager in southern Pywel who trades a variety of goods at the Bloodsteel South Gate, which is always bustling with transport wagons and crowds.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "redwind",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_21",
+      "inventory": [
+        {
+          "good": "gunpowder",
+          "price": 336,
+          "quantity": 25
+        },
+        {
+          "good": "armor",
+          "price": 432,
+          "quantity": 15
+        },
+        {
+          "good": "sugar",
+          "price": 228,
+          "quantity": null
+        },
+        {
+          "good": "sword",
+          "price": 384,
+          "quantity": null
+        },
+        {
+          "good": "cheese",
+          "price": 130,
+          "quantity": null
+        },
+        {
+          "good": "gun",
+          "price": 408,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_24",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Redwind trade manager in southern Pywel who trades goods in Ironwood Forest, where sturdy, densely packed ancient trees create a deep green canopy so thick it blocks out the sky.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "redwind",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_24",
+      "inventory": [
+        {
+          "good": "flint-kit",
+          "price": 260,
+          "quantity": 20
+        },
+        {
+          "good": "tobacco",
+          "price": 288,
+          "quantity": 27
+        },
+        {
+          "good": "flour",
+          "price": 120,
+          "quantity": 80
+        },
+        {
+          "good": "salt",
+          "price": 144,
+          "quantity": null
+        },
+        {
+          "good": "sword",
+          "price": 384,
+          "quantity": null
+        },
+        {
+          "good": "sugar",
+          "price": 228,
+          "quantity": null
+        },
+        {
+          "good": "gunpowder",
+          "price": 336,
+          "quantity": null
+        },
+        {
+          "good": "ceremonial-bowl",
+          "price": 36480,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_25",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Goldleaf trade manager in southern Pywel who trades a variety of goods at the crossroads of the vast Ironwood Basin Plain.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "goldleaf",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_25",
+      "inventory": [
+        {
+          "good": "nutritious-jerky",
+          "price": 204,
+          "quantity": 48
+        },
+        {
+          "good": "flour",
+          "price": 120,
+          "quantity": 45
+        },
+        {
+          "good": "armor",
+          "price": 432,
+          "quantity": null
+        },
+        {
+          "good": "pelt",
+          "price": 194,
+          "quantity": null
+        },
+        {
+          "good": "gun",
+          "price": 408,
+          "quantity": null
+        },
+        {
+          "good": "sugar",
+          "price": 228,
+          "quantity": null
+        },
+        {
+          "good": "brimstone-crystal",
+          "price": 43200,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_28",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Goldleaf trade manager in southern Pywel who trades a variety of goods at the Demeniss Wildlife Park, an area bustling with the energy and curiosity of crowds drawn to its wondrous sights.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "goldleaf",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_28",
+      "inventory": [
+        {
+          "good": "fish",
+          "price": 172,
+          "quantity": 37
+        },
+        {
+          "good": "nutritious-jerky",
+          "price": 204,
+          "quantity": 100
+        },
+        {
+          "good": "ivory",
+          "price": 480,
+          "quantity": null
+        },
+        {
+          "good": "chainmail",
+          "price": 324,
+          "quantity": null
+        },
+        {
+          "good": "clothArmor",
+          "price": 190,
+          "quantity": null
+        },
+        {
+          "good": "jade",
+          "price": 456,
+          "quantity": null
+        },
+        {
+          "good": "queen-bee-honey-extract",
+          "price": 48000,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_30",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Redwind trade manager in southern Pywel who trades goods at Hidden Grove Ranch, where lush forests and idyllic scenery peacefully blend.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "redwind",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_30",
+      "inventory": [
+        {
+          "good": "jade",
+          "price": 456,
+          "quantity": 17
+        },
+        {
+          "good": "carpets",
+          "price": 396,
+          "quantity": 19
+        },
+        {
+          "good": "pelt",
+          "price": 194,
+          "quantity": 70
+        },
+        {
+          "good": "honey",
+          "price": 164,
+          "quantity": null
+        },
+        {
+          "good": "wool",
+          "price": 156,
+          "quantity": null
+        },
+        {
+          "good": "ceramic",
+          "price": 184,
+          "quantity": null
+        },
+        {
+          "good": "silk",
+          "price": 348,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_31",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A free trade manager in Crimson Desert who trades a variety of goods at the Well of Enlightenment, where rumors say drinking its water can bring the dead back to life.",
+      "region": "crimson desert",
+      "area": null,
+      "faction": "unknown",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_31",
+      "inventory": [
+        {
+          "good": "scorpion-in-amber",
+          "price": 47040,
+          "quantity": 1
+        },
+        {
+          "good": "wine",
+          "price": 264,
+          "quantity": null
+        },
+        {
+          "good": "ivory",
+          "price": 480,
+          "quantity": null
+        },
+        {
+          "good": "horseshoe",
+          "price": 282,
+          "quantity": null
+        },
+        {
+          "good": "wool",
+          "price": 156,
+          "quantity": null
+        },
+        {
+          "good": "carpets",
+          "price": 396,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_32",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Silvermoon trade manager in southern Pywel who trades goods near Breesman Pasture, where the spirited neighs of renowned steeds ring through the air.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "silvermoon",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_32",
+      "inventory": [
+        {
+          "good": "clothArmor",
+          "price": 190,
+          "quantity": 38
+        },
+        {
+          "good": "chainmail",
+          "price": 324,
+          "quantity": 28
+        },
+        {
+          "good": "horseshoe",
+          "price": 282,
+          "quantity": 60
+        },
+        {
+          "good": "wine",
+          "price": 264,
+          "quantity": null
+        },
+        {
+          "good": "cheese",
+          "price": 130,
+          "quantity": null
+        },
+        {
+          "good": "gunpowder",
+          "price": 336,
+          "quantity": null
+        },
+        {
+          "good": "cannon-powder",
+          "price": 360,
+          "quantity": null
+        },
+        {
+          "good": "resin",
+          "price": 28840,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_33",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A free trade manager in southern Pywel who trades goods along the roads of the quiet and peaceful Tariv.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "unknown",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_33",
+      "inventory": [
+        {
+          "good": "brimstone",
+          "price": 180,
+          "quantity": 80
+        },
+        {
+          "good": "flint-kit",
+          "price": 260,
+          "quantity": 26
+        },
+        {
+          "good": "ginseng",
+          "price": 312,
+          "quantity": null
+        },
+        {
+          "good": "lacquer",
+          "price": 372,
+          "quantity": null
+        },
+        {
+          "good": "nutritious-jerky",
+          "price": 204,
+          "quantity": null
+        },
+        {
+          "good": "wine",
+          "price": 264,
+          "quantity": null
+        },
+        {
+          "good": "eversnow-root",
+          "price": 96000,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_35",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Silvermoon trade manager in northern Pywel who trades goods at the Beighen Candlery, a lively workshop that produces premium natural candles to light up the harsh northern cold.",
+      "region": "pywel",
+      "area": "northern",
+      "faction": "silvermoon",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_35",
+      "inventory": [
+        {
+          "good": "silk",
+          "price": 348,
+          "quantity": 28
+        },
+        {
+          "good": "lacquer",
+          "price": 372,
+          "quantity": 18
+        },
+        {
+          "good": "wine",
+          "price": 264,
+          "quantity": null
+        },
+        {
+          "good": "ginseng",
+          "price": 312,
+          "quantity": null
+        },
+        {
+          "good": "tobacco",
+          "price": 288,
+          "quantity": null
+        },
+        {
+          "good": "flint-kit",
+          "price": 260,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_37",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Goldleaf trade manager in northern Pywel who trades a variety of goods near the Pailune East Gate, offering a sweeping view of a magnificent snow-capped mountain range just beyond the red-painted, sturdy palisade wall.",
+      "region": "pywel",
+      "area": "northern",
+      "faction": "goldleaf",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_37",
+      "inventory": [
+        {
+          "good": "nutritious-jerky",
+          "price": 204,
+          "quantity": 35
+        },
+        {
+          "good": "honey",
+          "price": 164,
+          "quantity": 48
+        },
+        {
+          "good": "pelt",
+          "price": 194,
+          "quantity": null
+        },
+        {
+          "good": "jade",
+          "price": 456,
+          "quantity": null
+        },
+        {
+          "good": "gun",
+          "price": 408,
+          "quantity": null
+        },
+        {
+          "good": "cannon-powder",
+          "price": 360,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_38",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A free trade manager in northern Pywel who trades goods along the path at the foot of the rugged Silver Wolf Mountain, braving the bitter cold and year-round snow.",
+      "region": "pywel",
+      "area": "northern",
+      "faction": "unknown",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_38",
+      "inventory": [
+        {
+          "good": "carpets",
+          "price": 396,
+          "quantity": 20
+        },
+        {
+          "good": "sword",
+          "price": 384,
+          "quantity": 18
+        },
+        {
+          "good": "paintings",
+          "price": 200,
+          "quantity": null
+        },
+        {
+          "good": "horseshoe",
+          "price": 282,
+          "quantity": null
+        },
+        {
+          "good": "gun",
+          "price": 408,
+          "quantity": null
+        },
+        {
+          "good": "cannon-powder",
+          "price": 360,
+          "quantity": null
+        },
+        {
+          "good": "code-of-solumen",
+          "price": 86400,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_40",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Goldleaf trade manager based in southern Pywel. With the heavy tension finally breaking and peace restored, they trade a variety of Trade Goods along the road to Trovak Camp.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "goldleaf",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_40",
+      "inventory": [
+        {
+          "good": "sugar",
+          "price": 228,
+          "quantity": 35
+        },
+        {
+          "good": "cheese",
+          "price": 130,
+          "quantity": 46
+        },
+        {
+          "good": "wool",
+          "price": 156,
+          "quantity": null
+        },
+        {
+          "good": "silk",
+          "price": 348,
+          "quantity": null
+        },
+        {
+          "good": "jade",
+          "price": 456,
+          "quantity": null
+        },
+        {
+          "good": "ivory",
+          "price": 480,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_41",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Silvermoon trade manager in southern Pywel who trades goods near Karin Quarry, a breathtaking site where a massive crane towers over carved, terraced white rock walls.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "silvermoon",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_41",
+      "inventory": [
+        {
+          "good": "glass",
+          "price": 252,
+          "quantity": 27
+        },
+        {
+          "good": "pelt",
+          "price": 194,
+          "quantity": 36
+        },
+        {
+          "good": "flint-kit",
+          "price": 260,
+          "quantity": 60
+        },
+        {
+          "good": "fish",
+          "price": 172,
+          "quantity": null
+        },
+        {
+          "good": "cheese",
+          "price": 130,
+          "quantity": null
+        },
+        {
+          "good": "nutritious-jerky",
+          "price": 204,
+          "quantity": null
+        },
+        {
+          "good": "wine",
+          "price": 264,
+          "quantity": null
+        },
+        {
+          "good": "prickly-pear-chocolate",
+          "price": 21500,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_43",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Goldleaf trade manager in southern Pywel who trades a variety of goods amidst the rugged energy of the Calphade Siege Armory, which produces weapons and armor.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "goldleaf",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_43",
+      "inventory": [
+        {
+          "good": "fish",
+          "price": 172,
+          "quantity": 37
+        },
+        {
+          "good": "nutritious-jerky",
+          "price": 204,
+          "quantity": 26
+        },
+        {
+          "good": "chainmail",
+          "price": 324,
+          "quantity": 60
+        },
+        {
+          "good": "carpets",
+          "price": 396,
+          "quantity": null
+        },
+        {
+          "good": "tobacco",
+          "price": 288,
+          "quantity": null
+        },
+        {
+          "good": "sword",
+          "price": 384,
+          "quantity": null
+        },
+        {
+          "good": "armor",
+          "price": 432,
+          "quantity": null
+        },
+        {
+          "good": "coolant",
+          "price": 22640,
+          "quantity": null
+        },
+        {
+          "good": "lightning-struck-jujube-tree",
+          "price": 67200,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_44",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Silvermoon trade manager in northern Pywel who trades goods along the fertile waterway path of the winding, cool Upper Nas River.",
+      "region": "pywel",
+      "area": "northern",
+      "faction": "silvermoon",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_44",
+      "inventory": [
+        {
+          "good": "pelt",
+          "price": 194,
+          "quantity": 29
+        },
+        {
+          "good": "horseshoe",
+          "price": 282,
+          "quantity": 35
+        },
+        {
+          "good": "sword",
+          "price": 384,
+          "quantity": null
+        },
+        {
+          "good": "armor",
+          "price": 432,
+          "quantity": null
+        },
+        {
+          "good": "fish",
+          "price": 172,
+          "quantity": null
+        },
+        {
+          "good": "nutritious-jerky",
+          "price": 204,
+          "quantity": null
+        },
+        {
+          "good": "pearl",
+          "price": 24000,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_45",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Redwind trade manager in northern Pywel who trades goods along the path to Vat'nholl Fortress, where the chill of the snowy mountains lingers and sturdy stone walls stand a lonely watch.",
+      "region": "pywel",
+      "area": "northern",
+      "faction": "redwind",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_45",
+      "inventory": [
+        {
+          "good": "carpets",
+          "price": 396,
+          "quantity": 17
+        },
+        {
+          "good": "ivory",
+          "price": 480,
+          "quantity": 19
+        },
+        {
+          "good": "sugar",
+          "price": 228,
+          "quantity": null
+        },
+        {
+          "good": "honey",
+          "price": 164,
+          "quantity": null
+        },
+        {
+          "good": "glass",
+          "price": 252,
+          "quantity": null
+        },
+        {
+          "good": "ceramic",
+          "price": 184,
+          "quantity": null
+        },
+        {
+          "good": "rock-salt",
+          "price": 23040,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_47",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Silvermoon trade manager in northern Pywel who trades goods at the heavily guarded, fortified gate leading to the imposing Fort Askelund.",
+      "region": "pywel",
+      "area": "northern",
+      "faction": "silvermoon",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_47",
+      "inventory": [
+        {
+          "good": "glowing-mushroom",
+          "price": 6400,
+          "quantity": 3
+        },
+        {
+          "good": "jade",
+          "price": 456,
+          "quantity": null
+        },
+        {
+          "good": "ivory",
+          "price": 480,
+          "quantity": null
+        },
+        {
+          "good": "sugar",
+          "price": 228,
+          "quantity": null
+        },
+        {
+          "good": "honey",
+          "price": 164,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_48",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Redwind trade manager in northern Pywel who trades goods along the road of Wayward Woods, a route lined with damp wetlands and dense thorny bushes.",
+      "region": "pywel",
+      "area": "northern",
+      "faction": "redwind",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_48",
+      "inventory": [
+        {
+          "good": "glowing-mushroom",
+          "price": 6400,
+          "quantity": 3
+        },
+        {
+          "good": "flour",
+          "price": 120,
+          "quantity": null
+        },
+        {
+          "good": "cheese",
+          "price": 130,
+          "quantity": null
+        },
+        {
+          "good": "wool",
+          "price": 156,
+          "quantity": null
+        },
+        {
+          "good": "silk",
+          "price": 348,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_49",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Goldleaf trade manager in northern Pywel who trades goods near Svinholt Ranch, a place filled with enough warmth to help survive the winter despite the bitter snowstorms.",
+      "region": "pywel",
+      "area": "northern",
+      "faction": "goldleaf",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_49",
+      "inventory": [
+        {
+          "good": "flour",
+          "price": 120,
+          "quantity": 49
+        },
+        {
+          "good": "cheese",
+          "price": 130,
+          "quantity": 49
+        },
+        {
+          "good": "nutritious-jerky",
+          "price": 204,
+          "quantity": 95
+        },
+        {
+          "good": "clothArmor",
+          "price": 190,
+          "quantity": null
+        },
+        {
+          "good": "horseshoe",
+          "price": 282,
+          "quantity": null
+        },
+        {
+          "good": "ivory",
+          "price": 480,
+          "quantity": null
+        },
+        {
+          "good": "flint-kit",
+          "price": 260,
+          "quantity": null
+        },
+        {
+          "good": "scorpion-in-amber",
+          "price": 47040,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_50",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Silvermoon trade manager in northern Pywel who trades goods around the safe Beast Hunters' Camp, built with a sturdy fence to block out wild animals.",
+      "region": "pywel",
+      "area": "northern",
+      "faction": "silvermoon",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_50",
+      "inventory": [
+        {
+          "good": "ceramic",
+          "price": 184,
+          "quantity": 38
+        },
+        {
+          "good": "paintings",
+          "price": 200,
+          "quantity": 28
+        },
+        {
+          "good": "brimstone",
+          "price": 180,
+          "quantity": null
+        },
+        {
+          "good": "flint-kit",
+          "price": 260,
+          "quantity": null
+        },
+        {
+          "good": "wine",
+          "price": 264,
+          "quantity": null
+        },
+        {
+          "good": "ginseng",
+          "price": 312,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_52",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A free trade manager in northern Pywel who trades a variety of goods at the entrance to Odeck, where forgotten tales and bustling crowds meet.",
+      "region": "pywel",
+      "area": "northern",
+      "faction": "unknown",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_52",
+      "inventory": [
+        {
+          "good": "tobacco",
+          "price": 288,
+          "quantity": 27
+        },
+        {
+          "good": "pelt",
+          "price": 194,
+          "quantity": 25
+        },
+        {
+          "good": "fish",
+          "price": 172,
+          "quantity": 60
+        },
+        {
+          "good": "clothArmor",
+          "price": 190,
+          "quantity": null
+        },
+        {
+          "good": "horseshoe",
+          "price": 282,
+          "quantity": null
+        },
+        {
+          "good": "ivory",
+          "price": 480,
+          "quantity": null
+        },
+        {
+          "good": "chainmail",
+          "price": 324,
+          "quantity": null
+        },
+        {
+          "good": "ceremonial-bowl",
+          "price": 36480,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_53",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A free trade manager at the Pailune trading post who trades goods in Pailune, an area bustling with proud people beneath majestic, massive walls.",
+      "region": "pywel",
+      "area": null,
+      "faction": "unknown",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_53",
+      "inventory": [
+        {
+          "good": "lacquer",
+          "price": 372,
+          "quantity": 50
+        },
+        {
+          "good": "fish",
+          "price": 172,
+          "quantity": 100
+        },
+        {
+          "good": "carpets",
+          "price": 396,
+          "quantity": 75
+        },
+        {
+          "good": "silk",
+          "price": 348,
+          "quantity": 100
+        },
+        {
+          "good": "wool",
+          "price": 156,
+          "quantity": 150
+        },
+        {
+          "good": "brimstone",
+          "price": 180,
+          "quantity": 100
+        },
+        {
+          "good": "tobacco",
+          "price": 288,
+          "quantity": null
+        },
+        {
+          "good": "ginseng",
+          "price": 312,
+          "quantity": null
+        },
+        {
+          "good": "sugar",
+          "price": 228,
+          "quantity": null
+        },
+        {
+          "good": "flint-kit",
+          "price": 260,
+          "quantity": null
+        },
+        {
+          "good": "jade",
+          "price": 456,
+          "quantity": null
+        },
+        {
+          "good": "gunpowder",
+          "price": 336,
+          "quantity": null
+        },
+        {
+          "good": "cannon-powder",
+          "price": 360,
+          "quantity": null
+        },
+        {
+          "good": "horseshoe",
+          "price": 282,
+          "quantity": null
+        },
+        {
+          "good": "clothArmor",
+          "price": 190,
+          "quantity": null
+        },
+        {
+          "good": "chainmail",
+          "price": 324,
+          "quantity": null
+        },
+        {
+          "good": "ceremonial-bowl",
+          "price": 36480,
+          "quantity": null
+        },
+        {
+          "good": "white-deer-hide",
+          "price": 72000,
+          "quantity": null
+        },
+        {
+          "good": "rock-salt",
+          "price": 23040,
+          "quantity": null
+        },
+        {
+          "good": "premium-tool-bundle",
+          "price": 21120,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_55",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Goldleaf trade manager in southern Pywel who trades a variety of goods at Cornfield Farmhouse, a place where machines are distrusted and traditional hard labor is relied upon.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "goldleaf",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_55",
+      "inventory": [
+        {
+          "good": "flour",
+          "price": 120,
+          "quantity": 46
+        },
+        {
+          "good": "cheese",
+          "price": 130,
+          "quantity": 46
+        },
+        {
+          "good": "tobacco",
+          "price": 288,
+          "quantity": null
+        },
+        {
+          "good": "ivory",
+          "price": 480,
+          "quantity": null
+        },
+        {
+          "good": "wool",
+          "price": 156,
+          "quantity": null
+        },
+        {
+          "good": "pelt",
+          "price": 194,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_57",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Redwind trade manager in southern Pywel who trades goods near Roadside Watchtower, a sturdy structure built with red earthen walls that overlooks the vast wasteland.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "redwind",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_57",
+      "inventory": [
+        {
+          "good": "tobacco",
+          "price": 288,
+          "quantity": 27
+        },
+        {
+          "good": "flint-kit",
+          "price": 260,
+          "quantity": 25
+        },
+        {
+          "good": "fish",
+          "price": 172,
+          "quantity": null
+        },
+        {
+          "good": "nutritious-jerky",
+          "price": 204,
+          "quantity": null
+        },
+        {
+          "good": "wool",
+          "price": 156,
+          "quantity": null
+        },
+        {
+          "good": "pelt",
+          "price": 194,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_59",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Silvermoon trade manager in southern Pywel who trades goods near Marni's Outpost, where military supplies and materials are secretly transported even during the chaotic tides of war.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "silvermoon",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_59",
+      "inventory": [
+        {
+          "good": "chainmail",
+          "price": 324,
+          "quantity": 40
+        },
+        {
+          "good": "clothArmor",
+          "price": 190,
+          "quantity": 46
+        },
+        {
+          "good": "gunpowder",
+          "price": 336,
+          "quantity": null
+        },
+        {
+          "good": "cannon-powder",
+          "price": 360,
+          "quantity": null
+        },
+        {
+          "good": "armor",
+          "price": 432,
+          "quantity": null
+        },
+        {
+          "good": "sword",
+          "price": 384,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_61",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Goldleaf trade manager in southern Pywel who trades a variety of goods along the path around Dewhaven Logging Camp, where logs are constantly transported.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "goldleaf",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_61",
+      "inventory": [
+        {
+          "good": "honey",
+          "price": 164,
+          "quantity": 36
+        },
+        {
+          "good": "ginseng",
+          "price": 312,
+          "quantity": 28
+        },
+        {
+          "good": "gun",
+          "price": 408,
+          "quantity": null
+        },
+        {
+          "good": "chainmail",
+          "price": 324,
+          "quantity": null
+        },
+        {
+          "good": "cheese",
+          "price": 130,
+          "quantity": null
+        },
+        {
+          "good": "pelt",
+          "price": 194,
+          "quantity": null
+        },
+        {
+          "good": "rock-salt",
+          "price": 23040,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_62",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A free trade manager in southern Pywel who trades goods along the pass to Hushwind Hills, where relentless, biting winds make travel treacherous.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "unknown",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_62",
+      "inventory": [
+        {
+          "good": "fish",
+          "price": 172,
+          "quantity": 35
+        },
+        {
+          "good": "cheese",
+          "price": 130,
+          "quantity": 46
+        },
+        {
+          "good": "honey",
+          "price": 164,
+          "quantity": null
+        },
+        {
+          "good": "gunpowder",
+          "price": 336,
+          "quantity": null
+        },
+        {
+          "good": "wool",
+          "price": 156,
+          "quantity": null
+        },
+        {
+          "good": "jade",
+          "price": 456,
+          "quantity": null
+        },
+        {
+          "good": "bottled-ship",
+          "price": 33600,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_63",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Redwind trade manager in southern Pywel who trades goods near the road to Marni Mechworks, which spews out exhaust fumes and the bizarre sounds of iron machinery.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "redwind",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_63",
+      "inventory": [
+        {
+          "good": "flint-kit",
+          "price": 260,
+          "quantity": 30
+        },
+        {
+          "good": "armor",
+          "price": 432,
+          "quantity": 20
+        },
+        {
+          "good": "tobacco",
+          "price": 288,
+          "quantity": null
+        },
+        {
+          "good": "cheese",
+          "price": 130,
+          "quantity": null
+        },
+        {
+          "good": "flour",
+          "price": 120,
+          "quantity": null
+        },
+        {
+          "good": "gun",
+          "price": 408,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_65",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Silvermoon trade manager in southern Pywel who trades goods at the Coast Windmill Watchtower, where windmill blades spinning endlessly in the harsh sea breeze create a spectacular sight along the coastline.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "silvermoon",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_65",
+      "inventory": [
+        {
+          "good": "paintings",
+          "price": 200,
+          "quantity": 40
+        },
+        {
+          "good": "ceramic",
+          "price": 184,
+          "quantity": 38
+        },
+        {
+          "good": "sword",
+          "price": 384,
+          "quantity": null
+        },
+        {
+          "good": "sugar",
+          "price": 228,
+          "quantity": null
+        },
+        {
+          "good": "salt",
+          "price": 144,
+          "quantity": null
+        },
+        {
+          "good": "silk",
+          "price": 348,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_68",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A free trade manager in southern Pywel who trades goods along the roads surrounding the Delesyian Ruins, a route frequently traveled by scholars and excavation workers drawn by the unearthing of ancient relics.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "unknown",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_68",
+      "inventory": [
+        {
+          "good": "ivory",
+          "price": 480,
+          "quantity": 16
+        },
+        {
+          "good": "jade",
+          "price": 456,
+          "quantity": 15
+        },
+        {
+          "good": "sugar",
+          "price": 228,
+          "quantity": null
+        },
+        {
+          "good": "honey",
+          "price": 164,
+          "quantity": null
+        },
+        {
+          "good": "gunpowder",
+          "price": 336,
+          "quantity": null
+        },
+        {
+          "good": "nutritious-jerky",
+          "price": 204,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_70",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Goldleaf trade manager in southern Pywel who trades goods at the entrance of the tranquil Grey Forest, where grey thickets and rugged rock hills create a mysterious atmosphere.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "goldleaf",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_70",
+      "inventory": [
+        {
+          "good": "honey",
+          "price": 164,
+          "quantity": 35
+        },
+        {
+          "good": "cheese",
+          "price": 130,
+          "quantity": 29
+        },
+        {
+          "good": "lacquer",
+          "price": 372,
+          "quantity": null
+        },
+        {
+          "good": "ceramic",
+          "price": 184,
+          "quantity": null
+        },
+        {
+          "good": "flint-kit",
+          "price": 260,
+          "quantity": null
+        },
+        {
+          "good": "flour",
+          "price": 120,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_74",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Silvermoon trade manager in southern Pywel who trades goods at the Delesyia West Gate, a place filled with spectacular scientific technology and machines.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "silvermoon",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_74",
+      "inventory": [
+        {
+          "good": "armor",
+          "price": 432,
+          "quantity": 20
+        },
+        {
+          "good": "paintings",
+          "price": 200,
+          "quantity": 30
+        },
+        {
+          "good": "flour",
+          "price": 120,
+          "quantity": null
+        },
+        {
+          "good": "jade",
+          "price": 456,
+          "quantity": null
+        },
+        {
+          "good": "honey",
+          "price": 164,
+          "quantity": null
+        },
+        {
+          "good": "ivory",
+          "price": 480,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_75",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A free trade manager in southern Pywel who trades goods around Silverbrook Ruins, an area overgrown with desolate thickets and crumbling debris.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "unknown",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_75",
+      "inventory": [
+        {
+          "good": "sugar",
+          "price": 228,
+          "quantity": 48
+        },
+        {
+          "good": "gunpowder",
+          "price": 336,
+          "quantity": 29
+        },
+        {
+          "good": "ivory",
+          "price": 480,
+          "quantity": null
+        },
+        {
+          "good": "salt",
+          "price": 144,
+          "quantity": null
+        },
+        {
+          "good": "ginseng",
+          "price": 312,
+          "quantity": null
+        },
+        {
+          "good": "armor",
+          "price": 432,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_76",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Goldleaf trade manager in southern Pywel who trades goods around the Steelspike Armory, an area bustling with military supplies.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "goldleaf",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_76",
+      "inventory": [
+        {
+          "good": "sugar",
+          "price": 228,
+          "quantity": 40
+        },
+        {
+          "good": "salt",
+          "price": 144,
+          "quantity": 50
+        },
+        {
+          "good": "gun",
+          "price": 408,
+          "quantity": 30
+        },
+        {
+          "good": "fish",
+          "price": 172,
+          "quantity": null
+        },
+        {
+          "good": "ginseng",
+          "price": 312,
+          "quantity": null
+        },
+        {
+          "good": "gunpowder",
+          "price": 336,
+          "quantity": null
+        },
+        {
+          "good": "chainmail",
+          "price": 324,
+          "quantity": null
+        },
+        {
+          "good": "divine-mushrooms",
+          "price": 28800,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_77",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Silvermoon trade manager in southern Pywel who trades goods at the entrance to Fort Musket, where the scent of gunpowder lingers and the supply of heavy defensive equipment never ceases.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "silvermoon",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_77",
+      "inventory": [
+        {
+          "good": "chainmail",
+          "price": 324,
+          "quantity": 26
+        },
+        {
+          "good": "horseshoe",
+          "price": 282,
+          "quantity": 30
+        },
+        {
+          "good": "cheese",
+          "price": 130,
+          "quantity": null
+        },
+        {
+          "good": "gunpowder",
+          "price": 336,
+          "quantity": null
+        },
+        {
+          "good": "gun",
+          "price": 408,
+          "quantity": null
+        },
+        {
+          "good": "cannon-powder",
+          "price": 360,
+          "quantity": null
+        },
+        {
+          "good": "compass",
+          "price": 38400,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "1.16.04",
+      "sourceUpdatedAt": "August 3, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_79",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A free trade manager in Crimson Desert who trades a variety of goods along the path to the Well of Patience, which provides much-needed relief on a thirsty desert journey.",
+      "region": "crimson desert",
+      "area": null,
+      "faction": "unknown",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_79",
+      "inventory": [
+        {
+          "good": "lacquer",
+          "price": 372,
+          "quantity": 19
+        },
+        {
+          "good": "sword",
+          "price": 384,
+          "quantity": 17
+        },
+        {
+          "good": "jade",
+          "price": 456,
+          "quantity": null
+        },
+        {
+          "good": "tobacco",
+          "price": 288,
+          "quantity": null
+        },
+        {
+          "good": "ginseng",
+          "price": 312,
+          "quantity": null
+        },
+        {
+          "good": "salt",
+          "price": 144,
+          "quantity": null
+        },
+        {
+          "good": "freezing-stone",
+          "price": 57600,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_80",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Silvermoon trade manager in southern Pywel who trades goods on the road in front of the grand Izvatu Fortress, a heavily guarded area frequently traveled to by military wagons.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "silvermoon",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_80",
+      "inventory": [
+        {
+          "good": "clothArmor",
+          "price": 190,
+          "quantity": 35
+        },
+        {
+          "good": "paintings",
+          "price": 200,
+          "quantity": 18
+        },
+        {
+          "good": "honey",
+          "price": 164,
+          "quantity": null
+        },
+        {
+          "good": "brimstone",
+          "price": 180,
+          "quantity": null
+        },
+        {
+          "good": "carpets",
+          "price": 396,
+          "quantity": null
+        },
+        {
+          "good": "sword",
+          "price": 384,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_82",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A free trade manager in Crimson Desert who trades a variety of goods along the streets of Muiquun, where a desert stream flows but suspicious crowds linger.",
+      "region": "crimson desert",
+      "area": null,
+      "faction": "unknown",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_82",
+      "inventory": [
+        {
+          "good": "tobacco",
+          "price": 288,
+          "quantity": 26
+        },
+        {
+          "good": "horseshoe",
+          "price": 282,
+          "quantity": 29
+        },
+        {
+          "good": "sword",
+          "price": 384,
+          "quantity": null
+        },
+        {
+          "good": "armor",
+          "price": 432,
+          "quantity": null
+        },
+        {
+          "good": "paintings",
+          "price": 200,
+          "quantity": null
+        },
+        {
+          "good": "lacquer",
+          "price": 372,
+          "quantity": null
+        },
+        {
+          "good": "white-deer-hide",
+          "price": 72000,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_83",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Silvermoon trade manager in Crimson Desert who trades goods on the path just outside a heavily guarded mountain fort, where magnificent red rocks form a massive barrier.",
+      "region": "crimson desert",
+      "area": null,
+      "faction": "silvermoon",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_83",
+      "inventory": [
+        {
+          "good": "glass",
+          "price": 252,
+          "quantity": 49
+        },
+        {
+          "good": "silk",
+          "price": 348,
+          "quantity": 28
+        },
+        {
+          "good": "horseshoe",
+          "price": 282,
+          "quantity": 25
+        },
+        {
+          "good": "flour",
+          "price": 120,
+          "quantity": null
+        },
+        {
+          "good": "honey",
+          "price": 164,
+          "quantity": null
+        },
+        {
+          "good": "ginseng",
+          "price": 312,
+          "quantity": null
+        },
+        {
+          "good": "nutritious-jerky",
+          "price": 204,
+          "quantity": null
+        },
+        {
+          "good": "tobacco",
+          "price": 288,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_84",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Redwind trade manager in the Crimson Desert who trades goods at the path leading to the Hyena Den, nestled between red cliffs swept by dry sandstorms—a place where the raw conflict of the barren land is sensed firsthand.",
+      "region": "crimson desert",
+      "area": null,
+      "faction": "redwind",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_84",
+      "inventory": [
+        {
+          "good": "jade",
+          "price": 456,
+          "quantity": 28
+        },
+        {
+          "good": "ivory",
+          "price": 480,
+          "quantity": 18
+        },
+        {
+          "good": "fish",
+          "price": 172,
+          "quantity": null
+        },
+        {
+          "good": "nutritious-jerky",
+          "price": 204,
+          "quantity": null
+        },
+        {
+          "good": "chainmail",
+          "price": 324,
+          "quantity": null
+        },
+        {
+          "good": "pelt",
+          "price": 194,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "1.18.01",
+      "sourceUpdatedAt": "August 16, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_85",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A free trade manager in Crimson Desert who trades goods around the Rockshard Mountain ironcrawler station, where railway smoke billows out below the towering rocky mountain.",
+      "region": "crimson desert",
+      "area": null,
+      "faction": "unknown",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_85",
+      "inventory": [
+        {
+          "good": "honey",
+          "price": 164,
+          "quantity": 38
+        },
+        {
+          "good": "clothArmor",
+          "price": 190,
+          "quantity": 37
+        },
+        {
+          "good": "sugar",
+          "price": 228,
+          "quantity": null
+        },
+        {
+          "good": "chainmail",
+          "price": 324,
+          "quantity": null
+        },
+        {
+          "good": "glass",
+          "price": 252,
+          "quantity": null
+        },
+        {
+          "good": "flint-kit",
+          "price": 260,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_86",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A free trade manager in Crimson Desert who trades goods at the entrance to Timeworn Ruins, an area frequently visited by scholars and travelers drawn by the clues of ancient relics half-buried in the sand.",
+      "region": "crimson desert",
+      "area": null,
+      "faction": "unknown",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_86",
+      "inventory": [
+        {
+          "good": "ceramic",
+          "price": 184,
+          "quantity": 70
+        },
+        {
+          "good": "brimstone",
+          "price": 180,
+          "quantity": 18
+        },
+        {
+          "good": "cheese",
+          "price": 130,
+          "quantity": null
+        },
+        {
+          "good": "silk",
+          "price": 348,
+          "quantity": null
+        },
+        {
+          "good": "carpets",
+          "price": 396,
+          "quantity": null
+        },
+        {
+          "good": "gunpowder",
+          "price": 336,
+          "quantity": null
+        },
+        {
+          "good": "frost-ghost-s-tear",
+          "price": 81600,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_88",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Goldleaf trade manager in Crimson Desert who trades a variety of goods along the roadside of the barren Sandshift Village, where the sands endlessly fall.",
+      "region": "crimson desert",
+      "area": null,
+      "faction": "goldleaf",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_88",
+      "inventory": [
+        {
+          "good": "cheese",
+          "price": 130,
+          "quantity": 65
+        },
+        {
+          "good": "salt",
+          "price": 144,
+          "quantity": 70
+        },
+        {
+          "good": "clothArmor",
+          "price": 190,
+          "quantity": null
+        },
+        {
+          "good": "glass",
+          "price": 252,
+          "quantity": null
+        },
+        {
+          "good": "jade",
+          "price": 456,
+          "quantity": null
+        },
+        {
+          "good": "gun",
+          "price": 408,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_89",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A free trade manager in Crimson Desert who trades goods along the path to Wildbloom Springs, an essential stop for merchants where rare wildflowers and clear water spring up in the middle of the desert.",
+      "region": "crimson desert",
+      "area": null,
+      "faction": "unknown",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_89",
+      "inventory": [
+        {
+          "good": "wine",
+          "price": 264,
+          "quantity": 40
+        },
+        {
+          "good": "nutritious-jerky",
+          "price": 204,
+          "quantity": 50
+        },
+        {
+          "good": "salt",
+          "price": 144,
+          "quantity": null
+        },
+        {
+          "good": "jade",
+          "price": 456,
+          "quantity": null
+        },
+        {
+          "good": "ivory",
+          "price": 480,
+          "quantity": null
+        },
+        {
+          "good": "armor",
+          "price": 432,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_91",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A free trade manager in Crimson Desert who trades goods along the grim and desolate roadside of Hangman's Pass, an area marked by the warnings of outlaws.",
+      "region": "crimson desert",
+      "area": null,
+      "faction": "unknown",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_91",
+      "inventory": [
+        {
+          "good": "pelt",
+          "price": 194,
+          "quantity": 39
+        },
+        {
+          "good": "sword",
+          "price": 384,
+          "quantity": 20
+        },
+        {
+          "good": "honey",
+          "price": 164,
+          "quantity": null
+        },
+        {
+          "good": "wine",
+          "price": 264,
+          "quantity": null
+        },
+        {
+          "good": "fish",
+          "price": 172,
+          "quantity": null
+        },
+        {
+          "good": "salt",
+          "price": 144,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_92",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Silvermoon trade manager in Crimson Desert who trades goods along the path to sturdy Fort Manub, a stronghold of desert defense frequented by an endless procession of military wagons.",
+      "region": "crimson desert",
+      "area": null,
+      "faction": "silvermoon",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_92",
+      "inventory": [
+        {
+          "good": "silk",
+          "price": 348,
+          "quantity": 29
+        },
+        {
+          "good": "clothArmor",
+          "price": 190,
+          "quantity": 37
+        },
+        {
+          "good": "brimstone",
+          "price": 180,
+          "quantity": null
+        },
+        {
+          "good": "flint-kit",
+          "price": 260,
+          "quantity": null
+        },
+        {
+          "good": "cheese",
+          "price": 130,
+          "quantity": null
+        },
+        {
+          "good": "wine",
+          "price": 264,
+          "quantity": null
+        },
+        {
+          "good": "code-of-solumen",
+          "price": 86400,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_93",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Redwind trade manager in Crimson Desert who trades goods at the entrance of the quiet village of Batihar, where desert sandstorms blow.",
+      "region": "crimson desert",
+      "area": null,
+      "faction": "redwind",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_93",
+      "inventory": [
+        {
+          "good": "gun",
+          "price": 408,
+          "quantity": 27
+        },
+        {
+          "good": "sword",
+          "price": 384,
+          "quantity": 29
+        },
+        {
+          "good": "flour",
+          "price": 120,
+          "quantity": null
+        },
+        {
+          "good": "salt",
+          "price": 144,
+          "quantity": null
+        },
+        {
+          "good": "wool",
+          "price": 156,
+          "quantity": null
+        },
+        {
+          "good": "tobacco",
+          "price": 288,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_95",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Silvermoon trade manager in Crimson Desert who trades goods along the plaza avenue of the Crimson Mountains ironcrawler station, where steam transport wagons busily arrive beneath the magnificent rocky mountains.",
+      "region": "crimson desert",
+      "area": null,
+      "faction": "silvermoon",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_95",
+      "inventory": [
+        {
+          "good": "paintings",
+          "price": 200,
+          "quantity": 38
+        },
+        {
+          "good": "ceramic",
+          "price": 184,
+          "quantity": 48
+        },
+        {
+          "good": "silk",
+          "price": 348,
+          "quantity": 25
+        },
+        {
+          "good": "flour",
+          "price": 120,
+          "quantity": null
+        },
+        {
+          "good": "honey",
+          "price": 164,
+          "quantity": null
+        },
+        {
+          "good": "jade",
+          "price": 456,
+          "quantity": null
+        },
+        {
+          "good": "sword",
+          "price": 384,
+          "quantity": null
+        },
+        {
+          "good": "armor",
+          "price": 432,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_96",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Redwind trade manager in Crimson Desert who trades goods at the desert oasis, the sole place amidst the scorching sands where verdant life springs forth.",
+      "region": "crimson desert",
+      "area": null,
+      "faction": "redwind",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_96",
+      "inventory": [
+        {
+          "good": "varnian-water",
+          "price": 46080,
+          "quantity": 1
+        },
+        {
+          "good": "cheese",
+          "price": 130,
+          "quantity": null
+        },
+        {
+          "good": "honey",
+          "price": 164,
+          "quantity": null
+        },
+        {
+          "good": "wine",
+          "price": 264,
+          "quantity": null
+        },
+        {
+          "good": "silk",
+          "price": 348,
+          "quantity": null
+        },
+        {
+          "good": "lacquer",
+          "price": 372,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_97",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A free trade manager in the Crimson Desert who trades a variety of goods along the Saltroad, a historic route marked by the ancient footsteps of merchant caravans.",
+      "region": "crimson desert",
+      "area": null,
+      "faction": "unknown",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_97",
+      "inventory": [
+        {
+          "good": "gunpowder",
+          "price": 336,
+          "quantity": 26
+        },
+        {
+          "good": "salt",
+          "price": 144,
+          "quantity": 36
+        },
+        {
+          "good": "clothArmor",
+          "price": 190,
+          "quantity": null
+        },
+        {
+          "good": "ivory",
+          "price": 480,
+          "quantity": null
+        },
+        {
+          "good": "flour",
+          "price": 120,
+          "quantity": null
+        },
+        {
+          "good": "flint-kit",
+          "price": 260,
+          "quantity": null
+        },
+        {
+          "good": "paintings",
+          "price": 200,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_98",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A free trade manager in southern Pywel who trades goods along a path where dazzling white limestone terraces and blue waters blend to create a peculiar landscape.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "unknown",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_98",
+      "inventory": [
+        {
+          "good": "honey",
+          "price": 164,
+          "quantity": 35
+        },
+        {
+          "good": "paintings",
+          "price": 200,
+          "quantity": 39
+        },
+        {
+          "good": "fish",
+          "price": 172,
+          "quantity": null
+        },
+        {
+          "good": "lacquer",
+          "price": 372,
+          "quantity": null
+        },
+        {
+          "good": "horseshoe",
+          "price": 282,
+          "quantity": null
+        },
+        {
+          "good": "ivory",
+          "price": 480,
+          "quantity": null
+        },
+        {
+          "good": "frost-ghost-s-tear",
+          "price": 81600,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_100",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Goldleaf trade manager in Crimson Desert who trades goods along the path to the Great Gate of Urdavah, a thoroughfare connecting the desert to the outside world that is bustling with transport wagons.",
+      "region": "crimson desert",
+      "area": null,
+      "faction": "goldleaf",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_100",
+      "inventory": [
+        {
+          "good": "cheese",
+          "price": 130,
+          "quantity": 50
+        },
+        {
+          "good": "sugar",
+          "price": 228,
+          "quantity": 37
+        },
+        {
+          "good": "wool",
+          "price": 156,
+          "quantity": null
+        },
+        {
+          "good": "lacquer",
+          "price": 372,
+          "quantity": null
+        },
+        {
+          "good": "pelt",
+          "price": 194,
+          "quantity": null
+        },
+        {
+          "good": "carpets",
+          "price": 396,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_102",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Redwind trade manager in Crimson Desert who trades goods along the Saltroad, a route obstructed by endless white salt dust and scorching heat.",
+      "region": "crimson desert",
+      "area": null,
+      "faction": "redwind",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_102",
+      "inventory": [
+        {
+          "good": "tobacco",
+          "price": 288,
+          "quantity": 19
+        },
+        {
+          "good": "sword",
+          "price": 384,
+          "quantity": 17
+        },
+        {
+          "good": "sugar",
+          "price": 228,
+          "quantity": null
+        },
+        {
+          "good": "wool",
+          "price": 156,
+          "quantity": null
+        },
+        {
+          "good": "clothArmor",
+          "price": 190,
+          "quantity": null
+        },
+        {
+          "good": "chainmail",
+          "price": 324,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "1.18.01",
+      "sourceUpdatedAt": "August 16, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_103",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Goldleaf trade manager in southern Pywel who trades goods along the path to Everfrost, where blizzards rage and a freezing chill lingers.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "goldleaf",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_103",
+      "inventory": [
+        {
+          "good": "eversnow-root",
+          "price": 96000,
+          "quantity": 1
+        },
+        {
+          "good": "wool",
+          "price": 156,
+          "quantity": null
+        },
+        {
+          "good": "pelt",
+          "price": 194,
+          "quantity": null
+        },
+        {
+          "good": "tobacco",
+          "price": 288,
+          "quantity": null
+        },
+        {
+          "good": "carpets",
+          "price": 396,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_104",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Silvermoon trade manager based in southern Pywel.\nThey trade goods along the road to Nectarwood Apiary, where the sweet scent of honey always drifts delightfully on the breeze.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "silvermoon",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_104",
+      "inventory": [
+        {
+          "good": "queen-bee-honey-extract",
+          "price": 48000,
+          "quantity": 2
+        },
+        {
+          "good": "ivory",
+          "price": 480,
+          "quantity": null
+        },
+        {
+          "good": "wine",
+          "price": 264,
+          "quantity": null
+        },
+        {
+          "good": "fish",
+          "price": 172,
+          "quantity": null
+        },
+        {
+          "good": "flour",
+          "price": 120,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_105",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A free trade manager in southern Pywel who trades goods across Greenfield Highlands, where vibrant green thickets and dense ancient trees stretch endlessly along the rolling hills.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "unknown",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_105",
+      "inventory": [
+        {
+          "good": "divine-mushrooms",
+          "price": 28800,
+          "quantity": 3
+        },
+        {
+          "good": "gunpowder",
+          "price": 336,
+          "quantity": null
+        },
+        {
+          "good": "gun",
+          "price": 408,
+          "quantity": null
+        },
+        {
+          "good": "sword",
+          "price": 384,
+          "quantity": null
+        },
+        {
+          "good": "flour",
+          "price": 120,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_106",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A free trade manager in southern Pywel who trades goods along the road around the Ruined Chapel, a location that still serves as a shortcut despite being reduced to desolate ruins.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "unknown",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_106",
+      "inventory": [
+        {
+          "good": "code-of-solumen",
+          "price": 86400,
+          "quantity": 1
+        },
+        {
+          "good": "lacquer",
+          "price": 372,
+          "quantity": null
+        },
+        {
+          "good": "ivory",
+          "price": 480,
+          "quantity": null
+        },
+        {
+          "good": "jade",
+          "price": 456,
+          "quantity": null
+        },
+        {
+          "good": "wine",
+          "price": 264,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_108",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A free trade manager in southern Pywel who trades goods along the path to the Argent Peaks, where icy winds rage and a treacherous journey through the snowy mountains begins.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "unknown",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_108",
+      "inventory": [
+        {
+          "good": "white-deer-hide",
+          "price": 72000,
+          "quantity": 1
+        },
+        {
+          "good": "flint-kit",
+          "price": 260,
+          "quantity": null
+        },
+        {
+          "good": "sugar",
+          "price": 228,
+          "quantity": null
+        },
+        {
+          "good": "honey",
+          "price": 164,
+          "quantity": null
+        },
+        {
+          "good": "wool",
+          "price": 156,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_110",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Silvermoon trade manager in southern Pywel who trades goods near Fort Anvil, perched high above Hernand and constantly maintaining a strict watch over the area.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "silvermoon",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_110",
+      "inventory": [
+        {
+          "good": "wool",
+          "price": 156,
+          "quantity": 46
+        },
+        {
+          "good": "silk",
+          "price": 348,
+          "quantity": 27
+        },
+        {
+          "good": "sugar",
+          "price": 228,
+          "quantity": null
+        },
+        {
+          "good": "honey",
+          "price": 164,
+          "quantity": null
+        },
+        {
+          "good": "jade",
+          "price": 456,
+          "quantity": null
+        },
+        {
+          "good": "ivory",
+          "price": 480,
+          "quantity": null
+        },
+        {
+          "good": "pearl",
+          "price": 24000,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_111",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Redwind trade manager in southern Pywel who trades goods at the entrance to the Calphade training field, an area filled with strict discipline and the resounding shouts of soldiers.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "redwind",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_111",
+      "inventory": [
+        {
+          "good": "cannon-powder",
+          "price": 360,
+          "quantity": 20
+        },
+        {
+          "good": "gun",
+          "price": 408,
+          "quantity": 19
+        },
+        {
+          "good": "fish",
+          "price": 172,
+          "quantity": null
+        },
+        {
+          "good": "wine",
+          "price": 264,
+          "quantity": null
+        },
+        {
+          "good": "clothArmor",
+          "price": 190,
+          "quantity": null
+        },
+        {
+          "good": "brimstone",
+          "price": 180,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "1.16.04",
+      "sourceUpdatedAt": "August 3, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_112",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Goldleaf trade manager in southern Pywel who trades a variety of goods along the roads around Calphade Northern Depot, an area bustling with armed soldiers and transport supplies due to frequent war.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "goldleaf",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_112",
+      "inventory": [
+        {
+          "good": "clothArmor",
+          "price": 190,
+          "quantity": 70
+        },
+        {
+          "good": "chainmail",
+          "price": 324,
+          "quantity": 29
+        },
+        {
+          "good": "glass",
+          "price": 252,
+          "quantity": null
+        },
+        {
+          "good": "ceramic",
+          "price": 184,
+          "quantity": null
+        },
+        {
+          "good": "carpets",
+          "price": 396,
+          "quantity": null
+        },
+        {
+          "good": "tobacco",
+          "price": 288,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_113",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Silvermoon trade manager in southern Pywel who trades goods at Nightfell Expedition Camp, which is frequently visited by expedition workers and scholars seeking to excavate mysterious traces.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "silvermoon",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_113",
+      "inventory": [
+        {
+          "good": "compass",
+          "price": 38400,
+          "quantity": 2
+        },
+        {
+          "good": "lacquer",
+          "price": 372,
+          "quantity": null
+        },
+        {
+          "good": "gunpowder",
+          "price": 336,
+          "quantity": null
+        },
+        {
+          "good": "tobacco",
+          "price": 288,
+          "quantity": null
+        },
+        {
+          "good": "sugar",
+          "price": 228,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_115",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Redwind trade manager in southern Pywel who trades goods along the treacherous path of Frosthold Pass, a route swept by cold winds and blanketed in white frost.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "redwind",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_115",
+      "inventory": [
+        {
+          "good": "freezing-stone",
+          "price": 57600,
+          "quantity": 1
+        },
+        {
+          "good": "flint-kit",
+          "price": 260,
+          "quantity": null
+        },
+        {
+          "good": "ivory",
+          "price": 480,
+          "quantity": null
+        },
+        {
+          "good": "pelt",
+          "price": 194,
+          "quantity": null
+        },
+        {
+          "good": "wool",
+          "price": 156,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "1.18.01",
+      "sourceUpdatedAt": "August 16, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_118",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Goldleaf trade manager in northern Pywel who trades a variety of goods along the rugged pass of Scorched Mountain, an area battered by endless rainstorms and lightning year-round.",
+      "region": "pywel",
+      "area": "northern",
+      "faction": "goldleaf",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_118",
+      "inventory": [
+        {
+          "good": "lightning-struck-jujube-tree",
+          "price": 67200,
+          "quantity": 1
+        },
+        {
+          "good": "pelt",
+          "price": 194,
+          "quantity": null
+        },
+        {
+          "good": "horseshoe",
+          "price": 282,
+          "quantity": null
+        },
+        {
+          "good": "brimstone",
+          "price": 180,
+          "quantity": null
+        },
+        {
+          "good": "flint-kit",
+          "price": 260,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_120",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Redwind trade manager in southern Pywel who trades goods at the Salt Mine, where hazy salt dust blends in with the coughs of exhausted miners.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "redwind",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_120",
+      "inventory": [
+        {
+          "good": "rock-salt",
+          "price": 23040,
+          "quantity": 3
+        },
+        {
+          "good": "flint-kit",
+          "price": 260,
+          "quantity": null
+        },
+        {
+          "good": "clothArmor",
+          "price": 190,
+          "quantity": null
+        },
+        {
+          "good": "cannon-powder",
+          "price": 360,
+          "quantity": null
+        },
+        {
+          "good": "nutritious-jerky",
+          "price": 204,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_121",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Goldleaf trade manager in southern Pywel who trades a variety of goods along the road to Demeniss South Gate, a bustling trade hub and key passage connecting the plains to the city.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "goldleaf",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_121",
+      "inventory": [
+        {
+          "good": "sugar",
+          "price": 228,
+          "quantity": 37
+        },
+        {
+          "good": "wine",
+          "price": 264,
+          "quantity": 35
+        },
+        {
+          "good": "paintings",
+          "price": 200,
+          "quantity": null
+        },
+        {
+          "good": "pelt",
+          "price": 194,
+          "quantity": null
+        },
+        {
+          "good": "sword",
+          "price": 384,
+          "quantity": null
+        },
+        {
+          "good": "armor",
+          "price": 432,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_122",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A free trade manager in southern Pywel who trades goods at a small dock swept by river breezes, where covert transport wagons discreetly gather.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "unknown",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_122",
+      "inventory": [
+        {
+          "good": "fish",
+          "price": 172,
+          "quantity": 50
+        },
+        {
+          "good": "tobacco",
+          "price": 288,
+          "quantity": 20
+        },
+        {
+          "good": "honey",
+          "price": 164,
+          "quantity": null
+        },
+        {
+          "good": "salt",
+          "price": 144,
+          "quantity": null
+        },
+        {
+          "good": "ceramic",
+          "price": 184,
+          "quantity": null
+        },
+        {
+          "good": "horseshoe",
+          "price": 282,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_123",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Redwind trade manager in southern Pywel who trades goods at Zargan Tankworks, where the heavy clanging of metal and fierce heat never cease.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "redwind",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_123",
+      "inventory": [
+        {
+          "good": "coolant",
+          "price": 22640,
+          "quantity": 3
+        },
+        {
+          "good": "armor",
+          "price": 432,
+          "quantity": null
+        },
+        {
+          "good": "gun",
+          "price": 408,
+          "quantity": null
+        },
+        {
+          "good": "gunpowder",
+          "price": 336,
+          "quantity": null
+        },
+        {
+          "good": "cannon-powder",
+          "price": 360,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_124",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Goldleaf trade manager in southern Pywel who trades goods near Rustfield Scrapyard, where discarded supplies lie scattered about, waiting to be repurposed.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "goldleaf",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_124",
+      "inventory": [
+        {
+          "good": "premium-tool-bundle",
+          "price": 21120,
+          "quantity": 3
+        },
+        {
+          "good": "gunpowder",
+          "price": 336,
+          "quantity": null
+        },
+        {
+          "good": "brimstone",
+          "price": 180,
+          "quantity": null
+        },
+        {
+          "good": "fish",
+          "price": 172,
+          "quantity": null
+        },
+        {
+          "good": "flour",
+          "price": 120,
+          "quantity": null
+        },
+        {
+          "good": "lightning-struck-jujube-tree",
+          "price": 67200,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_125",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Silvermoon trade manager in southern Pywel who trades goods at the Krall Foundry, which is bustling with the red heat of a boiling blast furnace and the procurement of sturdy metal parts.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "silvermoon",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_125",
+      "inventory": [
+        {
+          "good": "premium-lubricant",
+          "price": 26400,
+          "quantity": 3
+        },
+        {
+          "good": "glass",
+          "price": 252,
+          "quantity": null
+        },
+        {
+          "good": "tobacco",
+          "price": 288,
+          "quantity": null
+        },
+        {
+          "good": "honey",
+          "price": 164,
+          "quantity": null
+        },
+        {
+          "good": "salt",
+          "price": 144,
+          "quantity": null
+        },
+        {
+          "good": "prickly-pear-chocolate",
+          "price": 21500,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_126",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Redwind trade manager in southern Pywel who trades goods along the path of Bravgork Shipyard, where the sea breeze meets the skeletal frames of magnificent ships.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "redwind",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_126",
+      "inventory": [
+        {
+          "good": "bottled-ship",
+          "price": 33600,
+          "quantity": 2
+        },
+        {
+          "good": "wine",
+          "price": 264,
+          "quantity": null
+        },
+        {
+          "good": "glass",
+          "price": 252,
+          "quantity": null
+        },
+        {
+          "good": "jade",
+          "price": 456,
+          "quantity": null
+        },
+        {
+          "good": "cannon-powder",
+          "price": 360,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_127",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Goldleaf trade manager in southern Pywel who trades a variety of goods at Gearmelt Confectionery, where the sweet and mystical aroma of cacao spreads far and wide.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "goldleaf",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_127",
+      "inventory": [
+        {
+          "good": "prickly-pear-chocolate",
+          "price": 21500,
+          "quantity": 3
+        },
+        {
+          "good": "sugar",
+          "price": 228,
+          "quantity": null
+        },
+        {
+          "good": "salt",
+          "price": 144,
+          "quantity": null
+        },
+        {
+          "good": "honey",
+          "price": 164,
+          "quantity": null
+        },
+        {
+          "good": "silk",
+          "price": 348,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_128",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A free trade manager in Crimson Desert who trades goods in the Valley of Grief, where massive rock walls block the path, allowing the merchants to catch their breath.",
+      "region": "crimson desert",
+      "area": null,
+      "faction": "unknown",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_128",
+      "inventory": [
+        {
+          "good": "scorpion-in-amber",
+          "price": 47040,
+          "quantity": 1
+        },
+        {
+          "good": "sugar",
+          "price": 228,
+          "quantity": null
+        },
+        {
+          "good": "brimstone",
+          "price": 180,
+          "quantity": null
+        },
+        {
+          "good": "tobacco",
+          "price": 288,
+          "quantity": null
+        },
+        {
+          "good": "flint-kit",
+          "price": 260,
+          "quantity": null
+        },
+        {
+          "good": "wine",
+          "price": 264,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_129",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A free trade manager in Crimson Desert who trades goods at Sandhaven, hidden like an oasis amidst the desolate dust storms.",
+      "region": "crimson desert",
+      "area": null,
+      "faction": "unknown",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_129",
+      "inventory": [
+        {
+          "good": "varnian-water",
+          "price": 46080,
+          "quantity": 1
+        },
+        {
+          "good": "wool",
+          "price": 156,
+          "quantity": null
+        },
+        {
+          "good": "nutritious-jerky",
+          "price": 204,
+          "quantity": null
+        },
+        {
+          "good": "ceramic",
+          "price": 184,
+          "quantity": null
+        },
+        {
+          "good": "paintings",
+          "price": 200,
+          "quantity": null
+        },
+        {
+          "good": "pelt",
+          "price": 194,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_130",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Goldleaf trade manager in southern Pywel who trades goods around the bustling Crimson Wall Depot, where vast quantities of supplies are constantly transported.",
+      "region": "pywel",
+      "area": "southern",
+      "faction": "goldleaf",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_130",
+      "inventory": [
+        {
+          "good": "ceremonial-bowl",
+          "price": 36480,
+          "quantity": 2
+        },
+        {
+          "good": "ceramic",
+          "price": 184,
+          "quantity": null
+        },
+        {
+          "good": "paintings",
+          "price": 200,
+          "quantity": null
+        },
+        {
+          "good": "lacquer",
+          "price": 372,
+          "quantity": null
+        },
+        {
+          "good": "flint-kit",
+          "price": 260,
+          "quantity": null
+        },
+        {
+          "good": "clothArmor",
+          "price": 190,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "1.18.01",
+      "sourceUpdatedAt": "August 16, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_132",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A Redwind trade manager in the Crimson Desert who trades goods along the route to Varnia, a land that embodies the majestic grandeur of the desert.",
+      "region": "crimson desert",
+      "area": null,
+      "faction": "redwind",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_132",
+      "inventory": [
+        {
+          "good": "jade",
+          "price": 456,
+          "quantity": 20
+        },
+        {
+          "good": "brimstone",
+          "price": 180,
+          "quantity": 36
+        },
+        {
+          "good": "salt",
+          "price": 144,
+          "quantity": 17
+        },
+        {
+          "good": "fish",
+          "price": 172,
+          "quantity": null
+        },
+        {
+          "good": "sugar",
+          "price": 228,
+          "quantity": null
+        },
+        {
+          "good": "glass",
+          "price": 252,
+          "quantity": null
+        },
+        {
+          "good": "ceramic",
+          "price": 184,
+          "quantity": null
+        },
+        {
+          "good": "horseshoe",
+          "price": 282,
+          "quantity": null
+        },
+        {
+          "good": "lacquer",
+          "price": 372,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_133",
+      "name": "Trade Manager - Trade Manager",
+      "description": "A free trade manager in Crimson Desert who trades goods at Saltroad Camp, holding their ground despite the threat of bandits and predators.",
+      "region": "crimson desert",
+      "area": null,
+      "faction": "unknown",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_street_trader_133",
+      "inventory": [
+        {
+          "good": "ceramic",
+          "price": 184,
+          "quantity": 38
+        },
+        {
+          "good": "lacquer",
+          "price": 372,
+          "quantity": 15
+        },
+        {
+          "good": "cheese",
+          "price": 130,
+          "quantity": 29
+        },
+        {
+          "good": "flour",
+          "price": 120,
+          "quantity": null
+        },
+        {
+          "good": "jade",
+          "price": 456,
+          "quantity": null
+        },
+        {
+          "good": "brimstone",
+          "price": 180,
+          "quantity": null
+        },
+        {
+          "good": "horseshoe",
+          "price": 282,
+          "quantity": null
+        },
+        {
+          "good": "compass",
+          "price": 38400,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_unique_thomas_3418",
+      "name": "Arcosa Redwind Merchant Guild Trading Center - Thomas",
+      "description": "A trade manager of the Arcosa Trade Depot. The Redwind Merchant Guild believes Arcosa may grow beyond its current size and is watching it closely. Thomas, who favors bold investments, even built the depot with his own money and now eagerly awaits the day that the investment pays off.",
+      "region": "pywel",
+      "area": null,
+      "faction": "redwind",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_unique_thomas_3418",
+      "inventory": [
+        {
+          "good": "ivory",
+          "price": 480,
+          "quantity": 75
+        },
+        {
+          "good": "carpets",
+          "price": 396,
+          "quantity": 50
+        },
+        {
+          "good": "tobacco",
+          "price": 288,
+          "quantity": 75
+        },
+        {
+          "good": "brimstone",
+          "price": 180,
+          "quantity": 50
+        },
+        {
+          "good": "flint-kit",
+          "price": 260,
+          "quantity": 75
+        },
+        {
+          "good": "silk",
+          "price": 348,
+          "quantity": null
+        },
+        {
+          "good": "glass",
+          "price": 252,
+          "quantity": null
+        },
+        {
+          "good": "wine",
+          "price": 264,
+          "quantity": null
+        },
+        {
+          "good": "chainmail",
+          "price": 324,
+          "quantity": null
+        },
+        {
+          "good": "flour",
+          "price": 120,
+          "quantity": null
+        },
+        {
+          "good": "cheese",
+          "price": 130,
+          "quantity": null
+        },
+        {
+          "good": "honey",
+          "price": 164,
+          "quantity": null
+        },
+        {
+          "good": "nutritious-jerky",
+          "price": 204,
+          "quantity": null
+        },
+        {
+          "good": "ceramic",
+          "price": 184,
+          "quantity": null
+        },
+        {
+          "good": "pelt",
+          "price": 194,
+          "quantity": null
+        },
+        {
+          "good": "premium-tool-bundle",
+          "price": 21120,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "ntm_unique_trollmag_3418",
+      "name": "Demeniss Port Trade Manager - Trolmagg",
+      "description": "A trade manager of the Silvermoon Trade Group. He handles the collective's day-to-day and high-value deals at the harbor on behalf of the head merchant. He is a devoted drinker with exacting standards, so when the collective considers contracts with breweries, they put real weight on his opinion.",
+      "region": "demeniss",
+      "area": null,
+      "faction": "silvermoon",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/ntm_unique_trollmag_3418",
+      "inventory": [
+        {
+          "good": "silk",
+          "price": 348,
+          "quantity": 75
+        },
+        {
+          "good": "glass",
+          "price": 252,
+          "quantity": 75
+        },
+        {
+          "good": "ceramic",
+          "price": 184,
+          "quantity": 100
+        },
+        {
+          "good": "paintings",
+          "price": 200,
+          "quantity": 100
+        },
+        {
+          "good": "lacquer",
+          "price": 372,
+          "quantity": 50
+        },
+        {
+          "good": "horseshoe",
+          "price": 282,
+          "quantity": 75
+        },
+        {
+          "good": "fish",
+          "price": 172,
+          "quantity": null
+        },
+        {
+          "good": "salt",
+          "price": 144,
+          "quantity": null
+        },
+        {
+          "good": "carpets",
+          "price": 396,
+          "quantity": null
+        },
+        {
+          "good": "tobacco",
+          "price": 288,
+          "quantity": null
+        },
+        {
+          "good": "sword",
+          "price": 384,
+          "quantity": null
+        },
+        {
+          "good": "armor",
+          "price": 432,
+          "quantity": null
+        },
+        {
+          "good": "cannon-powder",
+          "price": 360,
+          "quantity": null
+        },
+        {
+          "good": "ginseng",
+          "price": 312,
+          "quantity": null
+        },
+        {
+          "good": "cheese",
+          "price": 130,
+          "quantity": null
+        },
+        {
+          "good": "honey",
+          "price": 164,
+          "quantity": null
+        },
+        {
+          "good": "lightning-struck-jujube-tree",
+          "price": 67200,
+          "quantity": null
+        },
+        {
+          "good": "bottled-ship",
+          "price": 33600,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_unique_herbert_528",
+      "name": "Delesyia Redwind Merchant Guild Trading Center - Herbert",
+      "description": "A trade manager of Fullharvest Farm. As a member of the Redwind Merchant Guild, he keeps a close watch on how Delesyia's technological advances might benefit the guild. He is also a renowned stone collector and enjoys gathering glittering minerals from across the land while traveling for trade.",
+      "region": "delesyia",
+      "area": null,
+      "faction": "redwind",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_unique_herbert_528",
+      "inventory": [
+        {
+          "good": "cannon-powder",
+          "price": 360,
+          "quantity": 50
+        },
+        {
+          "good": "gunpowder",
+          "price": 336,
+          "quantity": 50
+        },
+        {
+          "good": "flint-kit",
+          "price": 260,
+          "quantity": 75
+        },
+        {
+          "good": "armor",
+          "price": 432,
+          "quantity": 50
+        },
+        {
+          "good": "sword",
+          "price": 384,
+          "quantity": 50
+        },
+        {
+          "good": "wind-up-table-clock",
+          "price": 76800,
+          "quantity": 1
+        },
+        {
+          "good": "pelt",
+          "price": 194,
+          "quantity": null
+        },
+        {
+          "good": "lacquer",
+          "price": 372,
+          "quantity": null
+        },
+        {
+          "good": "gun",
+          "price": 408,
+          "quantity": null
+        },
+        {
+          "good": "flour",
+          "price": 120,
+          "quantity": null
+        },
+        {
+          "good": "salt",
+          "price": 144,
+          "quantity": null
+        },
+        {
+          "good": "ginseng",
+          "price": 312,
+          "quantity": null
+        },
+        {
+          "good": "wool",
+          "price": 156,
+          "quantity": null
+        },
+        {
+          "good": "glass",
+          "price": 252,
+          "quantity": null
+        },
+        {
+          "good": "cheese",
+          "price": 130,
+          "quantity": null
+        },
+        {
+          "good": "horseshoe",
+          "price": 282,
+          "quantity": null
+        },
+        {
+          "good": "freezing-stone",
+          "price": 57600,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_unique_food_trader_1",
+      "name": "Farmers' Shop - Milton",
+      "description": "A food trade manager of Brookfield Market. He works for House Elemore, and the food produced by the family's many farms passes through his hands before it is traded. Arthur Elemore is notoriously sensitive about money, so he cross-checks the records two or three times a day to avoid being scolded.",
+      "region": "demeniss",
+      "area": null,
+      "faction": "elemore",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_unique_food_trader_1",
+      "inventory": [
+        {
+          "good": "provisions",
+          "price": 4000,
+          "quantity": 750
+        },
+        {
+          "good": "provisions",
+          "price": 4000,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_unique_timber_trader_1",
+      "name": "Woodcutters' Shop - Brandon",
+      "description": "A timber trade manager of Hidden Grove Ranch. He pays little attention to whatever Byron gets up to, believing it is enough to focus on his own work. He lacks loyalty, but his keen eye for selecting quality timber has earned Byron's favor.",
+      "region": "demeniss",
+      "area": null,
+      "faction": "byron",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_unique_timber_trader_1",
+      "inventory": [
+        {
+          "good": "timber",
+          "price": 8000,
+          "quantity": 520
+        },
+        {
+          "good": "timber",
+          "price": 8000,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_unique_mineral_trader_1",
+      "name": "Miners' Shop - Croft",
+      "description": "A military supply trade manager of Bulwark Armory. As a member of House Elemore, he was placed in an awkward position amidst the conflict between the house and the Righteous Inquisitors. Timid yet guided by conscience, he has delayed supplies whenever he can to keep the Tribunal from strengthening its armaments.",
+      "region": "demeniss",
+      "area": null,
+      "faction": "elemore",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/people/nhm_unique_mineral_trader_1",
+      "inventory": [
+        {
+          "good": "stone",
+          "price": 8000,
+          "quantity": 450
+        },
+        {
+          "good": "arms",
+          "price": 20000,
+          "quantity": 230
+        },
+        {
+          "good": "stone",
+          "price": 8000,
+          "quantity": null
+        },
+        {
+          "good": "arms",
+          "price": 20000,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_119",
+      "name": "Trade Manager - Trade Manager",
+      "area": "northern",
+      "faction": "silvermoon",
+      "description": "A Silvermoon trade manager in northern Pywel who trades goods at Holbot Harpoon Workshop.",
+      "region": "pywel",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/ko/people/nhm_street_trader_119",
+      "sourceLanguage": "ko",
+      "inventory": [
+        {
+          "good": "resin",
+          "price": 28840,
+          "quantity": 3
+        },
+        {
+          "good": "ginseng",
+          "price": 312,
+          "quantity": null
+        },
+        {
+          "good": "pepper",
+          "price": 216,
+          "quantity": null
+        },
+        {
+          "good": "brimstone",
+          "price": 180,
+          "quantity": null
+        },
+        {
+          "good": "flint-kit",
+          "price": 260,
+          "quantity": null
+        },
+        {
+          "good": "wind-up-table-clock",
+          "price": 76800,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "1.16.04",
+      "sourceUpdatedAt": "August 3, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_46",
+      "name": "Trade Manager - Trade Manager",
+      "area": "northern",
+      "faction": "goldleaf",
+      "description": "A Goldleaf trade manager in northern Pywel who trades goods on the path through the labyrinth forest.",
+      "region": "pywel",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/ko/people/nhm_street_trader_46",
+      "sourceLanguage": "ko",
+      "inventory": [
+        {
+          "good": "glowing-mushroom",
+          "price": 6400,
+          "quantity": 3
+        },
+        {
+          "good": "wool",
+          "price": 156,
+          "quantity": null
+        },
+        {
+          "good": "silk",
+          "price": 348,
+          "quantity": null
+        },
+        {
+          "good": "jade",
+          "price": 456,
+          "quantity": null
+        },
+        {
+          "good": "ivory",
+          "price": 480,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "1.18.01",
+      "sourceUpdatedAt": "August 16, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_66",
+      "name": "Trade Manager - Trade Manager",
+      "area": "southern",
+      "faction": "redwind",
+      "description": "A Redwind trade manager in southern Pywel who trades goods on the road to the Starlight Village excavation site.",
+      "region": "pywel",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/ko/people/nhm_street_trader_66",
+      "sourceLanguage": "ko",
+      "inventory": [
+        {
+          "good": "jade",
+          "price": 456,
+          "quantity": 16
+        },
+        {
+          "good": "carpets",
+          "price": 396,
+          "quantity": 32
+        },
+        {
+          "good": "nutritious-jerky",
+          "price": 204,
+          "quantity": null
+        },
+        {
+          "good": "cheese",
+          "price": 130,
+          "quantity": null
+        },
+        {
+          "good": "cannon-powder",
+          "price": 360,
+          "quantity": null
+        },
+        {
+          "good": "fish",
+          "price": 172,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_99",
+      "name": "Trade Manager - Trade Manager",
+      "area": null,
+      "faction": "unknown",
+      "description": "A free trade manager in Crimson Desert who trades goods along the Conqueror's Wasteland road.",
+      "region": "crimson desert",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/ko/people/nhm_street_trader_99",
+      "sourceLanguage": "ko",
+      "inventory": [
+        {
+          "good": "horseshoe",
+          "price": 282,
+          "quantity": 36
+        },
+        {
+          "good": "salt",
+          "price": 144,
+          "quantity": 15
+        },
+        {
+          "good": "gunpowder",
+          "price": 336,
+          "quantity": null
+        },
+        {
+          "good": "gun",
+          "price": 408,
+          "quantity": null
+        },
+        {
+          "good": "cannon-powder",
+          "price": 360,
+          "quantity": null
+        },
+        {
+          "good": "pepper",
+          "price": 216,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_101",
+      "name": "Trade Manager - Trade Manager",
+      "area": null,
+      "faction": "unknown",
+      "description": "A free trade manager in Crimson Desert who trades goods near the desert wandering warrior camp.",
+      "region": "crimson desert",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/ko/people/nhm_street_trader_101",
+      "sourceLanguage": "ko",
+      "inventory": [
+        {
+          "good": "clothArmor",
+          "price": 190,
+          "quantity": 40
+        },
+        {
+          "good": "horseshoe",
+          "price": 282,
+          "quantity": 26
+        },
+        {
+          "good": "flint-kit",
+          "price": 260,
+          "quantity": 55
+        },
+        {
+          "good": "sugar",
+          "price": 228,
+          "quantity": null
+        },
+        {
+          "good": "sword",
+          "price": 384,
+          "quantity": null
+        },
+        {
+          "good": "cannon-powder",
+          "price": 360,
+          "quantity": null
+        },
+        {
+          "good": "jade",
+          "price": 456,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "2.0.0",
+      "sourceUpdatedAt": "August 25, 2026"
+    },
+    {
+      "sourceId": "nhm_street_trader_109",
+      "name": "Trade Manager - Trade Manager",
+      "area": "southern",
+      "faction": "goldleaf",
+      "description": "A Goldleaf trade manager in southern Pywel who trades goods at the Arroweye relay station.",
+      "region": "pywel",
+      "restockDays": 7,
+      "sourceUrl": "https://crimsondesert.gaming.tools/ko/people/nhm_street_trader_109",
+      "sourceLanguage": "ko",
+      "inventory": [
+        {
+          "good": "fish",
+          "price": 172,
+          "quantity": 36
+        },
+        {
+          "good": "honey",
+          "price": 164,
+          "quantity": 37
+        },
+        {
+          "good": "paintings",
+          "price": 200,
+          "quantity": null
+        },
+        {
+          "good": "ivory",
+          "price": 480,
+          "quantity": null
+        },
+        {
+          "good": "tobacco",
+          "price": 288,
+          "quantity": null
+        },
+        {
+          "good": "silk",
+          "price": 348,
+          "quantity": null
+        }
+      ],
+      "gameVersion": "1.18.01",
+      "sourceUpdatedAt": "August 16, 2026"
+    }
+  ]
+}

@@ -1,14 +1,18 @@
 import type { GoodsKey } from "./data/packagedGoods";
+import { catalogTraders, type CatalogTrader } from "./data/traderCatalog";
+import { getTraderPosition } from "./data/traderPositions";
 
-export type Region = "hernand" | "demeniss" | "pailune" | "crimson desert" | "delesyia";
+export type Region = "hernand" | "demeniss" | "pailune" | "crimson desert" | "delesyia" | "pywel";
 
 export type LocationType = "royal" | "center" | "specialist" | "unknown";
 
 export interface BaseLocation {
   id: string;
   name: string;
-  position: [number, number];
+  position: [number, number] | null;
   region: Region;
+  character?: string;
+  catalog?: CatalogTrader;
 }
 export interface TradingCenterLocation extends BaseLocation {
   type: "center";
@@ -28,7 +32,7 @@ export interface SpecialistLocation extends BaseLocation {
 
 export type Location = TradingCenterLocation | RoyalTradeLocation | SpecialistLocation;
 
-const factionMap = {
+export const factionMap = {
   goldleaf: "Goldleaf Merchant Guild",
   celeste: "House Celeste",
   byron: "House Byron",
@@ -37,13 +41,12 @@ const factionMap = {
   silvermoon: "Silvermoon Trade Group",
   redwind: "Redwind Merchant Guild",
   marni: "Marni",
-  unknown: "Unknown"
+  unknown: "Unknown",
 } as const;
 type Faction = keyof typeof factionMap;
 
-// Coordinates are estimated from the provided map screenshot
-// using the full image dimensions of 1041 x 1033 pixels.
-export const locations: Location[] = [
+// Retain IDs so existing local trade records survive; catalog coordinates override estimates.
+const legacyLocations: Location[] = [
   {
     id: "1",
     name: "Royal Trading Post",
@@ -103,13 +106,13 @@ export const locations: Location[] = [
     region: "demeniss",
     type: "center",
     faction: "goldleaf",
-    character: "IDK their name yet",
+    character: "Zargon",
   },
   {
     id: "8",
-    name: "Silvermoon Tradehouse Trading Center",
+    name: "Demeniss Port Trading Center",
     position: [1353, 1600],
-    region: "delesyia",
+    region: "demeniss",
     type: "center",
     faction: "silvermoon",
     character: "Trolmagg",
@@ -139,7 +142,7 @@ export const locations: Location[] = [
     region: "delesyia",
     type: "center",
     faction: "unknown",
-    character: "IDK yet",
+    character: "Herbert",
   },
   {
     id: "13",
@@ -148,7 +151,7 @@ export const locations: Location[] = [
     region: "crimson desert",
     type: "center",
     faction: "unknown",
-    character: "IDK yet",
+    character: "Nix",
   },
   {
     id: "14",
@@ -157,7 +160,7 @@ export const locations: Location[] = [
     region: "crimson desert",
     type: "center",
     faction: "unknown",
-    character: "IDK yet",
+    character: "Norfix",
   },
   {
     id: "15",
@@ -166,8 +169,58 @@ export const locations: Location[] = [
     region: "crimson desert",
     type: "center",
     faction: "unknown",
-    character: "IDK yet",
+    character: "Esford",
   },
+];
+
+const legacySourceIds: Record<string, string> = {
+  "2": "ngm_unique_ugmum_200090023",
+  "4": "nhm_unique_timber_trader_1",
+  "5": "nhm_unique_mineral_trader_1",
+  "6": "nhm_unique_food_trader_1",
+  "7": "ngm_unique_zarkon_200090023",
+  "8": "ntm_unique_trollmag_3418",
+  "9": "ntm_unique_skaldar_528",
+  "11": "ngm_unique_grundak_200090023",
+  "12": "nhm_unique_herbert_528",
+  "13": "ngm_unique_sniks_200090023",
+  "14": "ngm_unique_nolpix_200090023",
+  "15": "nhm_unique_esperd_528",
+};
+
+const mappedSourceIds = new Set(Object.values(legacySourceIds));
+
+export const locations: Location[] = [
+  ...legacyLocations.map((location) => {
+    const catalog = catalogTraders.find(
+      (trader) => trader.sourceId === legacySourceIds[location.id],
+    );
+    if (!catalog) return location;
+    return {
+      ...location,
+      position: getTraderPosition(catalog.sourceId),
+      character: catalog.name.split(" - ").at(-1) ?? "Trade Manager",
+      faction: catalog.faction as Faction,
+      catalog,
+    };
+  }),
+  ...catalogTraders
+    .filter((trader) => !mappedSourceIds.has(trader.sourceId))
+    .map(
+      (catalog): TradingCenterLocation => ({
+        id: catalog.sourceId,
+        name:
+          catalog.name === "Trade Manager - Trade Manager"
+            ? `Roadside Trade Manager #${catalog.sourceId.split("_").at(-1)}`
+            : catalog.name,
+        character: catalog.name.split(" - ").at(-1) ?? "Trade Manager",
+        type: "center",
+        faction: catalog.faction as Faction,
+        region: catalog.region as Region,
+        position: getTraderPosition(catalog.sourceId),
+        catalog,
+      }),
+    ),
 ];
 
 export const regionLabels: Record<Region, string> = {
@@ -176,6 +229,7 @@ export const regionLabels: Record<Region, string> = {
   pailune: "Pailune",
   "crimson desert": "Crimson Desert",
   delesyia: "Delesyia",
+  pywel: "Pywel (region unspecified)",
 };
 
 export const typeLabels: Record<LocationType, string> = {

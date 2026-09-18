@@ -1,0 +1,1348 @@
+{
+  "source": "https://crimsondesert.th.gl/maps/Continent%20of%20Pywel",
+  "scrapedAt": "2026-09-18",
+  "gameVersion": "2.02.00",
+  "matchedBy": "unique complete packaged-goods inventory",
+  "traders": {
+    "ngm_unique_grundak_200090023": {
+      "nodeId": "trading_post@-4386.57:-4274.72",
+      "worldPosition": [-4386.569, -4274.723],
+      "inventoryGoods": [
+        "Brimstone Crystal",
+        "Resin",
+        "Ivory",
+        "Jade",
+        "Ceremonial Sword",
+        "Nacre Lacquer",
+        "Silk",
+        "Tobacco",
+        "Wine",
+        "Black Pepper",
+        "Nutritious Jerky",
+        "Field Cloth Armor",
+        "Pelt",
+        "Brimstone",
+        "Fish Meat",
+        "Honey",
+        "Wool"
+      ]
+    },
+    "ngm_unique_zarkon_200090023": {
+      "nodeId": "trading_post@-8808.98:-2865.27",
+      "worldPosition": [-8808.979, -2865.272],
+      "inventoryGoods": [
+        "Code of Solumen",
+        "Varnian Water",
+        "Ivory",
+        "Jade",
+        "Carpets",
+        "Nacre Lacquer",
+        "Silk",
+        "Red Ginseng",
+        "Horseshoe",
+        "Glass",
+        "Sugar",
+        "Black Pepper",
+        "Nutritious Jerky",
+        "Calligraphic Paintings",
+        "Field Cloth Armor",
+        "Salt",
+        "Flour"
+      ]
+    },
+    "ngm_unique_ugmum_200090023": {
+      "nodeId": "trading_post@-10025.73:-4686.75",
+      "worldPosition": [-10025.734, -4686.747],
+      "inventoryGoods": [
+        "Frost Ghost's Tear",
+        "Wind-up Table Clock",
+        "Scorpion in Amber",
+        "Pearl",
+        "Ivory",
+        "Jade",
+        "Gun",
+        "Silk",
+        "Field Chain Mail",
+        "Glass",
+        "Sugar",
+        "Black Pepper",
+        "Calligraphic Paintings",
+        "Pelt",
+        "Brimstone",
+        "Honey",
+        "Wool",
+        "Salt",
+        "Cheese"
+      ]
+    },
+    "nhm_unique_esperd_528": {
+      "nodeId": "trading_post@-4455.81:2344.22",
+      "worldPosition": [-4455.815, 2344.218],
+      "inventoryGoods": [
+        "Eversnow Root",
+        "Coolant",
+        "Ceremonial Armor",
+        "Gun",
+        "Carpets",
+        "Cannon Powder",
+        "Silk",
+        "Gunpowder",
+        "Field Chain Mail",
+        "Red Ginseng",
+        "Tobacco",
+        "Wine",
+        "Glass",
+        "Black Pepper",
+        "Nutritious Jerky",
+        "Calligraphic Paintings",
+        "Ceramic",
+        "Fish Meat",
+        "Cheese"
+      ]
+    },
+    "ntm_unique_skaldar_528": {
+      "nodeId": "trading_post@-5360.53:-5301.59",
+      "worldPosition": [-5360.529, -5301.589],
+      "inventoryGoods": [
+        "Compass",
+        "Telescope",
+        "Cannon Powder",
+        "Silk",
+        "Gunpowder",
+        "Field Chain Mail",
+        "Red Ginseng",
+        "Tobacco",
+        "Horseshoe",
+        "Glass",
+        "Black Pepper",
+        "Calligraphic Paintings",
+        "Field Cloth Armor",
+        "Ceramic",
+        "Wool",
+        "Honey",
+        "Cheese"
+      ]
+    },
+    "ngm_unique_sniks_200090023": {
+      "nodeId": "trading_post@-6136.93:-1006.73",
+      "worldPosition": [-6136.932, -1006.725],
+      "inventoryGoods": [
+        "Divine Mushrooms",
+        "Glowing Mushroom",
+        "Gun",
+        "Carpets",
+        "Ceremonial Sword",
+        "Cannon Powder",
+        "Gunpowder",
+        "Red Ginseng",
+        "Tobacco",
+        "Flint Kit",
+        "Sugar",
+        "Black Pepper",
+        "Ceramic",
+        "Brimstone",
+        "Fish Meat",
+        "Wool",
+        "Flour"
+      ]
+    },
+    "nhm_street_trader_11": {
+      "nodeId": "shop@-11150.80:-4526.08",
+      "worldPosition": [-11150.801, -4526.0815],
+      "inventoryGoods": [
+        "Carpets",
+        "Nacre Lacquer",
+        "Sugar",
+        "Black Pepper",
+        "Calligraphic Paintings",
+        "Honey"
+      ]
+    },
+    "nhm_street_trader_17": {
+      "nodeId": "shop@-10502.15:-5158.73",
+      "worldPosition": [-10502.151, -5158.7295],
+      "inventoryGoods": [
+        "Brimstone Crystal",
+        "Premium Tool Bundle",
+        "Tobacco",
+        "Wine",
+        "Black Pepper",
+        "Ceramic",
+        "Fish Meat",
+        "Flour"
+      ]
+    },
+    "nhm_street_trader_20": {
+      "nodeId": "shop@-8633.09:-3168.76",
+      "worldPosition": [-8633.089, -3168.761],
+      "inventoryGoods": ["Gun", "Carpets", "Gunpowder", "Black Pepper", "Pelt", "Wool", "Flour"]
+    },
+    "nhm_street_trader_23": {
+      "nodeId": "shop@-9211.35:-4098.40",
+      "worldPosition": [-9211.351, -4098.3965],
+      "inventoryGoods": ["Black Pepper", "Ceramic", "Fish Meat", "Wool", "Honey", "Salt", "Cheese"]
+    },
+    "nhm_street_trader_36": {
+      "nodeId": "shop@-9395.14:-2096.31",
+      "worldPosition": [-9395.142, -2096.3074],
+      "inventoryGoods": ["Red Ginseng", "Flint Kit", "Black Pepper", "Ceramic", "Fish Meat", "Salt"]
+    },
+    "nhm_street_trader_51": {
+      "nodeId": "shop@-9868.21:850.65",
+      "worldPosition": [-9868.209, 850.6457],
+      "inventoryGoods": [
+        "Carpets",
+        "Red Ginseng",
+        "Horseshoe",
+        "Glass",
+        "Black Pepper",
+        "Nutritious Jerky",
+        "Pelt"
+      ]
+    },
+    "nhm_street_trader_58": {
+      "nodeId": "shop@-4819.15:-3482.80",
+      "worldPosition": [-4819.1533, -3482.7976],
+      "inventoryGoods": [
+        "Premium Lubricant",
+        "Ivory",
+        "Nacre Lacquer",
+        "Black Pepper",
+        "Fish Meat",
+        "Salt",
+        "Flour"
+      ]
+    },
+    "nhm_street_trader_67": {
+      "nodeId": "shop@-3561.35:-5852.75",
+      "worldPosition": [-3561.3508, -5852.7534],
+      "inventoryGoods": [
+        "Gun",
+        "Red Ginseng",
+        "Wine",
+        "Black Pepper",
+        "Field Cloth Armor",
+        "Fish Meat",
+        "Salt"
+      ]
+    },
+    "nhm_street_trader_71": {
+      "nodeId": "shop@-6661.47:-2579.49",
+      "worldPosition": [-6661.471, -2579.4888],
+      "inventoryGoods": ["Red Ginseng", "Tobacco", "Glass", "Sugar", "Black Pepper", "Pelt", "Salt"]
+    },
+    "nhm_street_trader_72": {
+      "nodeId": "shop@-7132.09:-2892.91",
+      "worldPosition": [-7132.0874, -2892.9062],
+      "inventoryGoods": [
+        "Ceremonial Armor",
+        "Ceremonial Sword",
+        "Nacre Lacquer",
+        "Wine",
+        "Black Pepper",
+        "Cheese",
+        "Flour"
+      ]
+    },
+    "nhm_street_trader_87": {
+      "nodeId": "shop@-4513.48:-722.88",
+      "worldPosition": [-4513.48, -722.8845],
+      "inventoryGoods": [
+        "Scorpion in Amber",
+        "Ivory",
+        "Ceremonial Sword",
+        "Nacre Lacquer",
+        "Silk",
+        "Tobacco",
+        "Sugar",
+        "Black Pepper",
+        "Calligraphic Paintings"
+      ]
+    },
+    "nhm_street_trader_90": {
+      "nodeId": "shop@-3817.60:-1007.58",
+      "worldPosition": [-3817.598, -1007.581],
+      "inventoryGoods": [
+        "Red Ginseng",
+        "Horseshoe",
+        "Flint Kit",
+        "Black Pepper",
+        "Pelt",
+        "Brimstone"
+      ]
+    },
+    "nhm_street_trader_114": {
+      "nodeId": "shop@-9321.06:-5944.03",
+      "worldPosition": [-9321.063, -5944.034],
+      "inventoryGoods": [
+        "Freezing Stone",
+        "Ceremonial Armor",
+        "Gun",
+        "Ceremonial Sword",
+        "Gunpowder",
+        "Black Pepper",
+        "Cheese"
+      ]
+    },
+    "nhm_street_trader_116": {
+      "nodeId": "shop@-10738.11:-464.17",
+      "worldPosition": [-10738.115, -464.16602],
+      "inventoryGoods": ["Frost Ghost's Tear", "Gun", "Cannon Powder", "Black Pepper", "Cheese"]
+    },
+    "nhm_street_trader_131": {
+      "nodeId": "shop@-4892.13:1555.40",
+      "worldPosition": [-4892.133, 1555.4034],
+      "inventoryGoods": ["Jade", "Gun", "Red Ginseng", "Glass", "Black Pepper", "Pelt", "Brimstone"]
+    },
+    "ngm_unique_nolpix_200090023": {
+      "nodeId": "trading_post@-6660.35:254.70",
+      "worldPosition": [-6660.349, 254.69913],
+      "inventoryGoods": [
+        "Queen Bee Honey Extract",
+        "Premium Lubricant",
+        "Ivory",
+        "Ceremonial Armor",
+        "Carpets",
+        "Ceremonial Sword",
+        "Cannon Powder",
+        "Silk",
+        "Gunpowder",
+        "Tobacco",
+        "Horseshoe",
+        "Wine",
+        "Black Pepper",
+        "Ceramic",
+        "Fish Meat",
+        "Honey",
+        "Salt",
+        "Flour"
+      ]
+    },
+    "nhm_street_trader_1": {
+      "nodeId": "shop@-9466.09:-3409.13",
+      "worldPosition": [-9466.092, -3409.1252],
+      "inventoryGoods": [
+        "Cannon Powder",
+        "Field Chain Mail",
+        "Field Cloth Armor",
+        "Brimstone",
+        "Honey",
+        "Salt"
+      ]
+    },
+    "nhm_street_trader_2": {
+      "nodeId": "shop@-9042.67:-2908.54",
+      "worldPosition": [-9042.673, -2908.5405],
+      "inventoryGoods": [
+        "Resin",
+        "Carpets",
+        "Field Chain Mail",
+        "Tobacco",
+        "Wine",
+        "Wool",
+        "Cheese"
+      ]
+    },
+    "nhm_street_trader_4": {
+      "nodeId": "shop@-9700.69:-2590.27",
+      "worldPosition": [-9700.691, -2590.2683],
+      "inventoryGoods": [
+        "Premium Lubricant",
+        "Carpets",
+        "Silk",
+        "Tobacco",
+        "Horseshoe",
+        "Glass",
+        "Nutritious Jerky",
+        "Ceramic",
+        "Fish Meat"
+      ]
+    },
+    "nhm_street_trader_5": {
+      "nodeId": "shop@-10516.82:-2764.74",
+      "worldPosition": [-10516.818, -2764.741],
+      "inventoryGoods": ["Ivory", "Jade", "Gun", "Nacre Lacquer", "Sugar", "Ceramic"]
+    },
+    "nhm_street_trader_7": {
+      "nodeId": "shop@-11499.91:-3103.13",
+      "worldPosition": [-11499.909, -3103.1328],
+      "inventoryGoods": [
+        "Ivory",
+        "Jade",
+        "Pelt",
+        "Field Cloth Armor",
+        "Fish Meat",
+        "Cheese",
+        "Flour"
+      ]
+    },
+    "nhm_street_trader_8": {
+      "nodeId": "shop@-10272.08:-3939.10",
+      "worldPosition": [-10272.078, -3939.0962],
+      "inventoryGoods": [
+        "Bottled Ship",
+        "Jade",
+        "Gun",
+        "Silk",
+        "Flint Kit",
+        "Sugar",
+        "Calligraphic Paintings",
+        "Fish Meat"
+      ]
+    },
+    "nhm_street_trader_9": {
+      "nodeId": "shop@-11351.58:-4910.47",
+      "worldPosition": [-11351.58, -4910.472],
+      "inventoryGoods": [
+        "Prickly Pear Chocolate",
+        "Jade",
+        "Cannon Powder",
+        "Tobacco",
+        "Flint Kit",
+        "Wine",
+        "Ceramic",
+        "Fish Meat"
+      ]
+    },
+    "nhm_street_trader_10": {
+      "nodeId": "shop@-11629.98:-5256.51",
+      "worldPosition": [-11629.981, -5256.507],
+      "inventoryGoods": [
+        "Eversnow Root",
+        "Gunpowder",
+        "Field Chain Mail",
+        "Tobacco",
+        "Calligraphic Paintings",
+        "Field Cloth Armor",
+        "Ceramic"
+      ]
+    },
+    "nhm_street_trader_13": {
+      "nodeId": "shop@-10661.59:-4941.29",
+      "worldPosition": [-10661.588, -4941.2925],
+      "inventoryGoods": [
+        "Ivory",
+        "Silk",
+        "Red Ginseng",
+        "Calligraphic Paintings",
+        "Brimstone",
+        "Salt"
+      ]
+    },
+    "nhm_street_trader_14": {
+      "nodeId": "shop@-10963.19:-5113.30",
+      "worldPosition": [-10963.192, -5113.295],
+      "inventoryGoods": [
+        "Queen Bee Honey Extract",
+        "Nacre Lacquer",
+        "Silk",
+        "Pelt",
+        "Fish Meat",
+        "Honey",
+        "Flour"
+      ]
+    },
+    "nhm_street_trader_15": {
+      "nodeId": "shop@-11653.46:-3992.00",
+      "worldPosition": [-11653.457, -3992.0002],
+      "inventoryGoods": ["Varnian Water", "Telescope", "Carpets", "Sugar", "Ceramic", "Brimstone"]
+    },
+    "nhm_street_trader_16": {
+      "nodeId": "shop@-11219.03:-6663.36",
+      "worldPosition": [-11219.027, -6663.3613],
+      "inventoryGoods": [
+        "Varnian Water",
+        "Wine",
+        "Sugar",
+        "Calligraphic Paintings",
+        "Ceramic",
+        "Wool",
+        "Salt"
+      ]
+    },
+    "nhm_street_trader_19": {
+      "nodeId": "shop@-9242.88:-3185.47",
+      "worldPosition": [-9242.884, -3185.4695],
+      "inventoryGoods": ["Nacre Lacquer", "Horseshoe", "Glass", "Ceramic", "Cheese", "Flour"]
+    },
+    "nhm_street_trader_21": {
+      "nodeId": "shop@-8892.54:-6100.13",
+      "worldPosition": [-8892.537, -6100.1343],
+      "inventoryGoods": [
+        "Ceremonial Armor",
+        "Gun",
+        "Ceremonial Sword",
+        "Gunpowder",
+        "Sugar",
+        "Cheese"
+      ]
+    },
+    "nhm_street_trader_24": {
+      "nodeId": "shop@-8547.08:-4640.30",
+      "worldPosition": [-8547.085, -4640.2964],
+      "inventoryGoods": [
+        "Ceremonial Bowl",
+        "Ceremonial Sword",
+        "Gunpowder",
+        "Tobacco",
+        "Flint Kit",
+        "Sugar",
+        "Salt",
+        "Flour"
+      ]
+    },
+    "nhm_street_trader_25": {
+      "nodeId": "shop@-8424.81:-5169.21",
+      "worldPosition": [-8424.812, -5169.211],
+      "inventoryGoods": [
+        "Brimstone Crystal",
+        "Ceremonial Armor",
+        "Gun",
+        "Sugar",
+        "Nutritious Jerky",
+        "Pelt",
+        "Flour"
+      ]
+    },
+    "nhm_street_trader_28": {
+      "nodeId": "shop@-8075.86:-3596.70",
+      "worldPosition": [-8075.8574, -3596.7017],
+      "inventoryGoods": [
+        "Queen Bee Honey Extract",
+        "Ivory",
+        "Jade",
+        "Field Chain Mail",
+        "Nutritious Jerky",
+        "Field Cloth Armor",
+        "Fish Meat"
+      ]
+    },
+    "nhm_street_trader_30": {
+      "nodeId": "shop@-7932.51:-2758.77",
+      "worldPosition": [-7932.5146, -2758.7659],
+      "inventoryGoods": ["Jade", "Carpets", "Silk", "Pelt", "Ceramic", "Honey", "Wool"]
+    },
+    "nhm_street_trader_31": {
+      "nodeId": "shop@-8042.22:-656.03",
+      "worldPosition": [-8042.223, -656.035],
+      "inventoryGoods": ["Scorpion in Amber", "Ivory", "Carpets", "Horseshoe", "Wine", "Wool"]
+    },
+    "nhm_street_trader_32": {
+      "nodeId": "shop@-7471.27:-2469.98",
+      "worldPosition": [-7471.267, -2469.978],
+      "inventoryGoods": [
+        "Resin",
+        "Cannon Powder",
+        "Gunpowder",
+        "Field Chain Mail",
+        "Horseshoe",
+        "Wine",
+        "Field Cloth Armor",
+        "Cheese"
+      ]
+    },
+    "nhm_street_trader_33": {
+      "nodeId": "shop@-8215.71:-1738.71",
+      "worldPosition": [-8215.714, -1738.7086],
+      "inventoryGoods": [
+        "Eversnow Root",
+        "Nacre Lacquer",
+        "Red Ginseng",
+        "Flint Kit",
+        "Wine",
+        "Nutritious Jerky",
+        "Brimstone"
+      ]
+    },
+    "nhm_street_trader_35": {
+      "nodeId": "shop@-9362.71:-930.57",
+      "worldPosition": [-9362.71, -930.5698],
+      "inventoryGoods": ["Nacre Lacquer", "Silk", "Red Ginseng", "Tobacco", "Wine", "Flint Kit"]
+    },
+    "nhm_street_trader_37": {
+      "nodeId": "shop@-9497.02:-947.88",
+      "worldPosition": [-9497.021, -947.8779],
+      "inventoryGoods": ["Jade", "Gun", "Cannon Powder", "Nutritious Jerky", "Pelt", "Honey"]
+    },
+    "nhm_street_trader_38": {
+      "nodeId": "shop@-9750.05:-555.58",
+      "worldPosition": [-9750.049, -555.57666],
+      "inventoryGoods": [
+        "Code of Solumen",
+        "Gun",
+        "Carpets",
+        "Ceremonial Sword",
+        "Cannon Powder",
+        "Horseshoe",
+        "Calligraphic Paintings"
+      ]
+    },
+    "nhm_street_trader_40": {
+      "nodeId": "shop@-11109.22:-1846.10",
+      "worldPosition": [-11109.222, -1846.1049],
+      "inventoryGoods": ["Ivory", "Jade", "Silk", "Sugar", "Wool", "Cheese"]
+    },
+    "nhm_street_trader_41": {
+      "nodeId": "shop@-10189.85:-3176.88",
+      "worldPosition": [-10189.8545, -3176.879],
+      "inventoryGoods": [
+        "Prickly Pear Chocolate",
+        "Flint Kit",
+        "Wine",
+        "Glass",
+        "Nutritious Jerky",
+        "Pelt",
+        "Fish Meat",
+        "Cheese"
+      ]
+    },
+    "nhm_street_trader_43": {
+      "nodeId": "shop@-11781.62:-2361.75",
+      "worldPosition": [-11781.617, -2361.7454],
+      "inventoryGoods": [
+        "Lightning-Struck Jujube Tree",
+        "Coolant",
+        "Ceremonial Armor",
+        "Carpets",
+        "Ceremonial Sword",
+        "Field Chain Mail",
+        "Tobacco",
+        "Nutritious Jerky",
+        "Fish Meat"
+      ]
+    },
+    "nhm_street_trader_44": {
+      "nodeId": "shop@-11814.67:-1266.92",
+      "worldPosition": [-11814.669, -1266.925],
+      "inventoryGoods": [
+        "Pearl",
+        "Ceremonial Armor",
+        "Ceremonial Sword",
+        "Horseshoe",
+        "Nutritious Jerky",
+        "Pelt",
+        "Fish Meat"
+      ]
+    },
+    "nhm_street_trader_45": {
+      "nodeId": "shop@-12187.80:-932.96",
+      "worldPosition": [-12187.796, -932.9561],
+      "inventoryGoods": ["Rock Salt", "Ivory", "Carpets", "Glass", "Sugar", "Ceramic", "Honey"]
+    },
+    "nhm_street_trader_47": {
+      "nodeId": "shop@-11258.96:106.62",
+      "worldPosition": [-11258.962, 106.61631],
+      "inventoryGoods": ["Glowing Mushroom", "Ivory", "Jade", "Sugar", "Honey"]
+    },
+    "nhm_street_trader_48": {
+      "nodeId": "shop@-11404.42:641.55",
+      "worldPosition": [-11404.424, 641.55383],
+      "inventoryGoods": ["Glowing Mushroom", "Silk", "Wool", "Cheese", "Flour"]
+    },
+    "nhm_street_trader_49": {
+      "nodeId": "shop@-10118.47:659.94",
+      "worldPosition": [-10118.467, 659.9433],
+      "inventoryGoods": [
+        "Scorpion in Amber",
+        "Ivory",
+        "Horseshoe",
+        "Flint Kit",
+        "Nutritious Jerky",
+        "Field Cloth Armor",
+        "Cheese",
+        "Flour"
+      ]
+    },
+    "nhm_street_trader_50": {
+      "nodeId": "shop@-10517.47:1001.47",
+      "worldPosition": [-10517.466, 1001.47174],
+      "inventoryGoods": [
+        "Red Ginseng",
+        "Flint Kit",
+        "Wine",
+        "Calligraphic Paintings",
+        "Ceramic",
+        "Brimstone"
+      ]
+    },
+    "nhm_street_trader_52": {
+      "nodeId": "shop@-10805.20:1114.19",
+      "worldPosition": [-10805.205, 1114.1879],
+      "inventoryGoods": [
+        "Ceremonial Bowl",
+        "Ivory",
+        "Field Chain Mail",
+        "Tobacco",
+        "Horseshoe",
+        "Pelt",
+        "Field Cloth Armor",
+        "Fish Meat"
+      ]
+    },
+    "nhm_street_trader_53": {
+      "nodeId": "shop@-9802.80:76.31",
+      "worldPosition": [-9802.798, 76.308235],
+      "inventoryGoods": [
+        "White Deer Hide",
+        "Ceremonial Bowl",
+        "Rock Salt",
+        "Premium Tool Bundle",
+        "Jade",
+        "Carpets",
+        "Nacre Lacquer",
+        "Cannon Powder",
+        "Silk",
+        "Gunpowder",
+        "Field Chain Mail",
+        "Red Ginseng",
+        "Tobacco",
+        "Horseshoe",
+        "Flint Kit",
+        "Sugar",
+        "Field Cloth Armor",
+        "Brimstone",
+        "Fish Meat",
+        "Wool"
+      ]
+    },
+    "nhm_street_trader_55": {
+      "nodeId": "shop@-4870.03:-3014.09",
+      "worldPosition": [-4870.0254, -3014.086],
+      "inventoryGoods": ["Ivory", "Tobacco", "Pelt", "Wool", "Cheese", "Flour"]
+    },
+    "nhm_street_trader_57": {
+      "nodeId": "shop@-5761.27:-2035.22",
+      "worldPosition": [-5761.2734, -2035.2231],
+      "inventoryGoods": ["Tobacco", "Flint Kit", "Nutritious Jerky", "Pelt", "Fish Meat", "Wool"]
+    },
+    "nhm_street_trader_59": {
+      "nodeId": "shop@-5505.97:-3347.07",
+      "worldPosition": [-5505.9663, -3347.0662],
+      "inventoryGoods": [
+        "Ceremonial Armor",
+        "Ceremonial Sword",
+        "Cannon Powder",
+        "Gunpowder",
+        "Field Chain Mail",
+        "Field Cloth Armor"
+      ]
+    },
+    "nhm_street_trader_61": {
+      "nodeId": "shop@-6704.40:-4593.93",
+      "worldPosition": [-6704.4, -4593.9346],
+      "inventoryGoods": [
+        "Rock Salt",
+        "Gun",
+        "Field Chain Mail",
+        "Red Ginseng",
+        "Pelt",
+        "Honey",
+        "Cheese"
+      ]
+    },
+    "nhm_street_trader_62": {
+      "nodeId": "shop@-6612.66:-5241.97",
+      "worldPosition": [-6612.6626, -5241.9688],
+      "inventoryGoods": [
+        "Bottled Ship",
+        "Jade",
+        "Gunpowder",
+        "Fish Meat",
+        "Honey",
+        "Wool",
+        "Cheese"
+      ]
+    },
+    "nhm_street_trader_63": {
+      "nodeId": "shop@-4535.66:-4770.28",
+      "worldPosition": [-4535.6616, -4770.2827],
+      "inventoryGoods": ["Ceremonial Armor", "Gun", "Tobacco", "Flint Kit", "Cheese", "Flour"]
+    },
+    "nhm_street_trader_65": {
+      "nodeId": "shop@-4167.16:-4667.17",
+      "worldPosition": [-4167.158, -4667.173],
+      "inventoryGoods": [
+        "Ceremonial Sword",
+        "Silk",
+        "Sugar",
+        "Calligraphic Paintings",
+        "Ceramic",
+        "Salt"
+      ]
+    },
+    "nhm_street_trader_68": {
+      "nodeId": "shop@-3822.67:-5782.12",
+      "worldPosition": [-3822.6748, -5782.119],
+      "inventoryGoods": ["Ivory", "Jade", "Gunpowder", "Sugar", "Nutritious Jerky", "Honey"]
+    },
+    "nhm_street_trader_70": {
+      "nodeId": "shop@-3509.52:-5211.75",
+      "worldPosition": [-3509.519, -5211.751],
+      "inventoryGoods": ["Nacre Lacquer", "Flint Kit", "Ceramic", "Honey", "Cheese", "Flour"]
+    },
+    "nhm_street_trader_74": {
+      "nodeId": "shop@-5538.89:-3825.53",
+      "worldPosition": [-5538.8887, -3825.5327],
+      "inventoryGoods": [
+        "Ivory",
+        "Jade",
+        "Ceremonial Armor",
+        "Calligraphic Paintings",
+        "Honey",
+        "Flour"
+      ]
+    },
+    "nhm_street_trader_75": {
+      "nodeId": "shop@-5238.30:-4091.68",
+      "worldPosition": [-5238.2974, -4091.6833],
+      "inventoryGoods": ["Ivory", "Ceremonial Armor", "Gunpowder", "Red Ginseng", "Sugar", "Salt"]
+    },
+    "nhm_street_trader_76": {
+      "nodeId": "shop@-5669.56:-4827.37",
+      "worldPosition": [-5669.5635, -4827.3657],
+      "inventoryGoods": [
+        "Divine Mushrooms",
+        "Gun",
+        "Gunpowder",
+        "Field Chain Mail",
+        "Red Ginseng",
+        "Sugar",
+        "Fish Meat",
+        "Salt"
+      ]
+    },
+    "nhm_street_trader_77": {
+      "nodeId": "shop@-6462.39:-2094.86",
+      "worldPosition": [-6462.3853, -2094.8647],
+      "inventoryGoods": [
+        "Compass",
+        "Gun",
+        "Cannon Powder",
+        "Gunpowder",
+        "Field Chain Mail",
+        "Horseshoe",
+        "Cheese"
+      ]
+    },
+    "nhm_street_trader_79": {
+      "nodeId": "shop@-7186.26:-870.70",
+      "worldPosition": [-7186.263, -870.7043],
+      "inventoryGoods": [
+        "Freezing Stone",
+        "Jade",
+        "Ceremonial Sword",
+        "Nacre Lacquer",
+        "Red Ginseng",
+        "Tobacco",
+        "Salt"
+      ]
+    },
+    "nhm_street_trader_80": {
+      "nodeId": "shop@-6490.81:-1083.45",
+      "worldPosition": [-6490.8105, -1083.4465],
+      "inventoryGoods": [
+        "Carpets",
+        "Ceremonial Sword",
+        "Calligraphic Paintings",
+        "Field Cloth Armor",
+        "Brimstone",
+        "Honey"
+      ]
+    },
+    "nhm_street_trader_82": {
+      "nodeId": "shop@-5291.07:-1447.94",
+      "worldPosition": [-5291.0684, -1447.9388],
+      "inventoryGoods": [
+        "White Deer Hide",
+        "Ceremonial Armor",
+        "Ceremonial Sword",
+        "Nacre Lacquer",
+        "Tobacco",
+        "Horseshoe",
+        "Calligraphic Paintings"
+      ]
+    },
+    "nhm_street_trader_83": {
+      "nodeId": "shop@-4937.42:-1213.33",
+      "worldPosition": [-4937.4194, -1213.33],
+      "inventoryGoods": [
+        "Silk",
+        "Red Ginseng",
+        "Tobacco",
+        "Horseshoe",
+        "Glass",
+        "Nutritious Jerky",
+        "Honey",
+        "Flour"
+      ]
+    },
+    "nhm_street_trader_84": {
+      "nodeId": "shop@-5548.75:-1232.42",
+      "worldPosition": [-5548.751, -1232.4224],
+      "inventoryGoods": [
+        "Ivory",
+        "Jade",
+        "Field Chain Mail",
+        "Nutritious Jerky",
+        "Pelt",
+        "Fish Meat"
+      ]
+    },
+    "nhm_street_trader_85": {
+      "nodeId": "shop@-5158.52:-354.26",
+      "worldPosition": [-5158.522, -354.26013],
+      "inventoryGoods": [
+        "Field Chain Mail",
+        "Flint Kit",
+        "Glass",
+        "Sugar",
+        "Field Cloth Armor",
+        "Honey"
+      ]
+    },
+    "nhm_street_trader_86": {
+      "nodeId": "shop@-4766.50:-998.68",
+      "worldPosition": [-4766.4956, -998.676],
+      "inventoryGoods": [
+        "Frost Ghost's Tear",
+        "Carpets",
+        "Silk",
+        "Gunpowder",
+        "Ceramic",
+        "Brimstone",
+        "Cheese"
+      ]
+    },
+    "nhm_street_trader_88": {
+      "nodeId": "shop@-4201.50:-465.46",
+      "worldPosition": [-4201.4995, -465.46048],
+      "inventoryGoods": ["Jade", "Gun", "Glass", "Field Cloth Armor", "Salt", "Cheese"]
+    },
+    "nhm_street_trader_89": {
+      "nodeId": "shop@-3423.83:-848.97",
+      "worldPosition": [-3423.8281, -848.9727],
+      "inventoryGoods": ["Ivory", "Jade", "Ceremonial Armor", "Wine", "Nutritious Jerky", "Salt"]
+    },
+    "nhm_street_trader_91": {
+      "nodeId": "shop@-4146.46:-1490.37",
+      "worldPosition": [-4146.462, -1490.3652],
+      "inventoryGoods": ["Ceremonial Sword", "Wine", "Pelt", "Fish Meat", "Honey", "Salt"]
+    },
+    "nhm_street_trader_92": {
+      "nodeId": "shop@-5457.05:-860.09",
+      "worldPosition": [-5457.0503, -860.0925],
+      "inventoryGoods": [
+        "Code of Solumen",
+        "Silk",
+        "Flint Kit",
+        "Wine",
+        "Field Cloth Armor",
+        "Brimstone",
+        "Cheese"
+      ]
+    },
+    "nhm_street_trader_93": {
+      "nodeId": "shop@-5389.74:-600.03",
+      "worldPosition": [-5389.7354, -600.0325],
+      "inventoryGoods": ["Gun", "Ceremonial Sword", "Tobacco", "Wool", "Salt", "Flour"]
+    },
+    "nhm_street_trader_95": {
+      "nodeId": "shop@-5952.59:-488.54",
+      "worldPosition": [-5952.5933, -488.54382],
+      "inventoryGoods": [
+        "Jade",
+        "Ceremonial Armor",
+        "Ceremonial Sword",
+        "Silk",
+        "Calligraphic Paintings",
+        "Ceramic",
+        "Honey",
+        "Flour"
+      ]
+    },
+    "nhm_street_trader_96": {
+      "nodeId": "shop@-4169.31:1061.23",
+      "worldPosition": [-4169.307, 1061.227],
+      "inventoryGoods": ["Varnian Water", "Nacre Lacquer", "Silk", "Wine", "Honey", "Cheese"]
+    },
+    "nhm_street_trader_97": {
+      "nodeId": "shop@-4597.99:2169.38",
+      "worldPosition": [-4597.992, 2169.3835],
+      "inventoryGoods": [
+        "Ivory",
+        "Gunpowder",
+        "Flint Kit",
+        "Calligraphic Paintings",
+        "Field Cloth Armor",
+        "Salt",
+        "Flour"
+      ]
+    },
+    "nhm_street_trader_98": {
+      "nodeId": "shop@-6041.27:-2628.86",
+      "worldPosition": [-6041.2686, -2628.8623],
+      "inventoryGoods": [
+        "Frost Ghost's Tear",
+        "Ivory",
+        "Nacre Lacquer",
+        "Horseshoe",
+        "Calligraphic Paintings",
+        "Fish Meat",
+        "Honey"
+      ]
+    },
+    "nhm_street_trader_100": {
+      "nodeId": "shop@-6186.63:-507.89",
+      "worldPosition": [-6186.627, -507.88617],
+      "inventoryGoods": ["Carpets", "Nacre Lacquer", "Sugar", "Pelt", "Wool", "Cheese"]
+    },
+    "nhm_street_trader_102": {
+      "nodeId": "shop@-5214.11:1227.16",
+      "worldPosition": [-5214.1064, 1227.1627],
+      "inventoryGoods": [
+        "Ceremonial Sword",
+        "Field Chain Mail",
+        "Tobacco",
+        "Sugar",
+        "Field Cloth Armor",
+        "Wool"
+      ]
+    },
+    "nhm_street_trader_103": {
+      "nodeId": "shop@-12364.01:-3580.69",
+      "worldPosition": [-12364.009, -3580.6934],
+      "inventoryGoods": ["Eversnow Root", "Carpets", "Tobacco", "Pelt", "Wool"]
+    },
+    "nhm_street_trader_104": {
+      "nodeId": "shop@-12172.01:-5262.91",
+      "worldPosition": [-12172.008, -5262.9097],
+      "inventoryGoods": ["Queen Bee Honey Extract", "Ivory", "Wine", "Fish Meat", "Flour"]
+    },
+    "nhm_street_trader_105": {
+      "nodeId": "shop@-9453.09:-5123.63",
+      "worldPosition": [-9453.087, -5123.6333],
+      "inventoryGoods": ["Divine Mushrooms", "Gun", "Ceremonial Sword", "Gunpowder", "Flour"]
+    },
+    "nhm_street_trader_106": {
+      "nodeId": "shop@-9892.86:-5774.65",
+      "worldPosition": [-9892.859, -5774.649],
+      "inventoryGoods": ["Code of Solumen", "Ivory", "Jade", "Nacre Lacquer", "Wine"]
+    },
+    "nhm_street_trader_108": {
+      "nodeId": "shop@-12303.57:-2972.45",
+      "worldPosition": [-12303.571, -2972.4548],
+      "inventoryGoods": ["White Deer Hide", "Flint Kit", "Sugar", "Honey", "Wool"]
+    },
+    "nhm_street_trader_110": {
+      "nodeId": "shop@-10084.84:-4103.67",
+      "worldPosition": [-10084.837, -4103.672],
+      "inventoryGoods": ["Pearl", "Ivory", "Jade", "Silk", "Sugar", "Wool", "Honey"]
+    },
+    "nhm_street_trader_111": {
+      "nodeId": "shop@-12048.56:-1462.38",
+      "worldPosition": [-12048.563, -1462.3795],
+      "inventoryGoods": [
+        "Gun",
+        "Cannon Powder",
+        "Wine",
+        "Field Cloth Armor",
+        "Brimstone",
+        "Fish Meat"
+      ]
+    },
+    "nhm_street_trader_112": {
+      "nodeId": "shop@-11492.96:-1732.98",
+      "worldPosition": [-11492.962, -1732.9792],
+      "inventoryGoods": [
+        "Carpets",
+        "Field Chain Mail",
+        "Tobacco",
+        "Glass",
+        "Field Cloth Armor",
+        "Ceramic"
+      ]
+    },
+    "nhm_street_trader_113": {
+      "nodeId": "shop@-8067.37:-5454.21",
+      "worldPosition": [-8067.369, -5454.212],
+      "inventoryGoods": ["Compass", "Nacre Lacquer", "Gunpowder", "Tobacco", "Sugar"]
+    },
+    "nhm_street_trader_115": {
+      "nodeId": "shop@-8631.68:-1172.24",
+      "worldPosition": [-8631.684, -1172.2401],
+      "inventoryGoods": ["Freezing Stone", "Ivory", "Flint Kit", "Pelt", "Wool"]
+    },
+    "nhm_street_trader_118": {
+      "nodeId": "shop@-9273.15:729.37",
+      "worldPosition": [-9273.148, 729.36694],
+      "inventoryGoods": [
+        "Lightning-Struck Jujube Tree",
+        "Horseshoe",
+        "Flint Kit",
+        "Pelt",
+        "Brimstone"
+      ]
+    },
+    "nhm_street_trader_120": {
+      "nodeId": "shop@-4139.32:-5462.95",
+      "worldPosition": [-4139.3193, -5462.952],
+      "inventoryGoods": [
+        "Rock Salt",
+        "Cannon Powder",
+        "Flint Kit",
+        "Nutritious Jerky",
+        "Field Cloth Armor"
+      ]
+    },
+    "nhm_street_trader_121": {
+      "nodeId": "shop@-8569.66:-4121.67",
+      "worldPosition": [-8569.656, -4121.6743],
+      "inventoryGoods": [
+        "Ceremonial Armor",
+        "Ceremonial Sword",
+        "Wine",
+        "Sugar",
+        "Calligraphic Paintings",
+        "Pelt"
+      ]
+    },
+    "nhm_street_trader_122": {
+      "nodeId": "shop@-5099.98:-3691.38",
+      "worldPosition": [-5099.978, -3691.3782],
+      "inventoryGoods": ["Tobacco", "Horseshoe", "Ceramic", "Fish Meat", "Honey", "Salt"]
+    },
+    "nhm_street_trader_123": {
+      "nodeId": "shop@-6464.16:-4009.62",
+      "worldPosition": [-6464.157, -4009.6177],
+      "inventoryGoods": ["Coolant", "Ceremonial Armor", "Gun", "Cannon Powder", "Gunpowder"]
+    },
+    "nhm_street_trader_124": {
+      "nodeId": "shop@-6076.90:-4654.12",
+      "worldPosition": [-6076.903, -4654.1167],
+      "inventoryGoods": [
+        "Lightning-Struck Jujube Tree",
+        "Premium Tool Bundle",
+        "Gunpowder",
+        "Brimstone",
+        "Fish Meat",
+        "Flour"
+      ]
+    },
+    "nhm_street_trader_125": {
+      "nodeId": "shop@-5899.05:-4058.55",
+      "worldPosition": [-5899.0513, -4058.5493],
+      "inventoryGoods": [
+        "Premium Lubricant",
+        "Prickly Pear Chocolate",
+        "Tobacco",
+        "Glass",
+        "Honey",
+        "Salt"
+      ]
+    },
+    "nhm_street_trader_126": {
+      "nodeId": "shop@-6091.58:-3603.26",
+      "worldPosition": [-6091.581, -3603.2566],
+      "inventoryGoods": ["Bottled Ship", "Jade", "Cannon Powder", "Wine", "Glass"]
+    },
+    "nhm_street_trader_127": {
+      "nodeId": "shop@-5508.56:-2758.60",
+      "worldPosition": [-5508.5557, -2758.5967],
+      "inventoryGoods": ["Prickly Pear Chocolate", "Silk", "Sugar", "Honey", "Salt"]
+    },
+    "nhm_street_trader_128": {
+      "nodeId": "shop@-8266.20:-588.02",
+      "worldPosition": [-8266.203, -588.0159],
+      "inventoryGoods": ["Scorpion in Amber", "Tobacco", "Flint Kit", "Wine", "Sugar", "Brimstone"]
+    },
+    "nhm_street_trader_129": {
+      "nodeId": "shop@-4592.38:3005.92",
+      "worldPosition": [-4592.3813, 3005.9153],
+      "inventoryGoods": [
+        "Varnian Water",
+        "Nutritious Jerky",
+        "Calligraphic Paintings",
+        "Pelt",
+        "Ceramic",
+        "Wool"
+      ]
+    },
+    "nhm_street_trader_130": {
+      "nodeId": "shop@-6884.87:-2227.42",
+      "worldPosition": [-6884.866, -2227.4211],
+      "inventoryGoods": [
+        "Ceremonial Bowl",
+        "Nacre Lacquer",
+        "Flint Kit",
+        "Calligraphic Paintings",
+        "Field Cloth Armor",
+        "Ceramic"
+      ]
+    },
+    "nhm_street_trader_132": {
+      "nodeId": "shop@-4075.63:3468.60",
+      "worldPosition": [-4075.634, 3468.5996],
+      "inventoryGoods": [
+        "Jade",
+        "Nacre Lacquer",
+        "Horseshoe",
+        "Glass",
+        "Sugar",
+        "Brimstone",
+        "Ceramic",
+        "Fish Meat",
+        "Salt"
+      ]
+    },
+    "nhm_street_trader_133": {
+      "nodeId": "shop@-5581.30:893.38",
+      "worldPosition": [-5581.295, 893.383],
+      "inventoryGoods": [
+        "Compass",
+        "Jade",
+        "Nacre Lacquer",
+        "Horseshoe",
+        "Ceramic",
+        "Brimstone",
+        "Cheese",
+        "Flour"
+      ]
+    },
+    "nhm_unique_thomas_3418": {
+      "nodeId": "trading_post@-5678.77:-1832.15",
+      "worldPosition": [-5678.772, -1832.147],
+      "inventoryGoods": [
+        "Premium Tool Bundle",
+        "Ivory",
+        "Carpets",
+        "Silk",
+        "Field Chain Mail",
+        "Tobacco",
+        "Flint Kit",
+        "Wine",
+        "Glass",
+        "Nutritious Jerky",
+        "Pelt",
+        "Brimstone",
+        "Ceramic",
+        "Honey",
+        "Cheese",
+        "Flour"
+      ]
+    },
+    "ntm_unique_trollmag_3418": {
+      "nodeId": "trading_post@-6999.36:-3868.40",
+      "worldPosition": [-6999.357, -3868.402],
+      "inventoryGoods": [
+        "Lightning-Struck Jujube Tree",
+        "Bottled Ship",
+        "Ceremonial Armor",
+        "Carpets",
+        "Ceremonial Sword",
+        "Nacre Lacquer",
+        "Cannon Powder",
+        "Silk",
+        "Red Ginseng",
+        "Tobacco",
+        "Horseshoe",
+        "Glass",
+        "Calligraphic Paintings",
+        "Ceramic",
+        "Fish Meat",
+        "Honey",
+        "Salt",
+        "Cheese"
+      ]
+    },
+    "nhm_unique_herbert_528": {
+      "nodeId": "trading_post@-4958.05:-4241.75",
+      "worldPosition": [-4958.052, -4241.749],
+      "inventoryGoods": [
+        "Wind-up Table Clock",
+        "Freezing Stone",
+        "Ceremonial Armor",
+        "Gun",
+        "Ceremonial Sword",
+        "Nacre Lacquer",
+        "Cannon Powder",
+        "Gunpowder",
+        "Red Ginseng",
+        "Horseshoe",
+        "Flint Kit",
+        "Glass",
+        "Pelt",
+        "Wool",
+        "Salt",
+        "Cheese",
+        "Flour"
+      ]
+    },
+    "nhm_unique_food_trader_1": {
+      "nodeId": "trading_post@-6851.32:-2973.14",
+      "worldPosition": [-6851.318, -2973.139],
+      "inventoryGoods": ["Provisions", "Provisions"]
+    },
+    "nhm_unique_timber_trader_1": {
+      "nodeId": "trading_post@-7891.55:-2690.30",
+      "worldPosition": [-7891.545, -2690.303],
+      "inventoryGoods": ["Timber", "Timber"]
+    },
+    "nhm_unique_mineral_trader_1": {
+      "nodeId": "trading_post@-6778.03:-3349.56",
+      "worldPosition": [-6778.026, -3349.563],
+      "inventoryGoods": ["Arms", "Arms", "Stone", "Stone"]
+    },
+    "nhm_street_trader_119": {
+      "nodeId": "shop@-9972.70:1135.11",
+      "worldPosition": [-9972.7, 1135.1141],
+      "inventoryGoods": [
+        "Wind-up Table Clock",
+        "Resin",
+        "Red Ginseng",
+        "Flint Kit",
+        "Black Pepper",
+        "Brimstone"
+      ]
+    },
+    "nhm_street_trader_46": {
+      "nodeId": "shop@-11487.97:-283.56",
+      "worldPosition": [-11487.969, -283.55667],
+      "inventoryGoods": ["Glowing Mushroom", "Ivory", "Jade", "Silk", "Wool"]
+    },
+    "nhm_street_trader_66": {
+      "nodeId": "shop@-5147.86:-4657.66",
+      "worldPosition": [-5147.858, -4657.6626],
+      "inventoryGoods": [
+        "Jade",
+        "Carpets",
+        "Cannon Powder",
+        "Nutritious Jerky",
+        "Fish Meat",
+        "Cheese"
+      ]
+    },
+    "nhm_street_trader_99": {
+      "nodeId": "shop@-5925.38:-1450.71",
+      "worldPosition": [-5925.3784, -1450.7115],
+      "inventoryGoods": ["Gun", "Cannon Powder", "Gunpowder", "Horseshoe", "Black Pepper", "Salt"]
+    },
+    "nhm_street_trader_101": {
+      "nodeId": "shop@-6039.60:-1652.70",
+      "worldPosition": [-6039.595, -1652.701],
+      "inventoryGoods": [
+        "Jade",
+        "Ceremonial Sword",
+        "Cannon Powder",
+        "Horseshoe",
+        "Flint Kit",
+        "Sugar",
+        "Field Cloth Armor"
+      ]
+    },
+    "nhm_street_trader_109": {
+      "nodeId": "shop@-10822.76:-2248.05",
+      "worldPosition": [-10822.757, -2248.0513],
+      "inventoryGoods": ["Ivory", "Silk", "Tobacco", "Calligraphic Paintings", "Fish Meat", "Honey"]
+    }
+  }
+}
