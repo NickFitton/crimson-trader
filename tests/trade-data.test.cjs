@@ -25,6 +25,31 @@ const storage = (records = {}) => ({ getItem: (key) => records[key] ?? null });
 const ugmon = locations.find((location) => location.id === "2");
 const coordinates = require("../app/data/traderCoordinates.json");
 
+test("world coordinate references preserve source axes and raster alignment", () => {
+  const {
+    mapToWorldPosition,
+    worldToMapPosition,
+    getTraderWorldPosition,
+  } = require("../app/data/traderPositions.ts");
+  for (const pixel of [
+    [0, 0],
+    [2500, 2168],
+    [795, 1745],
+  ]) {
+    assert.deepEqual(worldToMapPosition(mapToWorldPosition(pixel)), pixel);
+  }
+  for (const [id, source] of Object.entries(coordinates.traders)) {
+    assert.deepEqual(getTraderWorldPosition(id), source.worldPosition);
+    const world = mapToWorldPosition(worldToMapPosition(source.worldPosition));
+    assert.ok(Math.abs(world[0] - source.worldPosition[0]) < 3);
+    assert.ok(Math.abs(world[1] - source.worldPosition[1]) < 3);
+  }
+  const origin = worldToMapPosition([0, 0]);
+  assert.ok(worldToMapPosition([100, 0])[0] > origin[0]);
+  assert.ok(worldToMapPosition([0, 100])[1] < origin[1]);
+  assert.equal(getTraderWorldPosition("missing"), null);
+});
+
 test("every catalog trader has a visible position on the image map", () => {
   const goods = new Map(packagedGoods.map((good) => [good.value, good.name]));
   const nodeIds = new Set();

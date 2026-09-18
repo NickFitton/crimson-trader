@@ -1,8 +1,8 @@
 "use client";
 
-import { IconMapPin, IconPlus, IconRoute, IconTrash, IconX } from "@tabler/icons-react";
-import Image from "next/image";
-import { type MouseEventHandler, useEffect, useMemo, useState } from "react";
+import { IconPlus, IconRoute, IconTrash, IconX } from "@tabler/icons-react";
+import dynamic from "next/dynamic";
+import { useEffect, useMemo, useState } from "react";
 
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -26,7 +26,6 @@ import {
   TableHeader,
   TableRow,
 } from "@/components/ui/table";
-import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 
 import {
   emptyBuyOrder,
@@ -46,10 +45,18 @@ import {
   type GoodsByLocation,
 } from "./data/tradeStorage";
 import { factionMap, locations, regionLabels, type Location, typeLabels } from "./locations";
-import styles from "./page.module.css";
+import {
+  coordinateSource,
+  getTraderWorldPosition,
+  mapToWorldPosition,
+} from "./data/traderPositions";
 
-const MAP_WIDTH = 2500;
-const MAP_HEIGHT = 2168;
+const TradeMap = dynamic(() => import("./trade-map"), {
+  ssr: false,
+  loading: () => <div className="h-dvh w-full bg-[#ddd8ca] p-4">Loading trading map…</div>,
+});
+
+const EMPTY_ROUTE: string[] = [];
 const STORAGE_VERSION = 1;
 const ROUTE_COLORS = [
   "#b84c2a",
@@ -103,11 +110,6 @@ type BestRoute = {
   availableQuantity: number;
   profit: number;
   color: string;
-};
-
-type MapPoint = {
-  x: number;
-  y: number;
 };
 
 type BestRun = {
@@ -211,84 +213,6 @@ const findRouteNodePath = (startId: string, endId: string): string[] | null => {
   }
 
   return null;
-};
-
-const toLocationPoints = (path: string[]): MapPoint[] =>
-  path
-    .map((locationId) => locationById.get(locationId))
-    .filter((location): location is Location & { position: [number, number] } =>
-      Boolean(location?.position),
-    )
-    .map((location) => ({
-      x: location.position[0],
-      y: location.position[1],
-    }));
-
-const getPolylineLength = (points: MapPoint[]): number => {
-  let total = 0;
-
-  for (let index = 1; index < points.length; index += 1) {
-    total += Math.hypot(
-      points[index].x - points[index - 1].x,
-      points[index].y - points[index - 1].y,
-    );
-  }
-
-  return total;
-};
-
-const getPointAlongPolyline = (points: MapPoint[], distance: number): MapPoint => {
-  if (points.length === 0) {
-    return { x: 0, y: 0 };
-  }
-
-  if (points.length === 1) {
-    return points[0];
-  }
-
-  let remaining = distance;
-
-  for (let index = 1; index < points.length; index += 1) {
-    const start = points[index - 1];
-    const end = points[index];
-    const segmentLength = Math.hypot(end.x - start.x, end.y - start.y);
-
-    if (remaining <= segmentLength) {
-      const ratio = segmentLength === 0 ? 0 : remaining / segmentLength;
-      return {
-        x: start.x + (end.x - start.x) * ratio,
-        y: start.y + (end.y - start.y) * ratio,
-      };
-    }
-
-    remaining -= segmentLength;
-  }
-
-  return points[points.length - 1];
-};
-
-const getDirectionAngleAtDistance = (points: MapPoint[], distance: number): number => {
-  if (points.length < 2) {
-    return 0;
-  }
-
-  let remaining = distance;
-
-  for (let index = 1; index < points.length; index += 1) {
-    const start = points[index - 1];
-    const end = points[index];
-    const segmentLength = Math.hypot(end.x - start.x, end.y - start.y);
-
-    if (remaining <= segmentLength) {
-      return Math.atan2(end.y - start.y, end.x - start.x);
-    }
-
-    remaining -= segmentLength;
-  }
-
-  const penultimate = points[points.length - 2];
-  const last = points[points.length - 1];
-  return Math.atan2(last.y - penultimate.y, last.x - penultimate.x);
 };
 
 const calculateBestRoutes = (allTrades: GoodsByLocation): BestRoute[] => {
@@ -694,70 +618,17 @@ export default function Home() {
     }));
   };
 
-  const buttons = locations.map((location) => {
-    if (!location.position) return null;
-    const [x, y] = location.position;
-    const relativeX = (x / MAP_WIDTH) * 100;
-    const relativeY = (y / MAP_HEIGHT) * 100;
-
-    return (
-      <Tooltip key={location.id}>
-        <TooltipTrigger
-          className="absolute z-20 -translate-x-1/2 -translate-y-1/2 opacity-70 transition hover:opacity-100"
-          style={{
-            left: `${relativeX}%`,
-            top: `${relativeY}%`,
-          }}
-          asChild
-        >
-          <Button
-            variant="outline"
-            size="icon"
-            aria-label={`Select ${location.name}${location.character ? ` · ${location.character}` : ""}`}
-            onClick={() => selectLocation(location)}
-          >
-            <IconMapPin />
-          </Button>
-        </TooltipTrigger>
-        <TooltipContent>
-          {location.name}
-          {location.character ? ` · ${location.character}` : ""}
-        </TooltipContent>
-      </Tooltip>
-    );
-  });
-
-  const logPosition: MouseEventHandler<HTMLDivElement> = ({ clientX, clientY }) => {
-    const scale = MAP_HEIGHT / window.innerHeight;
-    console.log([Math.round(scale * clientX), Math.round(scale * clientY)].join(", "));
-  };
-
   return (
     <>
       <SidebarTrigger
         aria-label="Open trader directory"
         className="fixed right-3 top-3 z-30 bg-background md:hidden"
       />
-      <div className="min-h-screen min-w-screen max-h-screen max-w-screen overflow-hidden bg-[radial-gradient(circle_at_top,#f3eee4_0%,#ddd8ca_46%,#c4cec8_100%)]">
-        <div
-          className={
-            "relative max-h-screen max-w-full aspect-2500/2168 h-unset w-auto " + styles.OverlapGrid
-          }
-        >
-          <Image
-            src="/cdfullsizemap.webp"
-            alt="Map with trading location markers"
-            width={MAP_WIDTH}
-            height={MAP_HEIGHT}
-            priority
-            className="h-full w-full"
-          />
-          <TradeRouteOverlay bestRun={bestRun} />
-          <div className="relative z-10 h-full w-full border border-black/20" onClick={logPosition}>
-            {buttons}
-          </div>
-        </div>
-      </div>
+      <TradeMap
+        selectedId={selectedLocation?.id}
+        onSelect={selectLocation}
+        route={bestRun?.nodePath ?? EMPTY_ROUTE}
+      />
       <Sidebar side="right" variant="floating">
         <TraderDirectory selectedId={selectedLocation?.id} onSelect={selectLocation} />
         <SidebarSeparator />
@@ -783,106 +654,6 @@ export default function Home() {
     </>
   );
 }
-
-const TradeRouteOverlay = ({ bestRun }: { bestRun: BestRun | null }) => {
-  if (!bestRun) {
-    return null;
-  }
-
-  const points = toLocationPoints(bestRun.nodePath);
-  if (points.length < 2) {
-    return null;
-  }
-
-  const totalLength = getPolylineLength(points);
-  const midPoint = getPointAlongPolyline(points, totalLength / 2);
-  const midAngle = getDirectionAngleAtDistance(points, totalLength / 2);
-  const labelOffsetX = Math.cos(midAngle + Math.PI / 2) * 36;
-  const labelOffsetY = Math.sin(midAngle + Math.PI / 2) * 36;
-  const startLabelPoint = getPointAlongPolyline(points, Math.min(60, totalLength * 0.12));
-  const endLabelPoint = getPointAlongPolyline(
-    points,
-    Math.max(totalLength - 60, totalLength * 0.88),
-  );
-  const pathValue = points
-    .map((point, index) => `${index === 0 ? "M" : "L"} ${point.x} ${point.y}`)
-    .join(" ");
-  const firstPoint = points[0];
-  const lastPoint = points[points.length - 1];
-  const overlayColor = "#9a3412";
-
-  return (
-    <svg
-      viewBox={`0 0 ${MAP_WIDTH} ${MAP_HEIGHT}`}
-      className="pointer-events-none absolute inset-0 z-0 h-full w-full"
-      aria-hidden="true"
-    >
-      <defs>
-        <marker
-          id="best-run-arrow"
-          viewBox="0 0 10 10"
-          refX="9"
-          refY="5"
-          markerWidth="5"
-          markerHeight="5"
-          orient="auto-start-reverse"
-        >
-          <path d="M 0 0 L 10 5 L 0 10 z" fill={overlayColor} />
-        </marker>
-      </defs>
-      <path
-        d={pathValue}
-        stroke={overlayColor}
-        strokeWidth="12"
-        strokeOpacity="0.82"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        fill="none"
-        markerEnd="url(#best-run-arrow)"
-      />
-      {points.map((point, index) => (
-        <circle
-          key={`${point.x}-${point.y}-${index}`}
-          cx={point.x}
-          cy={point.y}
-          r={index === 0 || index === points.length - 1 ? 13 : 8}
-          fill={overlayColor}
-          fillOpacity={index === 0 || index === points.length - 1 ? "0.95" : "0.55"}
-        />
-      ))}
-      <text
-        x={startLabelPoint.x}
-        y={startLabelPoint.y}
-        textAnchor="middle"
-        dominantBaseline="central"
-        fill={overlayColor}
-        className="font-sans text-[24px] font-semibold"
-      >
-        Start
-      </text>
-      <text
-        x={endLabelPoint.x}
-        y={endLabelPoint.y}
-        textAnchor="middle"
-        dominantBaseline="central"
-        fill={overlayColor}
-        className="font-sans text-[24px] font-semibold"
-      >
-        End
-      </text>
-      <text
-        x={midPoint.x + labelOffsetX}
-        y={midPoint.y + labelOffsetY}
-        textAnchor="middle"
-        dominantBaseline="central"
-        fill={overlayColor}
-        className="font-sans text-[38px] font-semibold"
-      >
-        Best Run
-      </text>
-    </svg>
-  );
-};
 
 const TraderDirectory = ({
   selectedId,
@@ -1006,6 +777,11 @@ const SelectedLocationSidebarItems = ({
   onClear: () => void;
   routeCount: number;
 }) => {
+  const sourcedPosition = location.catalog
+    ? getTraderWorldPosition(location.catalog.sourceId)
+    : null;
+  const worldPosition =
+    sourcedPosition ?? (location.position ? mapToWorldPosition(location.position) : null);
   const traderSummary = useMemo(() => {
     const validBuying = goods.buying.filter(
       (entry) => entry.good.trim() && entry.price !== null,
@@ -1084,6 +860,25 @@ const SelectedLocationSidebarItems = ({
             Existing map location; catalog data unavailable.
           </span>
         )}
+        {worldPosition ? (
+          <div className="text-xs text-muted-foreground">
+            World X {worldPosition[0].toFixed(2)} · Y {worldPosition[1].toFixed(2)}
+            <div>
+              {sourcedPosition ? (
+                <a
+                  href={coordinateSource}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="underline underline-offset-2"
+                >
+                  Coordinate reference: The Hidden Gaming Lair
+                </a>
+              ) : (
+                "Estimated from the map image"
+              )}
+            </div>
+          </div>
+        ) : null}
         {!location.position ? (
           <span className="text-xs text-muted-foreground">Map coordinates unavailable.</span>
         ) : null}

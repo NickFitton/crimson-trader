@@ -22,6 +22,8 @@ All 124 catalog vendors have sourced map positions, alongside the two existing r
 
 Only traders with existing mapped road connections participate in route planning. Showing a sourced map position does not establish a road connection. No additional road edges were guessed.
 
+The interactive display uses Leaflet with `CRS.Simple` in game-world units, rather than geographic latitude/longitude. Source X is east-positive and Y is north-positive; Leaflet receives `[Y, X]`. The raster's bounds are computed by inverting the atlas alignment above. Catalog markers use the original, unrounded world coordinates; the two royal posts use inverse-transformed image estimates. Marker tooltips, the pointer readout, and selected-trader details expose world X/Y. Selected-trader details and map attribution link to the coordinate source, and estimated positions are labelled. Routes share the same world coordinate system and remain aligned while panning and zooming. The existing image-space positions are retained for compatibility with route-distance calculations and data checks.
+
 The wagon retains its 12-slot limit, with each good's reported stack size used for cargo batches rather than a fixed capacity of 50.
 
 Run `pnpm test` for catalog consistency and storage compatibility checks, and `pnpm build` for the production build.
