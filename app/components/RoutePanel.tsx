@@ -9,16 +9,17 @@ import { Switch } from "@/components/ui/switch";
 
 import { traderById, traderLabel, traders } from "../data/traders";
 import { getRoute } from "../lib/routing";
-import { formatDistance, KindDot, TraderSelect } from "./common";
+import { formatDistance, formatTravelTime, KindDot, TraderSelect } from "./common";
 
 type RoutePanelProps = {
+  speedKmh: number;
   fromId: string | null;
   toId: string | null;
   onChange: (fromId: string | null, toId: string | null) => void;
   onSelect: (traderId: string) => void;
 };
 
-export const RoutePanel = ({ fromId, toId, onChange, onSelect }: RoutePanelProps) => {
+export const RoutePanel = ({ speedKmh, fromId, toId, onChange, onSelect }: RoutePanelProps) => {
   const panel = useRef<HTMLDivElement>(null);
   const [includeStalls, setIncludeStalls] = useState(false);
   const route = fromId && toId ? getRoute(fromId, toId) : null;
@@ -61,7 +62,10 @@ export const RoutePanel = ({ fromId, toId, onChange, onSelect }: RoutePanelProps
 
       {route && fromId && toId ? (
         <section className="space-y-1 border border-border bg-muted/30 p-3 text-xs">
-          <div className="text-lg font-semibold">{formatDistance(route.distance)}</div>
+          <div className="flex items-baseline justify-between text-lg font-semibold">
+            <span>{formatDistance(route.distance)}</span>
+            <span>≈ {formatTravelTime(route.distance, speedKmh)}</span>
+          </div>
           <div className="text-muted-foreground">
             {Math.round(((route.distance - route.offRoad) / Math.max(route.distance, 1)) * 100)}% on
             mapped roads
@@ -119,8 +123,13 @@ export const RoutePanel = ({ fromId, toId, onChange, onSelect }: RoutePanelProps
                   <KindDot trader={trader} />
                   <span className="min-w-0 flex-1 truncate">{traderLabel(trader)}</span>
                   <span className="text-muted-foreground">{trader.region}</span>
-                  <span className="w-20 text-right tabular-nums">
+                  <span className="w-16 shrink-0 text-right tabular-nums">
                     {formatDistance(leg?.distance ?? Infinity)}
+                    {leg && (
+                      <span className="block text-muted-foreground">
+                        {formatTravelTime(leg.distance, speedKmh)}
+                      </span>
+                    )}
                   </span>
                 </button>
               </li>

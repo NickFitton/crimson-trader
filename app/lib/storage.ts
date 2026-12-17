@@ -125,3 +125,14 @@ const clampNumber = (value: unknown, min: number, max: number, fallback: number)
   typeof value === "number" && Number.isFinite(value)
     ? Math.min(max, Math.max(min, value))
     : fallback;
+
+const SPEED_KEY = "crimson-trader:wagon-speed-kmh";
+
+export const loadWagonSpeed = () => {
+  const saved = Number(window.localStorage.getItem(SPEED_KEY));
+  return Number.isFinite(saved) && saved >= 1 ? saved : 20;
+};
+
+export const saveWagonSpeed = (kmh: number) => {
+  window.localStorage.setItem(SPEED_KEY, String(kmh));
+};

@@ -49,6 +49,8 @@ import {
   loadTrades,
   saveSettings,
   saveTrades,
+  loadWagonSpeed,
+  saveWagonSpeed,
 } from "./lib/storage";
 
 type Tab = "plan" | "trader" | "goods" | "route";
@@ -74,6 +76,7 @@ const isOnMap = (trader: { position: [number, number] }) =>
 
 export default function Home() {
   const [trades, setTrades] = useState<TradesByTrader>(loadTrades);
+  const [speedKmh, setSpeedKmh] = useState(loadWagonSpeed);
   const [settings, setSettings] = useState<PlannerSettings>(() => loadSettings(DEFAULT_SETTINGS));
   const [tab, setTab] = useState<Tab>("plan");
   const [selectedId, setSelectedId] = useState<string | null>(null);
@@ -297,10 +300,43 @@ export default function Home() {
               <TabsTrigger value="goods">Goods</TabsTrigger>
               <TabsTrigger value="route">Route</TabsTrigger>
             </TabsList>
+            {(tab === "plan" || tab === "route") && (
+              <div className="flex items-center justify-between gap-2 border-b px-1 pb-2">
+                <div>
+                  <label htmlFor="wagon-speed" className="text-xs font-medium">
+                    Average wagon speed
+                  </label>
+                  <p className="text-[11px] text-muted-foreground">
+                    Real-time estimates exclude stops.
+                  </p>
+                </div>
+                <div className="flex items-center gap-1 text-xs">
+                  <Input
+                    id="wagon-speed"
+                    type="number"
+                    min={1}
+                    step="any"
+                    className="w-20 text-right tabular-nums"
+                    defaultValue={speedKmh}
+                    onChange={(e) => {
+                      const speed = e.currentTarget.valueAsNumber;
+                      if (!e.currentTarget.validity.valid || !Number.isFinite(speed)) return;
+                      setSpeedKmh(speed);
+                      saveWagonSpeed(speed);
+                    }}
+                    onBlur={(e) => {
+                      e.currentTarget.value = String(speedKmh);
+                    }}
+                  />
+                  km/h
+                </div>
+              </div>
+            )}
           </SidebarHeader>
           <SidebarContent className="px-3 py-3" key={tab + selectedId}>
             <TabsContent value="plan">
               <PlanPanel
+                speedKmh={speedKmh}
                 settings={settings}
                 onSettingsChange={updateSettings}
                 run={run}
@@ -313,6 +349,7 @@ export default function Home() {
             <TabsContent value="trader">
               {selected ? (
                 <TraderPanel
+                  speedKmh={speedKmh}
                   key={selected.id}
                   trader={selected}
                   goodsData={trades[selected.id] ?? createEmptyStoredGoods()}
@@ -341,6 +378,7 @@ export default function Home() {
             </TabsContent>
             <TabsContent value="route">
               <RoutePanel
+                speedKmh={speedKmh}
                 fromId={routePair.from ?? selectedId ?? settings.startId}
                 toId={routePair.to}
                 onChange={showRoute}

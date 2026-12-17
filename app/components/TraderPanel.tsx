@@ -34,7 +34,7 @@ import {
 } from "../data/traders";
 import { asGoodsKey } from "../lib/planner";
 import { getRoute } from "../lib/routing";
-import { formatDistance, KindDot, PriceHint } from "./common";
+import { formatDistance, formatTravelTime, KindDot, PriceHint } from "./common";
 
 const parseNumber = (value: string): number | null => {
   if (!value.trim()) {
@@ -47,6 +47,7 @@ const parseNumber = (value: string): number | null => {
 const normaliseGood = (value: string) => asGoodsKey(value) ?? value.trim();
 
 type TraderPanelProps = {
+  speedKmh: number;
   trader: Trader;
   goodsData: StoredGoods;
   startId: string;
@@ -57,6 +58,7 @@ type TraderPanelProps = {
 };
 
 export const TraderPanel = ({
+  speedKmh,
   trader,
   goodsData,
   startId,
@@ -131,7 +133,8 @@ export const TraderPanel = ({
         >
           <IconRoute className="size-4 shrink-0" />
           <span>
-            {formatDistance(fromStart.distance)} by road from {traderLabel(startTrader)}
+            {formatDistance(fromStart.distance)} · {formatTravelTime(fromStart.distance, speedKmh)}{" "}
+            from {traderLabel(startTrader)}
             {fromStart.offRoad > fromStart.distance * 0.2
               ? ` (${Math.round((fromStart.offRoad / fromStart.distance) * 100)}% off-road)`
               : ""}
@@ -353,7 +356,7 @@ export const TraderPanel = ({
                 {traderLabel(other)}
               </button>
               <span className="text-muted-foreground tabular-nums">
-                {formatDistance(route!.distance)}
+                {formatDistance(route!.distance)} · {formatTravelTime(route!.distance, speedKmh)}
               </span>
               <Button
                 variant="ghost"

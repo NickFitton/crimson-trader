@@ -15,9 +15,11 @@ import {
 
 import { goodName } from "../data/goods";
 import { traderById, traderLabel } from "../data/traders";
+import { getDistance } from "../lib/routing";
 import type { Opportunity, PlannedRun, PlannerSettings } from "../lib/planner";
 import {
   formatDistance,
+  formatTravelTime,
   formatSilver,
   KindDot,
   METRES_PER_MAP_PIXEL,
@@ -25,6 +27,7 @@ import {
 } from "./common";
 
 type PlanPanelProps = {
+  speedKmh: number;
   settings: PlannerSettings;
   onSettingsChange: (next: PlannerSettings) => void;
   run: PlannedRun | null;
@@ -40,6 +43,7 @@ const label = (id: string) => {
 };
 
 export const PlanPanel = ({
+  speedKmh,
   settings,
   onSettingsChange,
   run,
@@ -162,7 +166,11 @@ export const PlanPanel = ({
               </span>
               <span className="text-xs text-muted-foreground">
                 {run.stops.length - 1} leg{run.stops.length === 2 ? "" : "s"} ·{" "}
-                {formatDistance(run.distance)} by road ·{" "}
+                {formatDistance(run.distance)} ·{" "}
+                <strong className="text-emerald-900">
+                  ≈ {formatTravelTime(run.distance, speedKmh)}
+                </strong>{" "}
+                ·{" "}
                 {formatSilver(
                   run.distance > 0
                     ? run.profit / ((run.distance * METRES_PER_MAP_PIXEL) / 1000)
@@ -223,7 +231,10 @@ export const PlanPanel = ({
                           className="flex items-center gap-1 pt-0.5 text-foreground hover:underline"
                           onClick={() => onShowRoute(stopId, next)}
                         >
-                          <IconArrowRight className="size-3" /> {label(next)}
+                          <IconArrowRight className="size-3" /> {label(next)}{" "}
+                          <span className="shrink-0 text-muted-foreground">
+                            · {formatTravelTime(getDistance(stopId, next), speedKmh)}
+                          </span>
                         </button>
                       ) : null}
                     </div>
@@ -281,7 +292,7 @@ export const PlanPanel = ({
                     onClick={() => onShowRoute(item.supply.traderId, item.demand.traderId)}
                   >
                     <IconRoute className="size-3" />
-                    {formatDistance(item.distance)}
+                    {formatDistance(item.distance)} · {formatTravelTime(item.distance, speedKmh)}
                   </button>
                 </div>
               </li>

@@ -15,6 +15,7 @@ pnpm dev
   1.16 trading stalls, and the 3 island posts. Stalls can be hidden from the map.
 - **Road routes**: estimated routes follow the roads drawn on the in-game world map. Distances are in game-world
   kilometres. Routes that leave the roads are flagged as off-road.
+- **Travel time** uses an assumed average wagon speed of 20 km/h. Adjust it in Plan or Route and the browser remembers your choice. Estimates use the full traced distance divided by speed, in real-world minutes, excluding stops.
 - **Trader stock lists**: for each trader, the goods it sells (with stock) and buys (with its purchase cap), and the
   price range it moves within. Royal posts list the goods the court can request and the delivery limits.
 - **Goods catalogue**: all 68 packaged goods, including the 28 added in 1.16 and the 2.04 maritime goods, with
