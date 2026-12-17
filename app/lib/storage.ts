@@ -136,3 +136,31 @@ export const loadWagonSpeed = () => {
 export const saveWagonSpeed = (kmh: number) => {
   window.localStorage.setItem(SPEED_KEY, String(kmh));
 };
+
+export type PriceSnapshot = {
+  trades: TradesByTrader;
+  matched: number;
+  prices: number;
+  importedAt: number;
+};
+const snapshotKey = "crimson-trader:save-prices";
+export function loadSnapshot(): PriceSnapshot | null {
+  try {
+    const saved = JSON.parse(localStorage.getItem(snapshotKey) ?? "null");
+    if (
+      saved?.matched &&
+      saved.trades &&
+      Object.values(saved.trades as TradesByTrader).every(
+        (t) => Array.isArray(t.buying) && Array.isArray(t.selling),
+      )
+    )
+      return saved;
+  } catch {
+    /* Fall back to manual entries. */
+  }
+  return null;
+}
+export function saveSnapshot(snapshot: PriceSnapshot | null) {
+  if (snapshot) localStorage.setItem(snapshotKey, JSON.stringify(snapshot));
+  else localStorage.removeItem(snapshotKey);
+}

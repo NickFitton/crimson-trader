@@ -15,6 +15,7 @@ import { Switch } from "@/components/ui/switch";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 
 import { KindDot } from "./components/common";
+import { SaveImport } from "./components/SaveImport";
 import { GoodsPanel } from "./components/GoodsPanel";
 import {
   MAP_HEIGHT,
@@ -34,7 +35,6 @@ import {
   locationsOnMap,
   locationById,
   isWagonMaster,
-  wagonMasters,
   traderById,
   traderLabel,
   traders,
@@ -51,6 +51,9 @@ import {
   createEmptyStoredGoods,
   loadSettings,
   loadTrades,
+  loadSnapshot,
+  saveSnapshot,
+  type PriceSnapshot,
   saveSettings,
   saveTrades,
   loadWagonSpeed,
@@ -87,7 +90,13 @@ const isOnMap = (trader: { position: [number, number] }) =>
   trader.position[1] <= MAP_HEIGHT;
 
 export default function Home() {
-  const [trades, setTrades] = useState<TradesByTrader>(loadTrades);
+  const [manual, setManual] = useState<TradesByTrader>(loadTrades);
+  const [snapshot, setSnapshot] = useState(loadSnapshot);
+  const trades = snapshot?.trades ?? manual;
+  function applySnapshot(next: PriceSnapshot | null) {
+    saveSnapshot(next);
+    setSnapshot(next);
+  }
   const [speedKmh, setSpeedKmh] = useState(loadWagonSpeed);
   const [settings, setSettings] = useState<PlannerSettings>(() => loadSettings(DEFAULT_SETTINGS));
   const [tab, setTab] = useState<Tab>("plan");
@@ -107,8 +116,12 @@ export default function Home() {
   };
 
   const updateTrader = (traderId: string, next: StoredGoods) => {
+    if (snapshot) {
+      applySnapshot({ ...snapshot, trades: { ...trades, [traderId]: next } });
+      return;
+    }
     saveTrades(traderId, next);
-    setTrades((current) => ({ ...current, [traderId]: next }));
+    setManual((current) => ({ ...current, [traderId]: next }));
   };
 
   const opportunities = useMemo(
@@ -174,7 +187,7 @@ export default function Home() {
         !showStalls &&
         trader.kind === "stall" &&
         trader.id !== selectedId &&
-        !dataIds.has(trader.id)
+        (snapshot || !dataIds.has(trader.id))
       ) {
         return false;
       }
@@ -185,7 +198,7 @@ export default function Home() {
         .toLowerCase()
         .includes(query);
     });
-  }, [dataIds, search, selectedId, showStalls, routeOverlay]);
+  }, [snapshot, dataIds, search, selectedId, showStalls, routeOverlay]);
 
   const selectTrader = (traderId: string, pan = false) => {
     if (isWagonMaster(traderId)) {
@@ -317,9 +330,7 @@ export default function Home() {
           <SidebarHeader className="gap-2 pb-0">
             <div className="flex items-center justify-between gap-2">
               <span className="shrink-0 text-base font-semibold">Crimson Trader</span>
-              <span className="text-[11px] text-muted-foreground">
-                {traders.length} traders · {wagonMasters.length} wagon masters
-              </span>
+              <SaveImport current={snapshot} onApply={applySnapshot} />
               <SidebarTrigger className="md:hidden" />
             </div>
             <TabsList className="w-full">

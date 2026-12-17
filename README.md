@@ -55,3 +55,19 @@ To rebuild the data:
 python3 scripts/data/build_data.py                 # traders + goods
 python3 scripts/road-network/build_road_network.py # road routes (downloads ~2,100 map tiles; takes ~15 minutes)
 ```
+
+## Importing a save
+
+Open **Import save**, select or drop the version 2 `save.save` from a slot, check coverage and choose
+**Apply prices**. Import again after prices change. This runs locally on HTTPS or localhost. The
+browser stores extracted orders and import metadata separately from manual entries. Removing the
+import restores manual entries. Edits made while an import is active belong to that snapshot.
+
+The importer uses the [CrimsonSaveEditor container format](https://github.com/NattKh/CRIMSON-DESERT-SAVE-EDITOR-AND-GAME-MODS/blob/main/CrimsonSaveEditor/save_crypto.py)
+and resolves the store block from the save's schema. `app/data/saveStores.json` maps numeric store
+keys and item slots to the catalogue. Slots in the 100s are trader sales and those in the 200s are
+trader purchases. Store matches were inferred from ordered price ranges and refill quantities in
+the raw HYUN data. Only unique matches with the same slot in forward and reverse order were kept.
+Goldleaf Guildhouse and Golden Trading Post sales were checked in game. Other mappings are inferred
+and may need updating after game patches. Unknown slots and prices outside the recorded bounds
+are skipped. Estimates still apply to missing prices when enabled. Stock and caps use catalogue values.
