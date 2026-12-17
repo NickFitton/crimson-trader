@@ -1,6 +1,6 @@
 import { goodsByKey, type GoodsKey } from "../data/goods";
 import type { StoredGoods } from "../data/orders";
-import { traderById, traders } from "../data/traders";
+import { isWagonMaster, traderById, traders } from "../data/traders";
 import { getDistance } from "./routing";
 
 export type TradesByTrader = Record<string, StoredGoods>;
@@ -524,6 +524,7 @@ export const planBestRun = (
   trades: TradesByTrader,
   settings: PlannerSettings,
 ): PlannedRun | null => {
+  if (!isWagonMaster(settings.startId)) return null;
   const { supply, demand } = collectOffers(trades, settings);
   if (supply.length === 0 || demand.length === 0) {
     return null;

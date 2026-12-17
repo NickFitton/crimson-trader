@@ -30,7 +30,11 @@ import type { StoredGoods } from "./data/orders";
 import {
   DEFAULT_START_ID,
   kindLabels,
-  type TraderKind,
+  type MapLocation,
+  locationsOnMap,
+  locationById,
+  isWagonMaster,
+  wagonMasters,
   traderById,
   traderLabel,
   traders,
@@ -42,7 +46,7 @@ import {
   type PlannerSettings,
   type TradesByTrader,
 } from "./lib/planner";
-import { getItineraryRoute, getRoute } from "./lib/routing";
+import { getItineraryRoute } from "./lib/routing";
 import {
   createEmptyStoredGoods,
   loadSettings,
@@ -65,7 +69,14 @@ const DEFAULT_SETTINGS: PlannerSettings = {
   includeHighValue: false,
 };
 
-const LEGEND_KINDS: TraderKind[] = ["royal", "center", "specialist", "manager", "stall"];
+const LEGEND_KINDS: MapLocation["kind"][] = [
+  "wagon",
+  "royal",
+  "center",
+  "specialist",
+  "manager",
+  "stall",
+];
 
 /** The island posts sit far outside the mainland map image; they are listed but not drawn. */
 const isOnMap = (trader: { position: [number, number] }) =>
@@ -80,10 +91,7 @@ export default function Home() {
   const [settings, setSettings] = useState<PlannerSettings>(() => loadSettings(DEFAULT_SETTINGS));
   const [tab, setTab] = useState<Tab>("plan");
   const [selectedId, setSelectedId] = useState<string | null>(null);
-  const [routePair, setRoutePair] = useState<{ from: string | null; to: string | null }>({
-    from: null,
-    to: null,
-  });
+  const [routeStops, setRouteStops] = useState<string[]>([]);
   const [focusedGood, setFocusedGood] = useState<string | null>(null);
   const [showStalls, setShowStalls] = useState(true);
   const [showRoads, setShowRoads] = useState(false);
@@ -92,6 +100,7 @@ export default function Home() {
   const { isMobile, setOpenMobile } = useSidebar();
 
   const updateSettings = (next: PlannerSettings) => {
+    if (next.startId !== settings.startId && tab !== "route") setRouteStops([]);
     setSettings(next);
     saveSettings(next);
   };
@@ -136,21 +145,23 @@ export default function Home() {
   }, [focusedGood, trades]);
 
   const routeOverlay: RouteOverlay | null = useMemo(() => {
-    const from = routePair.from ?? selectedId ?? settings.startId;
-    if (tab === "route" && routePair.to) {
-      const route = getRoute(from, routePair.to);
-      return route ? { legs: [route.points], color: "#1d4ed8", stops: [from, routePair.to] } : null;
+    if (tab === "route" && routeStops.length) {
+      const stops = [settings.startId, ...routeStops];
+      const { legs } = getItineraryRoute(stops);
+      return legs.length === routeStops.length
+        ? { legs: legs.map((leg) => leg.points), color: "#1d4ed8", stops }
+        : null;
     }
     if (run && (tab === "plan" || tab === "trader")) {
       const itinerary = getItineraryRoute(run.stops);
       return { legs: itinerary.legs.map((leg) => leg.points), color: "#b45309", stops: run.stops };
     }
     return null;
-  }, [run, tab, routePair, selectedId, settings.startId]);
+  }, [run, tab, routeStops, settings.startId]);
 
   const visibleTraders = useMemo(() => {
     const query = search.trim().toLowerCase();
-    return traders.filter((trader) => {
+    return locationsOnMap.filter((trader) => {
       if (!isOnMap(trader)) {
         return false;
       }
@@ -173,6 +184,16 @@ export default function Home() {
   }, [dataIds, search, selectedId, showStalls, routeOverlay]);
 
   const selectTrader = (traderId: string, pan = false) => {
+    if (isWagonMaster(traderId)) {
+      updateSettings({ ...settings, startId: traderId });
+      setSelectedId(null);
+      if (tab !== "route") setTab("plan");
+      else if (routeStops.length) displayRoute(traderId, routeStops);
+      if (isMobile) setOpenMobile(true);
+      if (pan && !(tab === "route" && routeStops.length))
+        map.current?.focusOn(locationById.get(traderId)!.position);
+      return;
+    }
     setSelectedId(traderId);
     setTab("trader");
     if (isMobile) {
@@ -186,17 +207,20 @@ export default function Home() {
 
   const selectAndPan = (traderId: string) => selectTrader(traderId, true);
 
-  const showRoute = (from: string | null, to: string | null) => {
-    const route = from && to ? getRoute(from, to) : null;
-    if (route) map.current?.fitRoute(route.points);
+  const displayRoute = (startId: string, stops: string[]) => {
+    const { legs } = getItineraryRoute([startId, ...stops]);
+    if (legs.length && legs.length === stops.length)
+      map.current?.fitRoute(legs.flatMap((leg) => leg.points));
     setSearch("");
-    setRoutePair({ from, to });
+    setRouteStops(stops);
     setTab("route");
   };
+  const showRoute = (from: string, to: string) =>
+    displayRoute(settings.startId, from === settings.startId ? [to] : [from, to]);
 
   const selected = selectedId ? traderById.get(selectedId) : undefined;
   const searchMatches = search.trim()
-    ? traders
+    ? locationsOnMap
         .filter((t) =>
           [t.name, t.place, t.npc, t.region]
             .join(" ")
@@ -212,7 +236,7 @@ export default function Home() {
       <div className="h-dvh w-screen overflow-hidden bg-[#c9ccc4] md:w-[calc(100vw-33rem)]">
         <MapView
           traders={visibleTraders}
-          selectedId={selectedId}
+          selectedId={tab === "plan" || tab === "route" ? settings.startId : selectedId}
           highlightedIds={highlightedIds}
           dataIds={dataIds}
           showRoadNetwork={showRoads}
@@ -229,7 +253,7 @@ export default function Home() {
               <IconSearch className="pointer-events-none absolute top-1/2 left-2 size-4 -translate-y-1/2 text-muted-foreground" />
               <Input
                 className="pl-8"
-                placeholder="Find trader, place or NPC…"
+                placeholder="Find trader, wagon master or NPC…"
                 value={search}
                 onChange={(event) => setSearch(event.target.value)}
               />
@@ -290,7 +314,7 @@ export default function Home() {
             <div className="flex items-center justify-between gap-2">
               <span className="shrink-0 text-base font-semibold">Crimson Trader</span>
               <span className="text-[11px] text-muted-foreground">
-                {traders.length} trading locations · {dataIds.size} with your prices
+                {traders.length} traders · {wagonMasters.length} wagon masters
               </span>
               <SidebarTrigger className="md:hidden" />
             </div>
@@ -343,7 +367,7 @@ export default function Home() {
                 opportunities={opportunities}
                 enteredTraderCount={dataIds.size}
                 onSelect={selectAndPan}
-                onShowRoute={showRoute}
+                onShowRoute={(stops) => displayRoute(settings.startId, stops)}
               />
             </TabsContent>
             <TabsContent value="trader">
@@ -379,9 +403,13 @@ export default function Home() {
             <TabsContent value="route">
               <RoutePanel
                 speedKmh={speedKmh}
-                fromId={routePair.from ?? selectedId ?? settings.startId}
-                toId={routePair.to}
-                onChange={showRoute}
+                fromId={settings.startId}
+                stops={routeStops}
+                onStartChange={(startId) => {
+                  updateSettings({ ...settings, startId });
+                  displayRoute(startId, routeStops);
+                }}
+                onChange={(stops) => displayRoute(settings.startId, stops)}
                 onSelect={selectAndPan}
               />
             </TabsContent>

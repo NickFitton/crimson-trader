@@ -13,6 +13,8 @@ import { cn } from "@/lib/utils";
 
 import { goodsByKey, priceBand } from "../data/goods";
 import {
+  type MapLocation,
+  wagonMasters,
   kindColors,
   kindLabels,
   type Region,
@@ -62,7 +64,7 @@ export const KindDot = ({
   trader,
   className,
 }: {
-  trader: Pick<Trader, "kind">;
+  trader: Pick<MapLocation, "kind">;
   className?: string;
 }) => (
   <span
@@ -73,6 +75,38 @@ export const KindDot = ({
     style={{ background: kindColors[trader.kind] }}
     title={kindLabels[trader.kind]}
   />
+);
+
+export const WagonStart = ({
+  value,
+  onChange,
+}: {
+  value: string;
+  onChange: (id: string) => void;
+}) => (
+  <div className="space-y-1">
+    <label className="text-xs font-medium" htmlFor="wagon-start">
+      Start at a Wagon Master
+    </label>
+    <Select value={value} onValueChange={onChange}>
+      <SelectTrigger id="wagon-start" className="w-full">
+        <SelectValue />
+      </SelectTrigger>
+      <SelectContent position="popper" className="max-h-96">
+        {wagonMasters.map((master) => (
+          <SelectItem key={master.id} value={master.id}>
+            <KindDot trader={master} />
+            {master.place} · {master.npc}
+          </SelectItem>
+        ))}
+      </SelectContent>
+    </Select>
+    {value === "wagon-camp" && (
+      <p className="text-[11px] text-muted-foreground">
+        Requires recruiting Brice in A Rumor at Glenbright Farm.
+      </p>
+    )}
+  </div>
 );
 
 export const TraderSelect = ({
@@ -92,7 +126,7 @@ export const TraderSelect = ({
     <SelectTrigger className={cn("w-full", className)}>
       <SelectValue placeholder={placeholder} />
     </SelectTrigger>
-    <SelectContent position="popper" className="max-h-80">
+    <SelectContent position="popper" className="max-h-96">
       {REGION_ORDER.map((region) => {
         const options = traders
           .filter(

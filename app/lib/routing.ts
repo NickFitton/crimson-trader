@@ -1,3 +1,4 @@
+import { isWagonMaster } from "../data/traders";
 import network from "../data/roadNetwork.json";
 
 export type MapPoint = [number, number];
@@ -42,6 +43,8 @@ for (const edge of edges) {
   forward.push({ to: edge.b, edge, reversed: false });
   adjacency.set(edge.a, forward);
 
+  // Workshop links only lead out to traders. They cannot shortcut other routes.
+  if (isWagonMaster(edge.a)) continue;
   const backward = adjacency.get(edge.b) ?? [];
   backward.push({ to: edge.a, edge, reversed: true });
   adjacency.set(edge.b, backward);

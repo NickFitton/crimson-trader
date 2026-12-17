@@ -13,6 +13,7 @@ pnpm dev
 
 - **153 trading locations**: the 4 royal trading posts, the guild trade managers, the camp-supply posts, the
   1.16 trading stalls, and the 3 island posts. Stalls can be hidden from the map.
+- **11 Wagon Masters** are the only starts in Plan and Route. Select a horse pin or use the shared selector. Travel to the first purchase counts towards the run. Older trader starts fall back to Hernand.
 - **Road routes**: estimated routes follow the roads drawn on the in-game world map. Distances are in game-world
   kilometres. Routes that leave the roads are flagged as off-road.
 - **Travel time** uses an assumed average wagon speed of 20 km/h. Adjust it in Plan or Route and the browser remembers your choice. Estimates use the full traced distance divided by speed, in real-world minutes, excluding stops.
@@ -34,6 +35,8 @@ pnpm dev
 | `app/data/traderDetails.ts`     | Hand-curated names, factions and notes                                | by hand                                      |
 
 Sources:
+
+- The [seven initial workshops](https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110) and [three port workshops](https://vulkk.com/2026/12/10/crimson-desert-update-2-07-changes-overview/) use [TH.GL vendor coordinates](https://crimsondesert.th.gl/db/vendors/vendor_store_her_wagon). Each workshop ID in `scripts/data/raw/wagonMasters.json` replaces `her` in that URL. [Brice at camp](https://mapgenie.io/crimson-desert/maps/pywel?locationIds=562608) requires recruitment. The planner assumes unlocked masters and excludes player-placed facilities.
 
 - Trading-location pins and landmark names: [MapGenie's Crimson Desert map](https://mapgenie.io/crimson-desert/maps/pywel).
 - Per-trader stock, price ranges, quantities and royal requests: game-file data published in

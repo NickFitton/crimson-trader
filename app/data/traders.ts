@@ -1,4 +1,5 @@
 import { traderDetails } from "./traderDetails";
+import masters from "./wagonMasters.json";
 import locations from "./traderLocations.json";
 
 export type Region = "Hernand" | "Demeniss" | "Delesyia" | "Pailune" | "Crimson Desert" | "Islands";
@@ -120,10 +121,23 @@ export const traders: Trader[] = (locations as RawTrader[]).map((raw) => {
 
 export const traderById = new Map(traders.map((trader) => [trader.id, trader]));
 
-export const traderLabel = (trader: Trader) =>
+export const wagonMasters = masters.map((master) => ({
+  ...master,
+  kind: "wagon" as const,
+  name: master.place + " Wagon Master",
+  hasProperName: true,
+  position: master.position as [number, number],
+}));
+export type MapLocation = Trader | (typeof wagonMasters)[number];
+export const locationsOnMap: MapLocation[] = [...wagonMasters, ...traders];
+export const locationById = new Map(locationsOnMap.map((location) => [location.id, location]));
+export const isWagonMaster = (id: string) => locationById.get(id)?.kind === "wagon";
+
+export const traderLabel = (trader: MapLocation) =>
   trader.hasProperName ? trader.name : `${trader.name} · ${trader.place}`;
 
-export const kindLabels: Record<TraderKind, string> = {
+export const kindLabels: Record<MapLocation["kind"], string> = {
+  wagon: "Wagon Master",
   royal: "Royal Trading Post",
   center: "Trading Center",
   specialist: "Camp-supply Post",
@@ -132,7 +146,8 @@ export const kindLabels: Record<TraderKind, string> = {
   island: "Island Post",
 };
 
-export const kindColors: Record<TraderKind, string> = {
+export const kindColors: Record<MapLocation["kind"], string> = {
+  wagon: "#b45309",
   royal: "#9a3412",
   center: "#1d4ed8",
   specialist: "#0f766e",
@@ -141,5 +156,4 @@ export const kindColors: Record<TraderKind, string> = {
   island: "#0369a1",
 };
 
-/** Default wagon start: the Goldleaf Guildhouse trading center in Hernand. */
-export const DEFAULT_START_ID = "mg-556210";
+export const DEFAULT_START_ID = "wagon-her";

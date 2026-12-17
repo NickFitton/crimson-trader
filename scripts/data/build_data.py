@@ -268,6 +268,22 @@ for good in goods:
         good["sellToPost"] = {"min": min(l["min"] for l in buys), "max": max(l["max"] for l in buys), "posts": len(buys), "qtyPerRefresh": None}
 
 
+# Workshop coordinates from crimsondesert.th.gl/db/vendors/vendor_store_{id}_wagon.
+# Brice is MapGenie location 562608 at the Greymane camp.
+masters = []
+for master in load("wagonMasters.json"):
+    if "world" in master:
+        position = affine(transforms["worldToSite"], *master["world"])
+    else:
+        position = affine(transforms["mapgenieZ15ToSite"], *mercator(*master["latLng"]))
+    masters.append({
+        "id": "wagon-" + master["id"], "kind": "wagon", "npc": master["npc"],
+        "place": master["place"], "region": master["region"],
+        "position": [round(v, 1) for v in position],
+    })
+with open(os.path.join(OUT, "wagonMasters.json"), "w") as handle:
+    json.dump(masters, handle, indent=2)
+
 traders.sort(key=lambda t: (t["region"], t["kind"], t["place"]))
 
 with open(os.path.join(OUT, "traderLocations.json"), "w") as handle:

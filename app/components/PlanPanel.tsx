@@ -14,7 +14,7 @@ import {
 } from "@/components/ui/select";
 
 import { goodName } from "../data/goods";
-import { traderById, traderLabel } from "../data/traders";
+import { locationById, traderLabel } from "../data/traders";
 import { getDistance } from "../lib/routing";
 import type { Opportunity, PlannedRun, PlannerSettings } from "../lib/planner";
 import {
@@ -23,7 +23,7 @@ import {
   formatSilver,
   KindDot,
   METRES_PER_MAP_PIXEL,
-  TraderSelect,
+  WagonStart,
 } from "./common";
 
 type PlanPanelProps = {
@@ -34,11 +34,11 @@ type PlanPanelProps = {
   opportunities: Opportunity[];
   enteredTraderCount: number;
   onSelect: (traderId: string) => void;
-  onShowRoute: (fromId: string, toId: string) => void;
+  onShowRoute: (stops: string[]) => void;
 };
 
 const label = (id: string) => {
-  const trader = traderById.get(id);
+  const trader = locationById.get(id);
   return trader ? traderLabel(trader) : id;
 };
 
@@ -58,8 +58,7 @@ export const PlanPanel = ({
     <div className="flex flex-col gap-4">
       <section className="grid grid-cols-2 gap-x-3 gap-y-2">
         <div className="col-span-2 space-y-1">
-          <Label className="text-xs">Start (wagon location)</Label>
-          <TraderSelect value={settings.startId} onChange={(startId) => update({ startId })} />
+          <WagonStart value={settings.startId} onChange={(startId) => update({ startId })} />
         </div>
         <div className="space-y-1">
           <Label className="text-xs" htmlFor="wagon-slots">
@@ -78,16 +77,16 @@ export const PlanPanel = ({
         </div>
         <div className="space-y-1">
           <Label className="text-xs" htmlFor="max-stops">
-            Max stops
+            Max trade stops
           </Label>
           <Input
             id="max-stops"
             type="number"
-            min={1}
+            min={2}
             max={8}
             value={settings.maxStops}
             onChange={(event) =>
-              update({ maxStops: Math.max(1, Math.min(8, Number(event.target.value) || 1)) })
+              update({ maxStops: Math.max(2, Math.min(8, Number(event.target.value) || 1)) })
             }
           />
         </div>
@@ -188,7 +187,7 @@ export const PlanPanel = ({
               {run.stops.map((stopId, index) => {
                 const buys = run.cargo.filter((item) => item.buyStep === index);
                 const sells = run.cargo.filter((item) => item.sellStep === index);
-                const trader = traderById.get(stopId);
+                const trader = locationById.get(stopId);
                 const next = run.stops[index + 1];
                 return (
                   <li
@@ -223,13 +222,13 @@ export const PlanPanel = ({
                         </div>
                       ))}
                       {buys.length === 0 && sells.length === 0 ? (
-                        <div>{index === 0 ? "Start here." : "Pass through."}</div>
+                        <div>{index === 0 ? "Call your wagon here." : "Pass through."}</div>
                       ) : null}
                       {next ? (
                         <button
                           type="button"
                           className="flex items-center gap-1 pt-0.5 text-foreground hover:underline"
-                          onClick={() => onShowRoute(stopId, next)}
+                          onClick={() => onShowRoute(run.stops.slice(1, index + 2))}
                         >
                           <IconArrowRight className="size-3" /> {label(next)}{" "}
                           <span className="shrink-0 text-muted-foreground">
@@ -289,7 +288,7 @@ export const PlanPanel = ({
                   <button
                     type="button"
                     className="ml-auto flex shrink-0 items-center gap-1 hover:underline"
-                    onClick={() => onShowRoute(item.supply.traderId, item.demand.traderId)}
+                    onClick={() => onShowRoute([item.supply.traderId, item.demand.traderId])}
                   >
                     <IconRoute className="size-3" />
                     {formatDistance(item.distance)} · {formatTravelTime(item.distance, speedKmh)}

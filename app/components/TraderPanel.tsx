@@ -28,7 +28,7 @@ import {
   type RoyalRequest,
   type TradeLine,
   type Trader,
-  traderById,
+  locationById,
   traderLabel,
   traders,
 } from "../data/traders";
@@ -77,7 +77,7 @@ export const TraderPanel = ({
   }, [trader.id]);
 
   const fromStart = trader.id === startId ? null : getRoute(startId, trader.id);
-  const startTrader = traderById.get(startId);
+  const startTrader = locationById.get(startId);
 
   const updateBuying = (id: string, patch: Partial<TraderBuyOrder>) =>
     onChange({

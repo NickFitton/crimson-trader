@@ -8,7 +8,7 @@ Pipeline (the same steps and parameters used to build the committed JSON):
   3. Build a cost grid at half resolution (zoom 14): road 1, land 6, water 80, outside 2000.
      Roads drawn across rivers are bridges; short water hops stay possible for fords and
      bridges the map art leaves out, but are expensive.
-  4. For every trading location (app/data/traderLocations.json, islands excluded) run a
+  4. For each wagon master and trading location (app/data/traderLocations.json, islands excluded) run a
      minimum-cost path search (skimage MCP_Geometric) to every other location.
   5. Keep an edge A-B only when no third location C gives cost(A,C)+cost(C,B) <= 1.08*cost(A,B),
      i.e. the route does not simply pass through C. The app runs Dijkstra over these edges.
@@ -99,6 +99,11 @@ def main():
     with open(os.path.join(ROOT, "app", "data", "traderLocations.json")) as handle:
         traders = [t for t in json.load(handle) if t["kind"] != "island"]
 
+    with open(os.path.join(ROOT, "app", "data", "wagonMasters.json")) as handle:
+        masters = json.load(handle)
+    traders = masters + traders
+    first_trader = len(masters)
+
     print("downloading + classifying tiles", file=sys.stderr)
     cost = cost_grid(download_tiles(args.workdir))
 
@@ -121,20 +126,21 @@ def main():
 
     for i in range(n):
         search = MCP_Geometric(cost, fully_connected=True)
-        ends = [nodes[j] for j in range(i + 1, n)] or [nodes[i]]
+        targets = range(max(i + 1, first_trader), n)
+        ends = [nodes[j] for j in targets] or [nodes[i]]
         found, _ = search.find_costs([nodes[i]], ends, find_all_ends=True)
         costs[i, i] = 0
-        for j in range(i + 1, n):
+        for j in range(max(i + 1, first_trader), n):
             costs[i, j] = costs[j, i] = found[nodes[j]]
             paths[(i, j)] = np.array(search.traceback(nodes[j]), dtype=np.int32)
         print(f"traced {i + 1}/{n}", file=sys.stderr)
 
     edges = []
     for i in range(n):
-        for j in range(i + 1, n):
+        for j in range(max(i + 1, first_trader), n):
             if not math.isfinite(costs[i, j]):
                 continue
-            if any(costs[i, k] + costs[k, j] <= costs[i, j] * PRUNE_TOLERANCE for k in range(n) if k not in (i, j)):
+            if any(costs[i, k] + costs[k, j] <= costs[i, j] * PRUNE_TOLERANCE for k in range(first_trader, n) if k not in (i, j)):
                 continue
 
             cells = paths[(i, j)]

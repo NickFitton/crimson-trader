@@ -1,6 +1,6 @@
 "use client";
 
-import { IconFocus2, IconMinus, IconPlus } from "@tabler/icons-react";
+import { IconHorse, IconFocus2, IconMinus, IconPlus } from "@tabler/icons-react";
 import Image from "next/image";
 import {
   type PointerEvent as ReactPointerEvent,
@@ -16,7 +16,7 @@ import {
 
 import { Button } from "@/components/ui/button";
 
-import { kindColors, type Trader, traderLabel } from "../data/traders";
+import { kindColors, type MapLocation, traderLabel } from "../data/traders";
 import { type MapPoint, roadEdges } from "../lib/routing";
 
 export const MAP_WIDTH = 2500;
@@ -37,7 +37,7 @@ type View = { x: number; y: number; zoom: number };
 
 export type MapHandle = { focusOn(point: MapPoint): void; fitRoute(points: MapPoint[]): void };
 type MapViewProps = {
-  traders: Trader[];
+  traders: MapLocation[];
   selectedId: string | null;
   highlightedIds: Set<string>;
   dataIds: Set<string>;
@@ -49,8 +49,10 @@ type MapViewProps = {
   children?: ReactNode;
 };
 
-const markerSize = (trader: Trader) => {
+const markerSize = (trader: MapLocation) => {
   switch (trader.kind) {
+    case "wagon":
+      return 23;
     case "royal":
       return 18;
     case "center":
@@ -342,7 +344,11 @@ export const MapView = ({
             <button
               key={trader.id}
               type="button"
-              title={`${traderLabel(trader)} (${trader.region})`}
+              title={
+                trader.kind === "wagon"
+                  ? `Start at ${trader.place} · ${trader.npc}`
+                  : `${traderLabel(trader)} (${trader.region})`
+              }
               aria-label={traderLabel(trader)}
               onClick={() => {
                 if (!wasDrag()) {
@@ -369,6 +375,7 @@ export const MapView = ({
                     : undefined,
               }}
             >
+              {trader.kind === "wagon" && <IconHorse className="size-4 text-white" aria-hidden />}
               {hasData ? (
                 <span className="absolute -top-1 -right-1 size-2 rounded-full border border-white bg-emerald-500" />
               ) : null}
