@@ -1,0 +1,4993 @@
+[
+  {
+    "mapgenieId": 549688,
+    "name": "Varnia Royal Trading Post",
+    "settlement": "Varnia Trading Post, Varnia",
+    "region": "Crimson Desert",
+    "kind": "royal",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [
+      {
+        "good": "Glass",
+        "side": "buy",
+        "price": null,
+        "quantity": 100,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Field Cloth Armor",
+        "side": "buy",
+        "price": null,
+        "quantity": 200,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Ceramic",
+        "side": "buy",
+        "price": null,
+        "quantity": 130,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Wool",
+        "side": "buy",
+        "price": 312,
+        "quantity": 100,
+        "source": "https://www.youtube.com/watch?v=ZxWls44ljVo"
+      },
+      {
+        "good": "Cheese",
+        "side": "buy",
+        "price": 1000,
+        "quantity": null,
+        "source": "https://whisperofthehouse.com/crimson-desert/trading-guide"
+      },
+      {
+        "good": "Pelt",
+        "side": "buy",
+        "price": null,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=tu_chvLva8Q"
+      }
+    ],
+    "notes": "Royal trading posts do not have a stock list: the capital's \"Royal Trading\" tab (map > capital > Details) shows ONE requested packaged good with a price and a purchase \"Limit\". You deliver by driving the wagon/riding the horse into the post (cutscene, no menu). Pre-2.07.02 only one court opened per week, at a save-specific weekday/time, and could close early; since 2.07.02 (17 Dec 2026) the opening cycle is every 3 days with a notification. Since 1.16 royal prices are 4x and the wagon is no longer lost on delivery. Requests listed in observedPrices are historical snapshots (side \"buy\", quantity = limit), not a fixed list. Always open after visiting Varnia once (2.07.02). Excel \"Royal Trading (Temporary Limit)\" column (Apr 2026, several different weeks merged) gives the limits recorded here. Observed requests: Wool 312 limit 100 (15 Jul 2026), Cheese at 1,000 each (post-1.16, whisperofthehouse), Pelt (Dec 2026).",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=549688",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164",
+      "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463727849",
+      "https://www.youtube.com/watch?v=tu_chvLva8Q",
+      "https://www.youtube.com/watch?v=GT64EOwz_es",
+      "https://www.youtube.com/watch?v=ZxWls44ljVo",
+      "https://whisperofthehouse.com/crimson-desert/trading-guide"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "mapgenieId": 549747,
+    "name": "Delesyia Royal Trading Post",
+    "settlement": "Port Delesyia",
+    "region": "Delesyia",
+    "kind": "royal",
+    "npc": "Edgar",
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [
+      {
+        "good": "Red Ginseng",
+        "side": "buy",
+        "price": null,
+        "quantity": 350,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Sugar",
+        "side": "buy",
+        "price": null,
+        "quantity": 100,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Ceremonial Armor",
+        "side": "buy",
+        "price": null,
+        "quantity": 150,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Wool",
+        "side": "buy",
+        "price": null,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=tu_chvLva8Q"
+      }
+    ],
+    "notes": "Royal trading posts do not have a stock list: the capital's \"Royal Trading\" tab (map > capital > Details) shows ONE requested packaged good with a price and a purchase \"Limit\". You deliver by driving the wagon/riding the horse into the post (cutscene, no menu). Pre-2.07.02 only one court opened per week, at a save-specific weekday/time, and could close early; since 2.07.02 (17 Dec 2026) the opening cycle is every 3 days with a notification. Since 1.16 royal prices are 4x and the wagon is no longer lost on delivery. Requests listed in observedPrices are historical snapshots (side \"buy\", quantity = limit), not a fixed list. Always open after quest 'Foreboding Shadow' (2.07.02). Excel \"Royal Trading (Temporary Limit)\" column (Apr 2026, several different weeks merged) gives the limits recorded here. Observed requests: Wool (Dec 2026). A 22 Jul 2026 delivery video shows Packaged Carpets taken from storage for this court (likely the request). Royal trading manager \"Edgar\" speaks the delivery line in that video.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=549747",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164",
+      "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463727849",
+      "https://www.youtube.com/watch?v=tu_chvLva8Q",
+      "https://www.youtube.com/watch?v=GT64EOwz_es",
+      "https://www.youtube.com/watch?v=cURdAwGjc3k"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "mapgenieId": 556436,
+    "name": "Demeniss Royal Trading Post",
+    "settlement": "Demeniss (near the Tribunal)",
+    "region": "Demeniss",
+    "kind": "royal",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [
+      {
+        "good": "Sugar",
+        "side": "buy",
+        "price": null,
+        "quantity": 200,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Gunpowder",
+        "side": "buy",
+        "price": null,
+        "quantity": 300,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Field Cloth Armor",
+        "side": "buy",
+        "price": null,
+        "quantity": 150,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Black Pepper",
+        "side": "buy",
+        "price": null,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=tu_chvLva8Q"
+      }
+    ],
+    "notes": "Royal trading posts do not have a stock list: the capital's \"Royal Trading\" tab (map > capital > Details) shows ONE requested packaged good with a price and a purchase \"Limit\". You deliver by driving the wagon/riding the horse into the post (cutscene, no menu). Pre-2.07.02 only one court opened per week, at a save-specific weekday/time, and could close early; since 2.07.02 (17 Dec 2026) the opening cycle is every 3 days with a notification. Since 1.16 royal prices are 4x and the wagon is no longer lost on delivery. Requests listed in observedPrices are historical snapshots (side \"buy\", quantity = limit), not a fixed list. Always open after quest 'Bloodstained Throne' (2.07.02). Excel \"Royal Trading (Temporary Limit)\" column (Apr 2026, several different weeks merged) gives the limits recorded here. Observed requests: Black Pepper (Dec 2026). A 7 Jul 2026 delivery video shows Packaged Fish Meat being taken from storage for this court (likely the request; not confirmed). Faction not confirmed (app says House Thorel).",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=556436",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164",
+      "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463727849",
+      "https://www.youtube.com/watch?v=tu_chvLva8Q",
+      "https://www.youtube.com/watch?v=GT64EOwz_es",
+      "https://www.youtube.com/watch?v=duqjaSwuByc"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "mapgenieId": 543988,
+    "name": "Hernand Royal Trading Post",
+    "settlement": "Hernand Castle / City of Hernand",
+    "region": "Hernand",
+    "kind": "royal",
+    "npc": "Bentley",
+    "faction": "House Celeste (Duchy of Hernand)",
+    "sells": [],
+    "buys": [],
+    "observedPrices": [
+      {
+        "good": "Pelt",
+        "side": "buy",
+        "price": null,
+        "quantity": 200,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Glass",
+        "side": "buy",
+        "price": null,
+        "quantity": 130,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Sugar",
+        "side": "buy",
+        "price": null,
+        "quantity": 100,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Wool",
+        "side": "buy",
+        "price": 312,
+        "quantity": 138,
+        "source": "https://www.youtube.com/watch?v=JK3MxwAsrGM"
+      },
+      {
+        "good": "Honey",
+        "side": "buy",
+        "price": null,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=l7OqP44BZA8"
+      },
+      {
+        "good": "Honey",
+        "side": "buy",
+        "price": 328,
+        "quantity": 150,
+        "source": "https://www.youtube.com/watch?v=nPSXy7qqWtY"
+      },
+      {
+        "good": "Wine",
+        "side": "buy",
+        "price": null,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=PIf8YB6MoEA"
+      },
+      {
+        "good": "Silk",
+        "side": "buy",
+        "price": null,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=tu_chvLva8Q"
+      }
+    ],
+    "notes": "Royal trading posts do not have a stock list: the capital's \"Royal Trading\" tab (map > capital > Details) shows ONE requested packaged good with a price and a purchase \"Limit\". You deliver by driving the wagon/riding the horse into the post (cutscene, no menu). Pre-2.07.02 only one court opened per week, at a save-specific weekday/time, and could close early; since 2.07.02 (17 Dec 2026) the opening cycle is every 3 days with a notification. Since 1.16 royal prices are 4x and the wagon is no longer lost on delivery. Requests listed in observedPrices are historical snapshots (side \"buy\", quantity = limit), not a fixed list. Always open after quest 'The End of Greed' (2.07.02). Excel \"Royal Trading (Temporary Limit)\" column (Apr 2026, several different weeks merged) gives the limits recorded here. Observed requests: Wool 312 limit 138 (9 Apr 2026), Honey (22 Apr), Honey 328 limit 150 (7 Jul), Wine (28 Oct), Silk (Dec 2026). Bentley = \"Royal trading manager of Hernand ... enjoys the favor of Duke Celeste\" (Fextralife).",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=543988",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164",
+      "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463727849",
+      "https://www.youtube.com/watch?v=tu_chvLva8Q",
+      "https://www.youtube.com/watch?v=GT64EOwz_es",
+      "https://crimsondesert.wiki.fextralife.com/Bentley",
+      "https://www.youtube.com/watch?v=JK3MxwAsrGM",
+      "https://www.youtube.com/watch?v=l7OqP44BZA8",
+      "https://www.youtube.com/watch?v=nPSXy7qqWtY",
+      "https://www.youtube.com/watch?v=PIf8YB6MoEA"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "mapgenieId": 561795,
+    "name": "Arcosa Trade Depot Trading Center",
+    "settlement": "Arcosa Trade Depot",
+    "region": "Crimson Desert",
+    "kind": "center",
+    "npc": "Thomas (unverified)",
+    "faction": null,
+    "sells": [
+      "Gunpowder",
+      "Field Cloth Armor",
+      "Carpets",
+      "Ceramic"
+    ],
+    "buys": [
+      "Honey",
+      "Ceremonial Sword",
+      "Red Ginseng",
+      "Flour",
+      "Field Chain Mail",
+      "Sugar",
+      "Cheese",
+      "Wine"
+    ],
+    "observedPrices": [
+      {
+        "good": "Gunpowder",
+        "side": "sell",
+        "price": null,
+        "quantity": 100,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Field Cloth Armor",
+        "side": "sell",
+        "price": null,
+        "quantity": 150,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Carpets",
+        "side": "sell",
+        "price": null,
+        "quantity": 120,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Ceramic",
+        "side": "sell",
+        "price": null,
+        "quantity": 150,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      }
+    ],
+    "notes": "Goods lists are a pre-1.16 snapshot (Mar-Jul 2026). Patch 1.16 (1 Aug 2026) \"adjusted the overall types and quantities of goods sold at trading posts\", so lists/stock may have changed; no post-1.16 capture of this post was found. Excel \"Selling (n)\" numbers are the stock the trader offered (recorded as quantity, price unknown). thegameswiki (low confidence) calls this the \"Arcosa Varnia Merchant Guild\" run by Thomas, with base values Carpets 396, Gunpowder 336, Ceramic 184; the commission \"Thomas's Request\" (Tales of the Crimson Desert Merchants) is pinned on this trading center on MapGenie (id 561794). Faction not confirmed in-game.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=561795",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215",
+      "https://onedrive.live.com/:x:/g/personal/1cceb029adac6791/IQB-snJaCz-8QZTzHoLfo-ENAZ_vbHgDXpjJ_vp2ItOCoGY",
+      "https://www.youtube.com/watch?v=iw9F6FnChPc",
+      "https://thegameswiki.com/crimson-desert/wiki/trade-managers",
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=561794"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "mapgenieId": 562977,
+    "name": "Saltroad Trading Post Trading Center",
+    "settlement": "Saltroad Trading Post (south of Urdavah)",
+    "region": "Crimson Desert",
+    "kind": "center",
+    "npc": "Norfix",
+    "faction": "Goldleaf Merchant Guild",
+    "sells": [
+      "Field Chain Mail",
+      "Silk",
+      "Salt",
+      "Ivory"
+    ],
+    "buys": [
+      "Nacre Lacquer",
+      "Calligraphic Paintings",
+      "Flour",
+      "Jade",
+      "Gun",
+      "Sugar",
+      "Carpets",
+      "Ceramic"
+    ],
+    "observedPrices": [
+      {
+        "good": "Field Chain Mail",
+        "side": "sell",
+        "price": null,
+        "quantity": 80,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Silk",
+        "side": "sell",
+        "price": null,
+        "quantity": 120,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Salt",
+        "side": "sell",
+        "price": null,
+        "quantity": 180,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Ivory",
+        "side": "sell",
+        "price": null,
+        "quantity": 130,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Salt",
+        "side": "sell",
+        "price": 148,
+        "quantity": 180,
+        "source": "https://www.youtube.com/watch?v=wcoaAaK_e2M"
+      },
+      {
+        "good": "Field Chain Mail",
+        "side": "sell",
+        "price": 577,
+        "quantity": 80,
+        "source": "https://www.youtube.com/watch?v=wcoaAaK_e2M"
+      },
+      {
+        "good": "Ivory",
+        "side": "sell",
+        "price": 739,
+        "quantity": 130,
+        "source": "https://www.youtube.com/watch?v=wcoaAaK_e2M"
+      },
+      {
+        "good": "Silk",
+        "side": "sell",
+        "price": 595,
+        "quantity": 120,
+        "source": "https://www.youtube.com/watch?v=wcoaAaK_e2M"
+      },
+      {
+        "good": "Flour",
+        "side": "buy",
+        "price": 194,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=wcoaAaK_e2M"
+      },
+      {
+        "good": "Sugar",
+        "side": "buy",
+        "price": 543,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=wcoaAaK_e2M"
+      },
+      {
+        "good": "Calligraphic Paintings",
+        "side": "buy",
+        "price": 324,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=wcoaAaK_e2M"
+      },
+      {
+        "good": "Nacre Lacquer",
+        "side": "buy",
+        "price": 647,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=wcoaAaK_e2M"
+      }
+    ],
+    "notes": "Goods lists are a pre-1.16 snapshot (Mar-Jul 2026). Patch 1.16 (1 Aug 2026) \"adjusted the overall types and quantities of goods sold at trading posts\", so lists/stock may have changed; no post-1.16 capture of this post was found. Excel \"Selling (n)\" numbers are the stock the trader offered (recorded as quantity, price unknown). In-game dialog header \"Goldleaf Merchant Guild / Trading Center / Norfix\" (video 9 May 2026), although the Saltroad Trading Post settlement itself is a Redwind Merchant Guild location (knowledge entry). KP Shamano's video places it near Urdavah.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=562977",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215",
+      "https://onedrive.live.com/:x:/g/personal/1cceb029adac6791/IQB-snJaCz-8QZTzHoLfo-ENAZ_vbHgDXpjJ_vp2ItOCoGY",
+      "https://www.youtube.com/watch?v=iw9F6FnChPc",
+      "https://www.youtube.com/watch?v=wcoaAaK_e2M"
+    ],
+    "confidence": "high"
+  },
+  {
+    "mapgenieId": 549717,
+    "name": "Tommaso Trading Center (Redsand Farm)",
+    "settlement": "Redsand Farm, Tommaso",
+    "region": "Crimson Desert",
+    "kind": "center",
+    "npc": "Nix",
+    "faction": "Goldleaf Merchant Guild",
+    "sells": [
+      "Gun",
+      "Salt",
+      "Brimstone",
+      "Field Cloth Armor"
+    ],
+    "buys": [
+      "Honey",
+      "Black Pepper",
+      "Wool",
+      "Fish Meat",
+      "Wine",
+      "Gunpowder",
+      "Tobacco",
+      "Ceramic"
+    ],
+    "observedPrices": [
+      {
+        "good": "Gun",
+        "side": "sell",
+        "price": null,
+        "quantity": 130,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Salt",
+        "side": "sell",
+        "price": null,
+        "quantity": 150,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Brimstone",
+        "side": "sell",
+        "price": null,
+        "quantity": 160,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Field Cloth Armor",
+        "side": "sell",
+        "price": null,
+        "quantity": 100,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Salt",
+        "side": "sell",
+        "price": 147,
+        "quantity": 150,
+        "source": "https://www.youtube.com/watch?v=f6GF_4uxVSI"
+      },
+      {
+        "good": "Brimstone",
+        "side": "sell",
+        "price": 167,
+        "quantity": 160,
+        "source": "https://www.youtube.com/watch?v=f6GF_4uxVSI"
+      },
+      {
+        "good": "Gun",
+        "side": "sell",
+        "price": 453,
+        "quantity": 130,
+        "source": "https://www.youtube.com/watch?v=f6GF_4uxVSI"
+      },
+      {
+        "good": "Black Pepper",
+        "side": "buy",
+        "price": 335,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=f6GF_4uxVSI"
+      },
+      {
+        "good": "Wool",
+        "side": "buy",
+        "price": 215,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=f6GF_4uxVSI"
+      },
+      {
+        "good": "Tobacco",
+        "side": "buy",
+        "price": 498,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=f6GF_4uxVSI"
+      },
+      {
+        "good": "Brimstone",
+        "side": "sell",
+        "price": 155,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=bbWbYnCd2IU"
+      },
+      {
+        "good": "Gun",
+        "side": "sell",
+        "price": 351,
+        "quantity": 130,
+        "source": "https://www.youtube.com/watch?v=bbWbYnCd2IU"
+      },
+      {
+        "good": "Salt",
+        "side": "sell",
+        "price": 161,
+        "quantity": 150,
+        "source": "https://www.youtube.com/watch?v=bbWbYnCd2IU"
+      },
+      {
+        "good": "Black Pepper",
+        "side": "buy",
+        "price": 378,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=bbWbYnCd2IU"
+      }
+    ],
+    "notes": "Goods lists are a pre-1.16 snapshot (Mar-Jul 2026). Patch 1.16 (1 Aug 2026) \"adjusted the overall types and quantities of goods sold at trading posts\", so lists/stock may have changed; no post-1.16 capture of this post was found. Excel \"Selling (n)\" numbers are the stock the trader offered (recorded as quantity, price unknown). In-game dialog header: \"Goldleaf Merchant Guild / Trading Center / Nix\" at Redsand Farm, Tommaso (video 26 Apr 2026). This is the post the Excel calls \"Tommaso\".",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=549717",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215",
+      "https://onedrive.live.com/:x:/g/personal/1cceb029adac6791/IQB-snJaCz-8QZTzHoLfo-ENAZ_vbHgDXpjJ_vp2ItOCoGY",
+      "https://www.youtube.com/watch?v=iw9F6FnChPc",
+      "https://www.youtube.com/watch?v=f6GF_4uxVSI",
+      "https://www.youtube.com/watch?v=TQByCZYZfWU",
+      "https://www.youtube.com/watch?v=bbWbYnCd2IU"
+    ],
+    "confidence": "high"
+  },
+  {
+    "mapgenieId": 549695,
+    "name": "Varnia Saltroad Camp Trading Center",
+    "settlement": "Varnia Saltroad Camp",
+    "region": "Crimson Desert",
+    "kind": "center",
+    "npc": "Esford",
+    "faction": "Redwind Merchant Guild",
+    "sells": [
+      "Field Chain Mail",
+      "Gun",
+      "Gunpowder",
+      "Brimstone"
+    ],
+    "buys": [
+      "Red Ginseng",
+      "Pelt",
+      "Fish Meat",
+      "Cheese",
+      "Ceremonial Armor",
+      "Tobacco",
+      "Salt",
+      "Carpets"
+    ],
+    "observedPrices": [
+      {
+        "good": "Field Chain Mail",
+        "side": "sell",
+        "price": null,
+        "quantity": 120,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Gun",
+        "side": "sell",
+        "price": null,
+        "quantity": 150,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Gunpowder",
+        "side": "sell",
+        "price": null,
+        "quantity": 160,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Brimstone",
+        "side": "sell",
+        "price": null,
+        "quantity": 130,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Gunpowder",
+        "side": "sell",
+        "price": 360,
+        "quantity": 160,
+        "source": "https://www.youtube.com/watch?v=SMEzYSHfOE4"
+      },
+      {
+        "good": "Brimstone",
+        "side": "sell",
+        "price": 148,
+        "quantity": 130,
+        "source": "https://www.youtube.com/watch?v=SMEzYSHfOE4"
+      },
+      {
+        "good": "Gun",
+        "side": "sell",
+        "price": 355,
+        "quantity": 150,
+        "source": "https://www.youtube.com/watch?v=SMEzYSHfOE4"
+      },
+      {
+        "good": "Pelt",
+        "side": "buy",
+        "price": 295,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=SMEzYSHfOE4"
+      },
+      {
+        "good": "Fish Meat",
+        "side": "buy",
+        "price": 244,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=SMEzYSHfOE4"
+      },
+      {
+        "good": "Brimstone",
+        "side": "sell",
+        "price": 205,
+        "quantity": 130,
+        "source": "https://www.youtube.com/watch?v=TQByCZYZfWU"
+      },
+      {
+        "good": "Gun",
+        "side": "sell",
+        "price": 461,
+        "quantity": 150,
+        "source": "https://www.youtube.com/watch?v=TQByCZYZfWU"
+      },
+      {
+        "good": "Gunpowder",
+        "side": "sell",
+        "price": 299,
+        "quantity": 160,
+        "source": "https://www.youtube.com/watch?v=bbWbYnCd2IU"
+      },
+      {
+        "good": "Field Chain Mail",
+        "side": "sell",
+        "price": 295,
+        "quantity": 120,
+        "source": "https://www.youtube.com/watch?v=bbWbYnCd2IU"
+      },
+      {
+        "good": "Fish Meat",
+        "side": "buy",
+        "price": 238,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=TQByCZYZfWU"
+      },
+      {
+        "good": "Red Ginseng",
+        "side": "buy",
+        "price": 491,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=TQByCZYZfWU"
+      },
+      {
+        "good": "Pelt",
+        "side": "buy",
+        "price": 284,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=bbWbYnCd2IU"
+      },
+      {
+        "good": "Tobacco",
+        "side": "buy",
+        "price": 418,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=bbWbYnCd2IU"
+      }
+    ],
+    "notes": "Goods lists are a pre-1.16 snapshot (Mar-Jul 2026). Patch 1.16 (1 Aug 2026) \"adjusted the overall types and quantities of goods sold at trading posts\", so lists/stock may have changed; no post-1.16 capture of this post was found. Excel \"Selling (n)\" numbers are the stock the trader offered (recorded as quantity, price unknown). Dialog header \"Redwind Merchant Guild / Trading Center / Esford\" (video 8 Jul 2026); the map description says \"A trading center operated by the Varnian Merchant Guild\". MapGenie description (Sells Brimstone, Gunpowder, Field Chain Mail, Gun; Buys Pelt, Tobacco, Fish Meat, Red Ginseng, Cheese, Ceremonial Armor, Salt, Carpets) matches the Excel exactly.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=549695",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215",
+      "https://onedrive.live.com/:x:/g/personal/1cceb029adac6791/IQB-snJaCz-8QZTzHoLfo-ENAZ_vbHgDXpjJ_vp2ItOCoGY",
+      "https://www.youtube.com/watch?v=iw9F6FnChPc",
+      "https://www.youtube.com/watch?v=SMEzYSHfOE4",
+      "https://www.youtube.com/watch?v=TQByCZYZfWU",
+      "https://www.youtube.com/watch?v=bbWbYnCd2IU"
+    ],
+    "confidence": "high"
+  },
+  {
+    "mapgenieId": 554985,
+    "name": "Fullharvest Farm Trading Center",
+    "settlement": "Fullharvest Farm (Delesyia city, west side)",
+    "region": "Delesyia",
+    "kind": "center",
+    "npc": null,
+    "faction": null,
+    "sells": [
+      "Flour",
+      "Pelt",
+      "Cheese",
+      "Wine"
+    ],
+    "buys": [
+      "Honey",
+      "Black Pepper",
+      "Silk",
+      "Fish Meat",
+      "Gunpowder",
+      "Brimstone",
+      "Ivory",
+      "Ceramic"
+    ],
+    "observedPrices": [
+      {
+        "good": "Flour",
+        "side": "sell",
+        "price": null,
+        "quantity": 150,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Pelt",
+        "side": "sell",
+        "price": null,
+        "quantity": 160,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Cheese",
+        "side": "sell",
+        "price": null,
+        "quantity": 160,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Wine",
+        "side": "sell",
+        "price": null,
+        "quantity": 180,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      }
+    ],
+    "notes": "Goods lists are a pre-1.16 snapshot (Mar-Jul 2026). Patch 1.16 (1 Aug 2026) \"adjusted the overall types and quantities of goods sold at trading posts\", so lists/stock may have changed; no post-1.16 capture of this post was found. Excel \"Selling (n)\" numbers are the stock the trader offered (recorded as quantity, price unknown). NPC not confirmed; the Delesyian merchant commission \"Herbert's Request\" is pinned on this trading center on MapGenie (id 1011644), so Herbert may be the trader (unverified).",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=554985",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215",
+      "https://onedrive.live.com/:x:/g/personal/1cceb029adac6791/IQB-snJaCz-8QZTzHoLfo-ENAZ_vbHgDXpjJ_vp2ItOCoGY",
+      "https://www.youtube.com/watch?v=iw9F6FnChPc",
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=1011644"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "mapgenieId": 549744,
+    "name": "Mechaloop Ironcrawler Station Trading Center",
+    "settlement": "Mechaloop Ironcrawler Station (Delesyia city, east side)",
+    "region": "Delesyia",
+    "kind": "center",
+    "npc": "Grond (unverified)",
+    "faction": null,
+    "sells": [
+      "Calligraphic Paintings",
+      "Flour",
+      "Glass",
+      "Cheese"
+    ],
+    "buys": [
+      "Honey",
+      "Nacre Lacquer",
+      "Ceremonial Sword",
+      "Silk",
+      "Tobacco",
+      "Salt",
+      "Brimstone",
+      "Field Cloth Armor"
+    ],
+    "observedPrices": [
+      {
+        "good": "Calligraphic Paintings",
+        "side": "sell",
+        "price": null,
+        "quantity": 140,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Flour",
+        "side": "sell",
+        "price": null,
+        "quantity": 160,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Glass",
+        "side": "sell",
+        "price": null,
+        "quantity": 150,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Cheese",
+        "side": "sell",
+        "price": null,
+        "quantity": 200,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Black Pepper",
+        "side": "sell",
+        "price": 190,
+        "quantity": 150,
+        "source": "https://www.youtube.com/watch?v=7MCL8I6uoZc"
+      },
+      {
+        "good": "Wine",
+        "side": "sell",
+        "price": 209,
+        "quantity": 75,
+        "source": "https://www.youtube.com/watch?v=7MCL8I6uoZc"
+      },
+      {
+        "good": "Fish Meat",
+        "side": "sell",
+        "price": 114,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=7MCL8I6uoZc"
+      },
+      {
+        "good": "Nutritious Jerky",
+        "side": "sell",
+        "price": 245,
+        "quantity": 100,
+        "source": "https://www.youtube.com/watch?v=7MCL8I6uoZc"
+      },
+      {
+        "good": "Honey",
+        "side": "sell",
+        "price": 292,
+        "quantity": 100,
+        "source": "https://www.youtube.com/watch?v=7MCL8I6uoZc"
+      },
+      {
+        "good": "Nacre Lacquer",
+        "side": "buy",
+        "price": 1282,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=7MCL8I6uoZc"
+      },
+      {
+        "good": "Ceremonial Sword",
+        "side": "buy",
+        "price": 1378,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=7MCL8I6uoZc"
+      },
+      {
+        "good": "Jade",
+        "side": "buy",
+        "price": 1937,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=7MCL8I6uoZc"
+      },
+      {
+        "good": "Tobacco",
+        "side": "buy",
+        "price": 860,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=7MCL8I6uoZc"
+      },
+      {
+        "good": "Ivory",
+        "side": "buy",
+        "price": 2234,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=7MCL8I6uoZc"
+      },
+      {
+        "good": "Brimstone",
+        "side": "buy",
+        "price": 599,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=7MCL8I6uoZc"
+      },
+      {
+        "good": "Field Cloth Armor",
+        "side": "buy",
+        "price": 509,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=7MCL8I6uoZc"
+      },
+      {
+        "good": "Silk",
+        "side": "buy",
+        "price": 1177,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=7MCL8I6uoZc"
+      },
+      {
+        "good": "Wool",
+        "side": "buy",
+        "price": 404,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=7MCL8I6uoZc"
+      },
+      {
+        "good": "Pelt",
+        "side": "buy",
+        "price": 676,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=7MCL8I6uoZc"
+      },
+      {
+        "good": "Brimstone Crystal",
+        "side": "buy",
+        "price": 134784,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=7MCL8I6uoZc"
+      },
+      {
+        "good": "Resin",
+        "side": "buy",
+        "price": 78906,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=7MCL8I6uoZc"
+      }
+    ],
+    "notes": "Goods lists are a pre-1.16 snapshot (Mar-Jul 2026). Patch 1.16 (1 Aug 2026) \"adjusted the overall types and quantities of goods sold at trading posts\", so lists/stock may have changed; no post-1.16 capture of this post was found. Excel \"Selling (n)\" numbers are the stock the trader offered (recorded as quantity, price unknown). NPC not confirmed; thegameswiki (low confidence) lists \"Delesyia Trade Manager Grond\" with Packaged Calligraphic Paintings 200, Cheese 130, Glass 252 (base values) - these goods match this post's Excel sell list, so Grond plausibly runs Mechaloop. POST-1.16 (24 Aug 2026): a world-map Trade-tab panel titled \"Trading Center\" near Delesyia city (event banner \"Lightning has struck Pailune.\") showed Selling Items: Black Pepper 190 (stock 150), Wine 209 (stock 75), Fish Meat 114, Nutritious Jerky 245 (stock 100), Honey 292 (stock 100); Buying Items: Nacre Lacquer 1282, Ceremonial Sword 1378, Jade 1937, Tobacco 860, Ivory 2234, Brimstone 599, Field Cloth Armor 509, Silk 1177, Wool 404, Pelt 676, Brimstone Crystal 134784, Resin 78906. Attributed to Mechaloop by inference (map position south-east of the city and 6 of its 8 pre-1.16 buy goods reappear) - if correct, its SELL list changed completely in 1.16. These are recorded in observedPrices; sells/buys fields still hold the pre-1.16 Excel lists.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=549744",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215",
+      "https://onedrive.live.com/:x:/g/personal/1cceb029adac6791/IQB-snJaCz-8QZTzHoLfo-ENAZ_vbHgDXpjJ_vp2ItOCoGY",
+      "https://www.youtube.com/watch?v=iw9F6FnChPc",
+      "https://thegameswiki.com/crimson-desert/wiki/trade-managers",
+      "https://www.youtube.com/watch?v=7MCL8I6uoZc"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "mapgenieId": 562274,
+    "name": "Stoneward Harbor Trading Center",
+    "settlement": "Stoneward Harbor",
+    "region": "Delesyia",
+    "kind": "center",
+    "npc": null,
+    "faction": null,
+    "sells": [
+      "Jade",
+      "Sugar",
+      "Ceremonial Armor"
+    ],
+    "buys": [
+      "Nacre Lacquer",
+      "Ceremonial Sword",
+      "Wool",
+      "Pelt",
+      "Glass",
+      "Cheese",
+      "Wine",
+      "Field Cloth Armor",
+      "Ceramic"
+    ],
+    "observedPrices": [
+      {
+        "good": "Jade",
+        "side": "sell",
+        "price": null,
+        "quantity": 120,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Sugar",
+        "side": "sell",
+        "price": null,
+        "quantity": 200,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Ceremonial Armor",
+        "side": "sell",
+        "price": null,
+        "quantity": 100,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      }
+    ],
+    "notes": "Goods lists are a pre-1.16 snapshot (Mar-Jul 2026). Patch 1.16 (1 Aug 2026) \"adjusted the overall types and quantities of goods sold at trading posts\", so lists/stock may have changed; no post-1.16 capture of this post was found. Excel \"Selling (n)\" numbers are the stock the trader offered (recorded as quantity, price unknown). NPC not confirmed. thegameswiki (AI-drafted, low confidence) names a \"Stoneward Trade Manager Henning\".",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=562274",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215",
+      "https://onedrive.live.com/:x:/g/personal/1cceb029adac6791/IQB-snJaCz-8QZTzHoLfo-ENAZ_vbHgDXpjJ_vp2ItOCoGY",
+      "https://www.youtube.com/watch?v=iw9F6FnChPc",
+      "https://thegameswiki.com/crimson-desert/wiki/trade-managers"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "mapgenieId": 555182,
+    "name": "Golden Trading Post Trading Center",
+    "settlement": "Golden Trading Post (Demeniss)",
+    "region": "Demeniss",
+    "kind": "center",
+    "npc": "Zargon",
+    "faction": "Goldleaf Merchant Guild",
+    "sells": [
+      "Honey",
+      "Wool",
+      "Fish Meat"
+    ],
+    "buys": [
+      "Black Pepper",
+      "Glass",
+      "Field Chain Mail",
+      "Gun",
+      "Sugar",
+      "Cheese",
+      "Wine",
+      "Ceremonial Armor",
+      "Gunpowder"
+    ],
+    "observedPrices": [
+      {
+        "good": "Honey",
+        "side": "sell",
+        "price": null,
+        "quantity": 180,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Wool",
+        "side": "sell",
+        "price": null,
+        "quantity": 150,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Fish Meat",
+        "side": "sell",
+        "price": null,
+        "quantity": 200,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Fish Meat",
+        "side": "sell",
+        "price": 184,
+        "quantity": 200,
+        "source": "https://www.youtube.com/watch?v=bbWbYnCd2IU"
+      },
+      {
+        "good": "Wool",
+        "side": "sell",
+        "price": 139,
+        "quantity": 150,
+        "source": "https://www.youtube.com/watch?v=bbWbYnCd2IU"
+      },
+      {
+        "good": "Honey",
+        "side": "sell",
+        "price": 175,
+        "quantity": 180,
+        "source": "https://www.youtube.com/watch?v=bbWbYnCd2IU"
+      },
+      {
+        "good": "Sugar",
+        "side": "buy",
+        "price": 385,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=TQByCZYZfWU"
+      },
+      {
+        "good": "Glass",
+        "side": "buy",
+        "price": 350,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=TQByCZYZfWU"
+      },
+      {
+        "good": "Black Pepper",
+        "side": "buy",
+        "price": 324,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=TQByCZYZfWU"
+      },
+      {
+        "good": "Cheese",
+        "side": "buy",
+        "price": 223,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=TQByCZYZfWU"
+      },
+      {
+        "good": "Wine",
+        "side": "buy",
+        "price": 336,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=TQByCZYZfWU"
+      },
+      {
+        "good": "Ceremonial Armor",
+        "side": "buy",
+        "price": 746,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=TQByCZYZfWU"
+      },
+      {
+        "good": "Field Chain Mail",
+        "side": "buy",
+        "price": 490,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=TQByCZYZfWU"
+      },
+      {
+        "good": "Gunpowder",
+        "side": "buy",
+        "price": 444,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=bbWbYnCd2IU"
+      },
+      {
+        "good": "Gun",
+        "side": "buy",
+        "price": 544,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=bbWbYnCd2IU"
+      },
+      {
+        "good": "Black Pepper",
+        "side": "buy",
+        "price": 252,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=cBbWmoIz8J8"
+      }
+    ],
+    "notes": "Goods lists are a pre-1.16 snapshot (Mar-Jul 2026). Patch 1.16 (1 Aug 2026) \"adjusted the overall types and quantities of goods sold at trading posts\", so lists/stock may have changed; no post-1.16 capture of this post was found. Excel \"Selling (n)\" numbers are the stock the trader offered (recorded as quantity, price unknown). Dialog header \"Goldleaf Merchant Guild Trading Center / Zargon\" (screenshot-verified, video 22 Jul 2026); MapGenie describes it as \"Goldleaf Merchant Guild - Pioneer of the Golden Path\" and pins \"Zargon's Request\" here. It is the \"Demeniss branch\" in the quest \"A Sack of Pepper\" (buy 25 Black Pepper at Goldleaf, sell at Demeniss). Black Pepper 252 (+2%) quoted in a 19 Mar 2026 video.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=555182",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215",
+      "https://onedrive.live.com/:x:/g/personal/1cceb029adac6791/IQB-snJaCz-8QZTzHoLfo-ENAZ_vbHgDXpjJ_vp2ItOCoGY",
+      "https://www.youtube.com/watch?v=iw9F6FnChPc",
+      "https://www.youtube.com/watch?v=bbWbYnCd2IU",
+      "https://www.youtube.com/watch?v=TQByCZYZfWU",
+      "https://www.youtube.com/watch?v=cBbWmoIz8J8",
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=957152"
+    ],
+    "confidence": "high"
+  },
+  {
+    "mapgenieId": 553024,
+    "name": "Silvermoon Tradehouse Trading Center",
+    "settlement": "Silvermoon Tradehouse (Demeniss Port)",
+    "region": "Demeniss",
+    "kind": "center",
+    "npc": "Trolmagg",
+    "faction": "Silvermoon Trade Group",
+    "sells": [
+      "Honey",
+      "Red Ginseng",
+      "Tobacco"
+    ],
+    "buys": [
+      "Calligraphic Paintings",
+      "Flour",
+      "Pelt",
+      "Jade",
+      "Ceremonial Armor",
+      "Salt",
+      "Brimstone",
+      "Field Cloth Armor",
+      "Carpets",
+      "Ivory"
+    ],
+    "observedPrices": [
+      {
+        "good": "Honey",
+        "side": "sell",
+        "price": null,
+        "quantity": 170,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Red Ginseng",
+        "side": "sell",
+        "price": null,
+        "quantity": 180,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Tobacco",
+        "side": "sell",
+        "price": null,
+        "quantity": 150,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Red Ginseng",
+        "side": "sell",
+        "price": 365,
+        "quantity": 170,
+        "source": "https://www.youtube.com/watch?v=3paTNDaB_c0"
+      },
+      {
+        "good": "Tobacco",
+        "side": "sell",
+        "price": 320,
+        "quantity": 150,
+        "source": "https://www.youtube.com/watch?v=3paTNDaB_c0"
+      },
+      {
+        "good": "Calligraphic Paintings",
+        "side": "buy",
+        "price": 300,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=3paTNDaB_c0"
+      },
+      {
+        "good": "Flour",
+        "side": "buy",
+        "price": 172,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=3paTNDaB_c0"
+      }
+    ],
+    "notes": "Goods lists are a pre-1.16 snapshot (Mar-Jul 2026). Patch 1.16 (1 Aug 2026) \"adjusted the overall types and quantities of goods sold at trading posts\", so lists/stock may have changed; no post-1.16 capture of this post was found. Excel \"Selling (n)\" numbers are the stock the trader offered (recorded as quantity, price unknown). Dialog shows \"Trolmagg\" as trade manager of the Silvermoon Trade Group (video 10 Jul 2026); \"Trolmagg's Request\" pinned here. thegameswiki (low) base values: Red Ginseng 312, Tobacco 288, Honey 164, Flour 120.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=553024",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215",
+      "https://onedrive.live.com/:x:/g/personal/1cceb029adac6791/IQB-snJaCz-8QZTzHoLfo-ENAZ_vbHgDXpjJ_vp2ItOCoGY",
+      "https://www.youtube.com/watch?v=iw9F6FnChPc",
+      "https://www.youtube.com/watch?v=3paTNDaB_c0",
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=942168",
+      "https://thegameswiki.com/crimson-desert/wiki/trade-managers"
+    ],
+    "confidence": "high"
+  },
+  {
+    "mapgenieId": 556210,
+    "name": "Goldleaf Guildhouse Trading Center",
+    "settlement": "Goldleaf Guildhouse (Serkis Estate, south of Unicorn Cliff)",
+    "region": "Hernand",
+    "kind": "center",
+    "npc": "Ugmon",
+    "faction": "Goldleaf Merchant Guild",
+    "sells": [
+      "Honey",
+      "Black Pepper",
+      "Nacre Lacquer",
+      "Ceremonial Sword"
+    ],
+    "buys": [
+      "Wool",
+      "Red Ginseng",
+      "Calligraphic Paintings",
+      "Flour",
+      "Pelt",
+      "Glass",
+      "Jade",
+      "Field Chain Mail",
+      "Silk",
+      "Gun",
+      "Ivory"
+    ],
+    "observedPrices": [
+      {
+        "good": "Honey",
+        "side": "sell",
+        "price": null,
+        "quantity": 180,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Black Pepper",
+        "side": "sell",
+        "price": null,
+        "quantity": 140,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Nacre Lacquer",
+        "side": "sell",
+        "price": null,
+        "quantity": 100,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Ceremonial Sword",
+        "side": "sell",
+        "price": null,
+        "quantity": 140,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Honey",
+        "side": "sell",
+        "price": 194,
+        "quantity": 180,
+        "source": "https://crimsondesert.wiki.fextralife.com/Ugmon"
+      },
+      {
+        "good": "Black Pepper",
+        "side": "sell",
+        "price": 175,
+        "quantity": 140,
+        "source": "https://crimsondesert.wiki.fextralife.com/Ugmon"
+      },
+      {
+        "good": "Nacre Lacquer",
+        "side": "sell",
+        "price": 353,
+        "quantity": 100,
+        "source": "https://crimsondesert.wiki.fextralife.com/Ugmon"
+      },
+      {
+        "good": "Ceremonial Sword",
+        "side": "sell",
+        "price": 415,
+        "quantity": 140,
+        "source": "https://crimsondesert.wiki.fextralife.com/Ugmon"
+      },
+      {
+        "good": "Honey",
+        "side": "sell",
+        "price": 171,
+        "quantity": 180,
+        "source": "https://www.youtube.com/watch?v=qtG9ENfO9L4"
+      },
+      {
+        "good": "Black Pepper",
+        "side": "sell",
+        "price": 222,
+        "quantity": 140,
+        "source": "https://www.youtube.com/watch?v=qtG9ENfO9L4"
+      },
+      {
+        "good": "Nacre Lacquer",
+        "side": "sell",
+        "price": 402,
+        "quantity": 100,
+        "source": "https://www.youtube.com/watch?v=l8Jy8LNwv2Y"
+      },
+      {
+        "good": "Wool",
+        "side": "buy",
+        "price": 211,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=l8Jy8LNwv2Y"
+      },
+      {
+        "good": "Red Ginseng",
+        "side": "buy",
+        "price": 401,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=l8Jy8LNwv2Y"
+      },
+      {
+        "good": "Wool",
+        "side": "buy",
+        "price": 197,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=bbWbYnCd2IU"
+      },
+      {
+        "good": "Flour",
+        "side": "buy",
+        "price": 270,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=bbWbYnCd2IU"
+      },
+      {
+        "good": "Pelt",
+        "side": "buy",
+        "price": 290,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=bbWbYnCd2IU"
+      },
+      {
+        "good": "Glass",
+        "side": "buy",
+        "price": 378,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=bbWbYnCd2IU"
+      },
+      {
+        "good": "Jade",
+        "side": "buy",
+        "price": 684,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=bbWbYnCd2IU"
+      },
+      {
+        "good": "Silk",
+        "side": "buy",
+        "price": 522,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=bbWbYnCd2IU"
+      },
+      {
+        "good": "Nacre Lacquer",
+        "side": "sell",
+        "price": 439,
+        "quantity": 100,
+        "source": "https://www.youtube.com/watch?v=TQByCZYZfWU"
+      },
+      {
+        "good": "Ceremonial Sword",
+        "side": "sell",
+        "price": 319,
+        "quantity": 140,
+        "source": "https://www.youtube.com/watch?v=TQByCZYZfWU"
+      }
+    ],
+    "notes": "Goods lists are a pre-1.16 snapshot (Mar-Jul 2026). Patch 1.16 (1 Aug 2026) \"adjusted the overall types and quantities of goods sold at trading posts\", so lists/stock may have changed; no post-1.16 capture of this post was found. Excel \"Selling (n)\" numbers are the stock the trader offered (recorded as quantity, price unknown). NPC Ugmon (\"director of the trade management office of the Goldleaf Merchant Guild headquarters\") confirmed by Fextralife, Game8 and in-game dialog (PanyapiN video). Fextralife vendor table lists stock/price: Honey 180/194, Black Pepper 140/175, Nacre Lacquerware 100/353, Ceremonial Sword 140/415. Video captures (31 Mar-22 Jul 2026) consistent. Ivory is listed twice in the Excel (Goldleaf buys it).",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=556210",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215",
+      "https://onedrive.live.com/:x:/g/personal/1cceb029adac6791/IQB-snJaCz-8QZTzHoLfo-ENAZ_vbHgDXpjJ_vp2ItOCoGY",
+      "https://www.youtube.com/watch?v=iw9F6FnChPc",
+      "https://crimsondesert.wiki.fextralife.com/Ugmon",
+      "https://www.youtube.com/watch?v=qtG9ENfO9L4",
+      "https://www.youtube.com/watch?v=l8Jy8LNwv2Y",
+      "https://www.youtube.com/watch?v=bbWbYnCd2IU",
+      "https://www.youtube.com/watch?v=wjE4prB0NHk",
+      "https://game8.co/games/Crimson-Desert/archives/587753",
+      "https://www.youtube.com/watch?v=TQByCZYZfWU"
+    ],
+    "confidence": "high"
+  },
+  {
+    "mapgenieId": 943333,
+    "name": "Pailune Trading Post",
+    "settlement": "Pailune Castle Rest Area",
+    "region": "Pailune",
+    "kind": "center",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "Its merchant was added in patch 1.16 (\"Added 133 new trading posts, including the merchant at the Pailune Trading Post\"); the post is built in the faction quest \"Reconstructing Pailune: Construct Pailune Trading Post\". Goods not captured.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943333",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164",
+      "https://www.youtube.com/watch?v=Oi1JAXxcGCI"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 557112,
+    "name": "Military Trading Post",
+    "settlement": "Volwork Armory",
+    "region": "Demeniss",
+    "kind": "specialist",
+    "npc": null,
+    "faction": null,
+    "sells": [
+      "Stone",
+      "Arms"
+    ],
+    "buys": [
+      "Stone",
+      "Arms"
+    ],
+    "observedPrices": [
+      {
+        "good": "Stone",
+        "side": "sell",
+        "price": null,
+        "quantity": 450,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      },
+      {
+        "good": "Arms",
+        "side": "sell",
+        "price": null,
+        "quantity": 230,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      }
+    ],
+    "notes": "Goods lists are a pre-1.16 snapshot (Mar-Jul 2026). Patch 1.16 (1 Aug 2026) \"adjusted the overall types and quantities of goods sold at trading posts\", so lists/stock may have changed; no post-1.16 capture of this post was found. Excel \"Selling (n)\" numbers are the stock the trader offered (recorded as quantity, price unknown). Buys AND sells Packaged Stone (450) and Packaged Arms (230) per the Excel. NPC and owning house not confirmed (app says House Elemore - unverified). A Apr 2026 video title claims \"Stone 6K ... Arms 20K+ per unit\".",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=557112",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215",
+      "https://onedrive.live.com/:x:/g/personal/1cceb029adac6791/IQB-snJaCz-8QZTzHoLfo-ENAZ_vbHgDXpjJ_vp2ItOCoGY",
+      "https://www.youtube.com/watch?v=iw9F6FnChPc",
+      "https://www.youtube.com/watch?v=pSoSa0taFtw"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "mapgenieId": 561036,
+    "name": "Provisions Trading Center",
+    "settlement": "Brookfield Marketplace",
+    "region": "Demeniss",
+    "kind": "specialist",
+    "npc": null,
+    "faction": null,
+    "sells": [
+      "Provisions"
+    ],
+    "buys": [
+      "Provisions"
+    ],
+    "observedPrices": [
+      {
+        "good": "Provisions",
+        "side": "sell",
+        "price": null,
+        "quantity": 750,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      }
+    ],
+    "notes": "Goods lists are a pre-1.16 snapshot (Mar-Jul 2026). Patch 1.16 (1 Aug 2026) \"adjusted the overall types and quantities of goods sold at trading posts\", so lists/stock may have changed; no post-1.16 capture of this post was found. Excel \"Selling (n)\" numbers are the stock the trader offered (recorded as quantity, price unknown). Buys AND sells Packaged Provisions (Excel: 750). NPC and owning house not confirmed (the app currently says House Elemore - unverified).",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=561036",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215",
+      "https://onedrive.live.com/:x:/g/personal/1cceb029adac6791/IQB-snJaCz-8QZTzHoLfo-ENAZ_vbHgDXpjJ_vp2ItOCoGY",
+      "https://www.youtube.com/watch?v=iw9F6FnChPc",
+      "https://www.youtube.com/watch?v=pSoSa0taFtw"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "mapgenieId": 560992,
+    "name": "Timber Trading Post",
+    "settlement": "Hidden Grove Ranch (Byron Estate)",
+    "region": "Demeniss",
+    "kind": "specialist",
+    "npc": "Brandon",
+    "faction": "House Byron (Byron Estate)",
+    "sells": [
+      "Timber"
+    ],
+    "buys": [
+      "Timber"
+    ],
+    "observedPrices": [
+      {
+        "good": "Timber",
+        "side": "sell",
+        "price": null,
+        "quantity": 520,
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215"
+      }
+    ],
+    "notes": "Goods lists are a pre-1.16 snapshot (Mar-Jul 2026). Patch 1.16 (1 Aug 2026) \"adjusted the overall types and quantities of goods sold at trading posts\", so lists/stock may have changed; no post-1.16 capture of this post was found. Excel \"Selling (n)\" numbers are the stock the trader offered (recorded as quantity, price unknown). Buys AND sells Packaged Timber (Excel: \"Buying and Selling (520)\"). NPC name \"Brandon\" and HUD \"Byron Estate / Hidden Grove Ranch\" read from the MapGenie screenshot of this location. A Apr 2026 video reports it bought timber at \"almost 7,000 per unit\" falling to ~6,500 over three weekly (Sunday) resets - unit ambiguous, so not recorded as a price.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=560992",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=3709306215",
+      "https://onedrive.live.com/:x:/g/personal/1cceb029adac6791/IQB-snJaCz-8QZTzHoLfo-ENAZ_vbHgDXpjJ_vp2ItOCoGY",
+      "https://www.youtube.com/watch?v=iw9F6FnChPc",
+      "https://media.mapgenie.io/storage/media/65877f81-f1c4-473f-bd6b-fe938c5c1a5f.jpeg",
+      "https://www.youtube.com/watch?v=pSoSa0taFtw"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "mapgenieId": null,
+    "name": "Island Trading Post - Ludic (Xamaca Island)",
+    "settlement": "Xamaca Island (Great Ocean of Pywel)",
+    "region": "Great Ocean of Pywel",
+    "kind": "island",
+    "npc": "Ludic",
+    "faction": "Free Trading",
+    "sells": [
+      "Special Abalone",
+      "Red Sea Algae Bundle",
+      "Kelp Bundle"
+    ],
+    "buys": [
+      "Flint Kit",
+      "Sugar",
+      "Flour",
+      "Black Pepper",
+      "Nutritious Jerky",
+      "Premium Tool Bundle",
+      "Resin"
+    ],
+    "observedPrices": [
+      {
+        "good": "Special Abalone",
+        "side": "sell",
+        "price": 3398,
+        "quantity": 40,
+        "source": "https://www.youtube.com/watch?v=YRQ6SPbV9i0"
+      },
+      {
+        "good": "Red Sea Algae Bundle",
+        "side": "sell",
+        "price": 1514,
+        "quantity": 160,
+        "source": "https://www.youtube.com/watch?v=YRQ6SPbV9i0"
+      },
+      {
+        "good": "Kelp Bundle",
+        "side": "sell",
+        "price": 2186,
+        "quantity": 160,
+        "source": "https://www.youtube.com/watch?v=YRQ6SPbV9i0"
+      },
+      {
+        "good": "Flint Kit",
+        "side": "buy",
+        "price": 1954,
+        "quantity": 250,
+        "source": "https://www.youtube.com/watch?v=YRQ6SPbV9i0"
+      },
+      {
+        "good": "Sugar",
+        "side": "buy",
+        "price": 2238,
+        "quantity": 500,
+        "source": "https://www.youtube.com/watch?v=YRQ6SPbV9i0"
+      },
+      {
+        "good": "Flour",
+        "side": "buy",
+        "price": 1654,
+        "quantity": 200,
+        "source": "https://www.youtube.com/watch?v=YRQ6SPbV9i0"
+      },
+      {
+        "good": "Black Pepper",
+        "side": "buy",
+        "price": 2880,
+        "quantity": 500,
+        "source": "https://www.youtube.com/watch?v=YRQ6SPbV9i0"
+      },
+      {
+        "good": "Nutritious Jerky",
+        "side": "buy",
+        "price": 4171,
+        "quantity": 200,
+        "source": "https://www.youtube.com/watch?v=YRQ6SPbV9i0"
+      },
+      {
+        "good": "Premium Tool Bundle",
+        "side": "buy",
+        "price": 80848,
+        "quantity": 3,
+        "source": "https://www.youtube.com/watch?v=YRQ6SPbV9i0"
+      },
+      {
+        "good": "Resin",
+        "side": "buy",
+        "price": 474822,
+        "quantity": 2,
+        "source": "https://www.youtube.com/watch?v=YRQ6SPbV9i0"
+      }
+    ],
+    "notes": "Post-1.16/DLC in-game capture (7 Nov 2026). Same Buy Trade / Sell Trade UI as stalls (header \"Island Trading Post\"), trading against the ship cargo hold. Prices/quantities move between visits. Not in the MapGenie trading list. Buy-side values verified on screenshot.",
+    "sources": [
+      "https://www.youtube.com/watch?v=YRQ6SPbV9i0"
+    ],
+    "confidence": "high"
+  },
+  {
+    "mapgenieId": 1062842,
+    "name": "Island Trading Post - Harris (Samora Island)",
+    "settlement": "Samora Island",
+    "region": "Samora Island",
+    "kind": "island",
+    "npc": "Harris",
+    "faction": "Free Trading",
+    "sells": [
+      "Octopus-legged Candlestick",
+      "Blue Coral Lamp",
+      "Pearl Remembrance Lamp"
+    ],
+    "buys": [
+      "Flour",
+      "Silk",
+      "Flint Kit",
+      "Rock Salt",
+      "Premium Tool Bundle"
+    ],
+    "observedPrices": [
+      {
+        "good": "Octopus-legged Candlestick",
+        "side": "sell",
+        "price": 12606,
+        "quantity": 17,
+        "source": "https://www.youtube.com/watch?v=sa621WmtKA4"
+      },
+      {
+        "good": "Blue Coral Lamp",
+        "side": "sell",
+        "price": 18386,
+        "quantity": 11,
+        "source": "https://www.youtube.com/watch?v=sa621WmtKA4"
+      },
+      {
+        "good": "Pearl Remembrance Lamp",
+        "side": "sell",
+        "price": 41190,
+        "quantity": 8,
+        "source": "https://www.youtube.com/watch?v=sa621WmtKA4"
+      },
+      {
+        "good": "Flour",
+        "side": "buy",
+        "price": 1542,
+        "quantity": 400,
+        "source": "https://www.youtube.com/watch?v=sa621WmtKA4"
+      },
+      {
+        "good": "Silk",
+        "side": "buy",
+        "price": 7170,
+        "quantity": 300,
+        "source": "https://www.youtube.com/watch?v=sa621WmtKA4"
+      },
+      {
+        "good": "Flint Kit",
+        "side": "buy",
+        "price": 4555,
+        "quantity": 250,
+        "source": "https://www.youtube.com/watch?v=sa621WmtKA4"
+      },
+      {
+        "good": "Rock Salt",
+        "side": "buy",
+        "price": 81286,
+        "quantity": 3,
+        "source": "https://www.youtube.com/watch?v=sa621WmtKA4"
+      },
+      {
+        "good": "Premium Tool Bundle",
+        "side": "buy",
+        "price": 255721,
+        "quantity": 2,
+        "source": "https://www.youtube.com/watch?v=sa621WmtKA4"
+      },
+      {
+        "good": "Flour",
+        "side": "buy",
+        "price": 1822,
+        "quantity": 400,
+        "source": "https://www.youtube.com/watch?v=qe5nwCzKmic"
+      },
+      {
+        "good": "Silk",
+        "side": "buy",
+        "price": 7537,
+        "quantity": 300,
+        "source": "https://www.youtube.com/watch?v=qe5nwCzKmic"
+      },
+      {
+        "good": "Flint Kit",
+        "side": "buy",
+        "price": 4349,
+        "quantity": 250,
+        "source": "https://www.youtube.com/watch?v=qe5nwCzKmic"
+      },
+      {
+        "good": "Rock Salt",
+        "side": "buy",
+        "price": 85156,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=qe5nwCzKmic"
+      }
+    ],
+    "notes": "Post-1.16/DLC in-game capture (10 Nov 2026). Same Buy Trade / Sell Trade UI as stalls (header \"Island Trading Post\"), trading against the ship cargo hold. Prices/quantities move between visits. Second capture 11 Nov 2026 (qe5nwCzKmic): Flour 1822 (400), Silk 7537 (300), Flint Kit 4349 (250), Rock Salt 85156 - same buy list, prices move. Buy-side values verified on screenshot.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=1062842",
+      "https://www.youtube.com/watch?v=sa621WmtKA4",
+      "https://www.youtube.com/watch?v=qe5nwCzKmic"
+    ],
+    "confidence": "high"
+  },
+  {
+    "mapgenieId": 1061564,
+    "name": "Island Trading Post - Killian (Satyros Island)",
+    "settlement": "Satyros Island (Great Ocean of Pywel)",
+    "region": "South Sea of Pywel",
+    "kind": "island",
+    "npc": "Killian",
+    "faction": "Free Trading",
+    "sells": [
+      "Premium Mussels",
+      "Premium Sea Pineapples",
+      "Premium Scallops"
+    ],
+    "buys": [
+      "Honey",
+      "Cheese",
+      "Wool",
+      "Pelt"
+    ],
+    "observedPrices": [
+      {
+        "good": "Premium Mussels",
+        "side": "sell",
+        "price": 1866,
+        "quantity": 70,
+        "source": "https://www.youtube.com/watch?v=PACrHl-PHqc"
+      },
+      {
+        "good": "Premium Sea Pineapples",
+        "side": "sell",
+        "price": 2033,
+        "quantity": 130,
+        "source": "https://www.youtube.com/watch?v=PACrHl-PHqc"
+      },
+      {
+        "good": "Premium Scallops",
+        "side": "sell",
+        "price": 2352,
+        "quantity": 160,
+        "source": "https://www.youtube.com/watch?v=PACrHl-PHqc"
+      },
+      {
+        "good": "Honey",
+        "side": "buy",
+        "price": 1523,
+        "quantity": 200,
+        "source": "https://www.youtube.com/watch?v=PACrHl-PHqc"
+      },
+      {
+        "good": "Cheese",
+        "side": "buy",
+        "price": 1768,
+        "quantity": 400,
+        "source": "https://www.youtube.com/watch?v=PACrHl-PHqc"
+      },
+      {
+        "good": "Wool",
+        "side": "buy",
+        "price": 1788,
+        "quantity": 200,
+        "source": "https://www.youtube.com/watch?v=PACrHl-PHqc"
+      },
+      {
+        "good": "Pelt",
+        "side": "buy",
+        "price": 3536,
+        "quantity": 300,
+        "source": "https://www.youtube.com/watch?v=PACrHl-PHqc"
+      }
+    ],
+    "notes": "Post-1.16/DLC in-game capture (7 Nov 2026). Same Buy Trade / Sell Trade UI as stalls (header \"Island Trading Post\"), trading against the ship cargo hold. Prices/quantities move between visits. Charting the Unknown DLC (2.04+). Island posts trade with the ship (\"Ship Cargo Hold\").",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=1061564",
+      "https://www.youtube.com/watch?v=PACrHl-PHqc"
+    ],
+    "confidence": "high"
+  },
+  {
+    "mapgenieId": null,
+    "name": "Silvermoon Trade Group Trading Stall (Fort Manub)",
+    "settlement": "Fort Manub (Duzhar, Tashkalp)",
+    "region": "Crimson Desert",
+    "kind": "stall",
+    "npc": "Trade Manager (unnamed)",
+    "faction": "Silvermoon Trade Group",
+    "sells": [
+      "Silk",
+      "Field Cloth Armor"
+    ],
+    "buys": [
+      "Brimstone",
+      "Flint Kit",
+      "Cheese",
+      "Wine",
+      "Code of Solumen"
+    ],
+    "observedPrices": [
+      {
+        "good": "Silk",
+        "side": "sell",
+        "price": 320,
+        "quantity": 29,
+        "source": "https://www.youtube.com/watch?v=eHLQ5exiqGo"
+      },
+      {
+        "good": "Field Cloth Armor",
+        "side": "sell",
+        "price": 154,
+        "quantity": 37,
+        "source": "https://www.youtube.com/watch?v=eHLQ5exiqGo"
+      },
+      {
+        "good": "Brimstone",
+        "side": "buy",
+        "price": 391,
+        "quantity": 160,
+        "source": "https://www.youtube.com/watch?v=eHLQ5exiqGo"
+      },
+      {
+        "good": "Flint Kit",
+        "side": "buy",
+        "price": 661,
+        "quantity": 50,
+        "source": "https://www.youtube.com/watch?v=eHLQ5exiqGo"
+      },
+      {
+        "good": "Cheese",
+        "side": "buy",
+        "price": 354,
+        "quantity": 200,
+        "source": "https://www.youtube.com/watch?v=eHLQ5exiqGo"
+      },
+      {
+        "good": "Wine",
+        "side": "buy",
+        "price": 558,
+        "quantity": 50,
+        "source": "https://www.youtube.com/watch?v=eHLQ5exiqGo"
+      },
+      {
+        "good": "Code of Solumen",
+        "side": "buy",
+        "price": 265421,
+        "quantity": 1,
+        "source": "https://www.youtube.com/watch?v=eHLQ5exiqGo"
+      }
+    ],
+    "notes": "Post-1.16 in-game capture (17 Nov 2026). Trading Stall UI: \"Buy Trade\" lists what the stall sells (with stock), \"Sell Trade\" lists \"Purchase Price Status\" (what it buys, price, and the quantity after which its price drops). NPC is the generic \"Trade Manager\". Stock/requests can change at weekly/periodic refresh. Code of Solumen price verified on screenshot. Nearest MapGenie pin to Fort Manub is 959955 (Batihar), unconfirmed.",
+    "sources": [
+      "https://www.youtube.com/watch?v=eHLQ5exiqGo"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "mapgenieId": 938309,
+    "name": "Silvermoon Trade Group Trading Stall (Izvatu Fortress)",
+    "settlement": "Izvatu Fortress (Crimson Mountains, Tashkalp Territory)",
+    "region": "Crimson Desert",
+    "kind": "stall",
+    "npc": "Trade Manager (unnamed)",
+    "faction": "Silvermoon Trade Group",
+    "sells": [
+      "Field Cloth Armor",
+      "Calligraphic Paintings"
+    ],
+    "buys": [
+      "Honey",
+      "Brimstone",
+      "Carpets",
+      "Ceremonial Sword"
+    ],
+    "observedPrices": [
+      {
+        "good": "Field Cloth Armor",
+        "side": "sell",
+        "price": 230,
+        "quantity": 35,
+        "source": "https://www.youtube.com/watch?v=pW_qH7BVsb8"
+      },
+      {
+        "good": "Calligraphic Paintings",
+        "side": "sell",
+        "price": 222,
+        "quantity": 18,
+        "source": "https://www.youtube.com/watch?v=pW_qH7BVsb8"
+      },
+      {
+        "good": "Honey",
+        "side": "buy",
+        "price": 554,
+        "quantity": 150,
+        "source": "https://www.youtube.com/watch?v=pW_qH7BVsb8"
+      },
+      {
+        "good": "Brimstone",
+        "side": "buy",
+        "price": 499,
+        "quantity": 160,
+        "source": "https://www.youtube.com/watch?v=pW_qH7BVsb8"
+      },
+      {
+        "good": "Carpets",
+        "side": "buy",
+        "price": 1421,
+        "quantity": 20,
+        "source": "https://www.youtube.com/watch?v=pW_qH7BVsb8"
+      },
+      {
+        "good": "Ceremonial Sword",
+        "side": "buy",
+        "price": 1340,
+        "quantity": 20,
+        "source": "https://www.youtube.com/watch?v=pW_qH7BVsb8"
+      }
+    ],
+    "notes": "Post-1.16 in-game capture (17 Nov 2026). Trading Stall UI: \"Buy Trade\" lists what the stall sells (with stock), \"Sell Trade\" lists \"Purchase Price Status\" (what it buys, price, and the quantity after which its price drops). NPC is the generic \"Trade Manager\". Stock/requests can change at weekly/periodic refresh. MapGenie labels this pin \"Trading Center\"; in-game it is a Silvermoon Trade Group Trading Stall. MapGenie labels this 'Trading Center', but it is not one of the 13 launch-era posts; it is presumably one of the 133 trading posts added in patch 1.16 (several such MapGenie 'Trading Center' pins are in-game 'Trading Stall's, e.g. 938309). Kind is inferred.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=938309",
+      "https://www.youtube.com/watch?v=pW_qH7BVsb8"
+    ],
+    "confidence": "high"
+  },
+  {
+    "mapgenieId": 938321,
+    "name": "Trading Center (Desert Ruins)",
+    "settlement": "Desert Ruins",
+    "region": "Crimson Desert",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "MapGenie labels this 'Trading Center', but it is not one of the 13 launch-era posts; it is presumably one of the 133 trading posts added in patch 1.16 (several such MapGenie 'Trading Center' pins are in-game 'Trading Stall's, e.g. 938309). Kind is inferred. No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=938321",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 938327,
+    "name": "Trading Center (Well of Patience)",
+    "settlement": "Well of Patience",
+    "region": "Crimson Desert",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "MapGenie labels this 'Trading Center', but it is not one of the 13 launch-era posts; it is presumably one of the 133 trading posts added in patch 1.16 (several such MapGenie 'Trading Center' pins are in-game 'Trading Stall's, e.g. 938309). Kind is inferred. No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=938327",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 940367,
+    "name": "Trading Post (Desert Freesword Camp)",
+    "settlement": "Desert Freesword Camp",
+    "region": "Crimson Desert",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "MapGenie labels this 'Trading Post', but it is not one of the 13 launch-era posts; it is presumably one of the 133 trading posts added in patch 1.16 (several such MapGenie 'Trading Center' pins are in-game 'Trading Stall's, e.g. 938309). Kind is inferred. No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=940367",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 947267,
+    "name": "Trading Post (Right Eye Watchtower)",
+    "settlement": "Right Eye Watchtower",
+    "region": "Crimson Desert",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "MapGenie labels this 'Trading Post', but it is not one of the 13 launch-era posts; it is presumably one of the 133 trading posts added in patch 1.16 (several such MapGenie 'Trading Center' pins are in-game 'Trading Stall's, e.g. 938309). Kind is inferred. No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=947267",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 943305,
+    "name": "Trading Stall (Alabaster Bridge)",
+    "settlement": "Alabaster Bridge",
+    "region": "Crimson Desert",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943305",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 959955,
+    "name": "Trading Stall (Batihar)",
+    "settlement": "Batihar",
+    "region": "Crimson Desert",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=959955",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 943204,
+    "name": "Trading Stall (Crimson Mountains Ironcrawler Station)",
+    "settlement": "Crimson Mountains Ironcrawler Station",
+    "region": "Crimson Desert",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943204",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 941351,
+    "name": "Trading Stall (Desert Ruins)",
+    "settlement": "Desert Ruins",
+    "region": "Crimson Desert",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=941351",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 943268,
+    "name": "Trading Stall (Desert Ruins)",
+    "settlement": "Desert Ruins",
+    "region": "Crimson Desert",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943268",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 943281,
+    "name": "Trading Stall (Desert Ruins)",
+    "settlement": "Desert Ruins",
+    "region": "Crimson Desert",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943281",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 959953,
+    "name": "Trading Stall (Forebearer's Barrens Flag Stop)",
+    "settlement": "Forebearer's Barrens Flag Stop",
+    "region": "Crimson Desert",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=959953",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 954016,
+    "name": "Trading Stall (Hangman's Pass)",
+    "settlement": "Hangman's Pass",
+    "region": "Crimson Desert",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=954016",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 943311,
+    "name": "Trading Stall (Merchant's Resting Place)",
+    "settlement": "Merchant's Resting Place",
+    "region": "Crimson Desert",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943311",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 941005,
+    "name": "Trading Stall (Roadside Watchtower)",
+    "settlement": "Roadside Watchtower",
+    "region": "Crimson Desert",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=941005",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 959954,
+    "name": "Trading Stall (Rockshard Mountain Ironcrawler Station)",
+    "settlement": "Rockshard Mountain Ironcrawler Station",
+    "region": "Crimson Desert",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=959954",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 943262,
+    "name": "Trading Stall (Saltroad Camp)",
+    "settlement": "Saltroad Camp",
+    "region": "Crimson Desert",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943262",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 943299,
+    "name": "Trading Stall (Sandhaven)",
+    "settlement": "Sandhaven",
+    "region": "Crimson Desert",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943299",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 959925,
+    "name": "Trading Stall (Sandshift Basin Ironcrawler Station)",
+    "settlement": "Sandshift Basin Ironcrawler Station",
+    "region": "Crimson Desert",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=959925",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 959974,
+    "name": "Trading Stall (Sandshift Village)",
+    "settlement": "Sandshift Village",
+    "region": "Crimson Desert",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=959974",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 953984,
+    "name": "Trading Stall (Sandswept Ruins)",
+    "settlement": "Sandswept Ruins",
+    "region": "Crimson Desert",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=953984",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 943225,
+    "name": "Trading Stall (Timeworn Ruins)",
+    "settlement": "Timeworn Ruins",
+    "region": "Crimson Desert",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943225",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 943313,
+    "name": "Trading Stall (Verdant Paradise)",
+    "settlement": "Verdant Paradise",
+    "region": "Crimson Desert",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943313",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 941393,
+    "name": "Trading Stall (Well of Enlightenment)",
+    "settlement": "Well of Enlightenment",
+    "region": "Crimson Desert",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=941393",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 953665,
+    "name": "Trading Stall (Wildbloom Springs)",
+    "settlement": "Wildbloom Springs",
+    "region": "Crimson Desert",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=953665",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": null,
+    "name": "Free Trading Trading Stall (Mount Benus)",
+    "settlement": "Mount Benus / The Grey Forest (Delesyian Territory)",
+    "region": "Delesyia",
+    "kind": "stall",
+    "npc": "Trade Manager (unnamed)",
+    "faction": "Free Trading",
+    "sells": [
+      "Jade",
+      "Ivory"
+    ],
+    "buys": [
+      "Sugar",
+      "Honey",
+      "Gunpowder",
+      "Nutritious Jerky"
+    ],
+    "observedPrices": [
+      {
+        "good": "Jade",
+        "side": "sell",
+        "price": 597,
+        "quantity": 15,
+        "source": "https://www.youtube.com/watch?v=pOvJswLdpq8"
+      },
+      {
+        "good": "Ivory",
+        "side": "sell",
+        "price": 552,
+        "quantity": 16,
+        "source": "https://www.youtube.com/watch?v=pOvJswLdpq8"
+      },
+      {
+        "good": "Sugar",
+        "side": "buy",
+        "price": 504,
+        "quantity": 150,
+        "source": "https://www.youtube.com/watch?v=pOvJswLdpq8"
+      },
+      {
+        "good": "Honey",
+        "side": "buy",
+        "price": 492,
+        "quantity": 150,
+        "source": "https://www.youtube.com/watch?v=pOvJswLdpq8"
+      },
+      {
+        "good": "Gunpowder",
+        "side": "buy",
+        "price": 673,
+        "quantity": 60,
+        "source": "https://www.youtube.com/watch?v=pOvJswLdpq8"
+      },
+      {
+        "good": "Nutritious Jerky",
+        "side": "buy",
+        "price": 443,
+        "quantity": 150,
+        "source": "https://www.youtube.com/watch?v=pOvJswLdpq8"
+      }
+    ],
+    "notes": "Post-1.16 in-game capture (23 Aug 2026). Trading Stall UI: \"Buy Trade\" lists what the stall sells (with stock), \"Sell Trade\" lists \"Purchase Price Status\" (what it buys, price, and the quantity after which its price drops). NPC is the generic \"Trade Manager\". Stock/requests can change at weekly/periodic refresh. MapGenie pin uncertain: candidates 943279, 1043006, 1043008, 943332, 1043007.",
+    "sources": [
+      "https://www.youtube.com/watch?v=pOvJswLdpq8"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "mapgenieId": 943296,
+    "name": "Goldleaf Merchant Guild Trading Stall (Dewhaven Logging Camp)",
+    "settlement": "Dewhaven Logging Camp (Dewhaven Territory)",
+    "region": "Delesyia",
+    "kind": "stall",
+    "npc": "Trade Manager (unnamed)",
+    "faction": "Goldleaf Merchant Guild",
+    "sells": [
+      "Honey",
+      "Red Ginseng"
+    ],
+    "buys": [
+      "Gun",
+      "Field Chain Mail",
+      "Cheese",
+      "Pelt"
+    ],
+    "observedPrices": [
+      {
+        "good": "Honey",
+        "side": "sell",
+        "price": 102,
+        "quantity": 36,
+        "source": "https://www.youtube.com/watch?v=pKgIgulshag"
+      },
+      {
+        "good": "Red Ginseng",
+        "side": "sell",
+        "price": 487,
+        "quantity": 28,
+        "source": "https://www.youtube.com/watch?v=pKgIgulshag"
+      },
+      {
+        "good": "Gun",
+        "side": "buy",
+        "price": 1523,
+        "quantity": 30,
+        "source": "https://www.youtube.com/watch?v=pKgIgulshag"
+      },
+      {
+        "good": "Field Chain Mail",
+        "side": "buy",
+        "price": 868,
+        "quantity": 50,
+        "source": "https://www.youtube.com/watch?v=pKgIgulshag"
+      },
+      {
+        "good": "Cheese",
+        "side": "buy",
+        "price": 514,
+        "quantity": 200,
+        "source": "https://www.youtube.com/watch?v=pKgIgulshag"
+      },
+      {
+        "good": "Pelt",
+        "side": "buy",
+        "price": 829,
+        "quantity": 150,
+        "source": "https://www.youtube.com/watch?v=pKgIgulshag"
+      }
+    ],
+    "notes": "Post-1.16 in-game capture (12 Aug 2026). Trading Stall UI: \"Buy Trade\" lists what the stall sells (with stock), \"Sell Trade\" lists \"Purchase Price Status\" (what it buys, price, and the quantity after which its price drops). NPC is the generic \"Trade Manager\". Stock/requests can change at weekly/periodic refresh.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943296",
+      "https://www.youtube.com/watch?v=pKgIgulshag"
+    ],
+    "confidence": "high"
+  },
+  {
+    "mapgenieId": 954029,
+    "name": "Goldleaf Merchant Guild Trading Stall (Gearmelt / Drywind Valley)",
+    "settlement": "Drywind Valley (Gearmelt Confectionery / Gearmelt Trading Post)",
+    "region": "Delesyia",
+    "kind": "stall",
+    "npc": "Trade Manager (unnamed)",
+    "faction": "Goldleaf Merchant Guild",
+    "sells": [
+      "Prickly Pear Chocolate"
+    ],
+    "buys": [
+      "Sugar",
+      "Salt",
+      "Honey",
+      "Silk"
+    ],
+    "observedPrices": [
+      {
+        "good": "Prickly Pear Chocolate",
+        "side": "sell",
+        "price": 17200,
+        "quantity": 3,
+        "source": "https://www.youtube.com/watch?v=WjsyYyDpN20"
+      },
+      {
+        "good": "Sugar",
+        "side": "buy",
+        "price": 701,
+        "quantity": 150,
+        "source": "https://www.youtube.com/watch?v=WjsyYyDpN20"
+      },
+      {
+        "good": "Salt",
+        "side": "buy",
+        "price": 578,
+        "quantity": 200,
+        "source": "https://www.youtube.com/watch?v=WjsyYyDpN20"
+      },
+      {
+        "good": "Honey",
+        "side": "buy",
+        "price": 600,
+        "quantity": 150,
+        "source": "https://www.youtube.com/watch?v=WjsyYyDpN20"
+      },
+      {
+        "good": "Silk",
+        "side": "buy",
+        "price": 1682,
+        "quantity": 30,
+        "source": "https://www.youtube.com/watch?v=WjsyYyDpN20"
+      }
+    ],
+    "notes": "Post-1.16 in-game capture (18 Aug 2026). Trading Stall UI: \"Buy Trade\" lists what the stall sells (with stock), \"Sell Trade\" lists \"Purchase Price Status\" (what it buys, price, and the quantity after which its price drops). NPC is the generic \"Trade Manager\". Stock/requests can change at weekly/periodic refresh.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=954029",
+      "https://www.youtube.com/watch?v=WjsyYyDpN20"
+    ],
+    "confidence": "high"
+  },
+  {
+    "mapgenieId": 943255,
+    "name": "Goldleaf Merchant Guild Trading Stall (Rustfield Scrapyard)",
+    "settlement": "Rustfield Scrapyard (Dewhaven Territory)",
+    "region": "Delesyia",
+    "kind": "stall",
+    "npc": "Trade Manager (unnamed)",
+    "faction": "Goldleaf Merchant Guild",
+    "sells": [
+      "Premium Tool Bundle"
+    ],
+    "buys": [
+      "Brimstone",
+      "Fish Meat",
+      "Flour",
+      "Gunpowder",
+      "Lightning-Struck Jujube Tree"
+    ],
+    "observedPrices": [
+      {
+        "good": "Premium Tool Bundle",
+        "side": "sell",
+        "price": 24077,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=G79W0rCNYkg"
+      },
+      {
+        "good": "Brimstone",
+        "side": "buy",
+        "price": 808,
+        "quantity": 160,
+        "source": "https://www.youtube.com/watch?v=G79W0rCNYkg"
+      },
+      {
+        "good": "Fish Meat",
+        "side": "buy",
+        "price": 438,
+        "quantity": 150,
+        "source": "https://www.youtube.com/watch?v=G79W0rCNYkg"
+      },
+      {
+        "good": "Flour",
+        "side": "buy",
+        "price": 340,
+        "quantity": 200,
+        "source": "https://www.youtube.com/watch?v=G79W0rCNYkg"
+      },
+      {
+        "good": "Gunpowder",
+        "side": "buy",
+        "price": 569,
+        "quantity": 60,
+        "source": "https://www.youtube.com/watch?v=G79W0rCNYkg"
+      },
+      {
+        "good": "Lightning-Struck Jujube Tree",
+        "side": "buy",
+        "price": 249178,
+        "quantity": 1,
+        "source": "https://www.youtube.com/watch?v=G79W0rCNYkg"
+      }
+    ],
+    "notes": "Post-1.16 in-game capture (13 Aug 2026). Trading Stall UI: \"Buy Trade\" lists what the stall sells (with stock), \"Sell Trade\" lists \"Purchase Price Status\" (what it buys, price, and the quantity after which its price drops). NPC is the generic \"Trade Manager\". Stock/requests can change at weekly/periodic refresh. Screen also showed a trade event: \"An art trend has emerged in Delesyia.\" Lightning-Struck Jujube Tree price verified on screenshot (buy limit 1).",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943255",
+      "https://www.youtube.com/watch?v=G79W0rCNYkg"
+    ],
+    "confidence": "high"
+  },
+  {
+    "mapgenieId": null,
+    "name": "Goldleaf Merchant Guild Trading Stall (The Grey Forest)",
+    "settlement": "The Grey Forest (Delesyian Territory)",
+    "region": "Delesyia",
+    "kind": "stall",
+    "npc": "Trade Manager (unnamed)",
+    "faction": "Goldleaf Merchant Guild",
+    "sells": [
+      "Red Ginseng",
+      "Salt",
+      "Black Pepper"
+    ],
+    "buys": [
+      "Fish Meat",
+      "Wine",
+      "Gun",
+      "Field Cloth Armor"
+    ],
+    "observedPrices": [
+      {
+        "good": "Red Ginseng",
+        "side": "sell",
+        "price": 300,
+        "quantity": 45,
+        "source": "https://www.youtube.com/watch?v=cowmW3tueaQ"
+      },
+      {
+        "good": "Salt",
+        "side": "sell",
+        "price": 99,
+        "quantity": 60,
+        "source": "https://www.youtube.com/watch?v=cowmW3tueaQ"
+      },
+      {
+        "good": "Black Pepper",
+        "side": "sell",
+        "price": 179,
+        "quantity": 70,
+        "source": "https://www.youtube.com/watch?v=cowmW3tueaQ"
+      },
+      {
+        "good": "Fish Meat",
+        "side": "buy",
+        "price": 756,
+        "quantity": 180,
+        "source": "https://www.youtube.com/watch?v=cowmW3tueaQ"
+      },
+      {
+        "good": "Wine",
+        "side": "buy",
+        "price": 751,
+        "quantity": 80,
+        "source": "https://www.youtube.com/watch?v=cowmW3tueaQ"
+      },
+      {
+        "good": "Gun",
+        "side": "buy",
+        "price": 1351,
+        "quantity": 40,
+        "source": "https://www.youtube.com/watch?v=cowmW3tueaQ"
+      },
+      {
+        "good": "Field Cloth Armor",
+        "side": "buy",
+        "price": 673,
+        "quantity": 180,
+        "source": "https://www.youtube.com/watch?v=cowmW3tueaQ"
+      }
+    ],
+    "notes": "Post-1.16 in-game capture (23 Aug 2026). Trading Stall UI: \"Buy Trade\" lists what the stall sells (with stock), \"Sell Trade\" lists \"Purchase Price Status\" (what it buys, price, and the quantity after which its price drops). NPC is the generic \"Trade Manager\". Stock/requests can change at weekly/periodic refresh. Same stall in VS_6h4FaC3U (\"Packaged Fish Meal (+49%)\"). MapGenie pin uncertain: candidates 1043007 (nearest to The Grey Forest) or 943332 (Aeronautical Research Base).",
+    "sources": [
+      "https://www.youtube.com/watch?v=cowmW3tueaQ",
+      "https://www.youtube.com/watch?v=VS_6h4FaC3U"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "mapgenieId": null,
+    "name": "Redwind Merchant Guild Trading Stall (Eastern Hills - Mount Benus)",
+    "settlement": "Eastern Hills / Mount Benus (Delesyian Territory)",
+    "region": "Delesyia",
+    "kind": "stall",
+    "npc": "Trade Manager (unnamed)",
+    "faction": "Redwind Merchant Guild",
+    "sells": [
+      "Flint Kit",
+      "Ceremonial Armor"
+    ],
+    "buys": [
+      "Tobacco",
+      "Cheese",
+      "Flour",
+      "Gun"
+    ],
+    "observedPrices": [
+      {
+        "good": "Flint Kit",
+        "side": "sell",
+        "price": 260,
+        "quantity": 30,
+        "source": "https://www.youtube.com/watch?v=F57EdFjM0mY"
+      },
+      {
+        "good": "Ceremonial Armor",
+        "side": "sell",
+        "price": 484,
+        "quantity": 20,
+        "source": "https://www.youtube.com/watch?v=F57EdFjM0mY"
+      },
+      {
+        "good": "Tobacco",
+        "side": "buy",
+        "price": 958,
+        "quantity": 30,
+        "source": "https://www.youtube.com/watch?v=F57EdFjM0mY"
+      },
+      {
+        "good": "Cheese",
+        "side": "buy",
+        "price": 469,
+        "quantity": 200,
+        "source": "https://www.youtube.com/watch?v=F57EdFjM0mY"
+      },
+      {
+        "good": "Flour",
+        "side": "buy",
+        "price": 382,
+        "quantity": 200,
+        "source": "https://www.youtube.com/watch?v=F57EdFjM0mY"
+      },
+      {
+        "good": "Gun",
+        "side": "buy",
+        "price": 1097,
+        "quantity": 30,
+        "source": "https://www.youtube.com/watch?v=F57EdFjM0mY"
+      }
+    ],
+    "notes": "Post-1.16 in-game capture (23 Aug 2026). Trading Stall UI: \"Buy Trade\" lists what the stall sells (with stock), \"Sell Trade\" lists \"Purchase Price Status\" (what it buys, price, and the quantity after which its price drops). NPC is the generic \"Trade Manager\". Stock/requests can change at weekly/periodic refresh. Video titled \"Eastern Hills\"; HUD shows Mount Benus. Same day as the Salt Mine stall capture with different goods, so a different stall; possibly 943279 or 1043008 (unconfirmed). Could also be 943214 at a different time.",
+    "sources": [
+      "https://www.youtube.com/watch?v=F57EdFjM0mY"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "mapgenieId": 943214,
+    "name": "Redwind Merchant Guild Trading Stall (Eastern Hills)",
+    "settlement": "Eastern Hills (Tinkerton Dig Site / Eastern Hills Flag Stop)",
+    "region": "Delesyia",
+    "kind": "stall",
+    "npc": "Trade Manager (unnamed)",
+    "faction": "Redwind Merchant Guild",
+    "sells": [
+      "Jade",
+      "Carpets"
+    ],
+    "buys": [
+      "Nutritious Jerky",
+      "Cheese",
+      "Cannon Powder",
+      "Fish Meat"
+    ],
+    "observedPrices": [
+      {
+        "good": "Jade",
+        "side": "sell",
+        "price": 661,
+        "quantity": 16,
+        "source": "https://www.youtube.com/watch?v=7MCL8I6uoZc"
+      },
+      {
+        "good": "Carpets",
+        "side": "sell",
+        "price": 491,
+        "quantity": 32,
+        "source": "https://www.youtube.com/watch?v=7MCL8I6uoZc"
+      },
+      {
+        "good": "Nutritious Jerky",
+        "side": "buy",
+        "price": 715,
+        "quantity": 150,
+        "source": "https://www.youtube.com/watch?v=7MCL8I6uoZc"
+      },
+      {
+        "good": "Cheese",
+        "side": "buy",
+        "price": 468,
+        "quantity": 200,
+        "source": "https://www.youtube.com/watch?v=7MCL8I6uoZc"
+      },
+      {
+        "good": "Cannon Powder",
+        "side": "buy",
+        "price": 631,
+        "quantity": 60,
+        "source": "https://www.youtube.com/watch?v=7MCL8I6uoZc"
+      },
+      {
+        "good": "Fish Meat",
+        "side": "buy",
+        "price": 522,
+        "quantity": 150,
+        "source": "https://www.youtube.com/watch?v=7MCL8I6uoZc"
+      }
+    ],
+    "notes": "Post-1.16 in-game capture (24 Aug 2026). Trading Stall UI: \"Buy Trade\" lists what the stall sells (with stock), \"Sell Trade\" lists \"Purchase Price Status\" (what it buys, price, and the quantity after which its price drops). NPC is the generic \"Trade Manager\". Stock/requests can change at weekly/periodic refresh. Mapped to MapGenie by HUD place names (Eastern Hills, Tinkerton Dig Site).",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943214",
+      "https://www.youtube.com/watch?v=7MCL8I6uoZc"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "mapgenieId": 943215,
+    "name": "Redwind Merchant Guild Trading Stall (Mount Benus / Salt Mine)",
+    "settlement": "Mount Benus (near the Salt Mine)",
+    "region": "Delesyia",
+    "kind": "stall",
+    "npc": "Trade Manager (unnamed)",
+    "faction": "Redwind Merchant Guild",
+    "sells": [
+      "Rock Salt"
+    ],
+    "buys": [
+      "Flint Kit",
+      "Field Cloth Armor",
+      "Cannon Powder",
+      "Nutritious Jerky"
+    ],
+    "observedPrices": [
+      {
+        "good": "Rock Salt",
+        "side": "sell",
+        "price": 20966,
+        "quantity": 3,
+        "source": "https://www.youtube.com/watch?v=M1x_yZe0Fy0"
+      },
+      {
+        "good": "Flint Kit",
+        "side": "buy",
+        "price": 562,
+        "quantity": 50,
+        "source": "https://www.youtube.com/watch?v=M1x_yZe0Fy0"
+      },
+      {
+        "good": "Field Cloth Armor",
+        "side": "buy",
+        "price": 1135,
+        "quantity": 20,
+        "source": "https://www.youtube.com/watch?v=M1x_yZe0Fy0"
+      },
+      {
+        "good": "Cannon Powder",
+        "side": "buy",
+        "price": 1080,
+        "quantity": 60,
+        "source": "https://www.youtube.com/watch?v=M1x_yZe0Fy0"
+      },
+      {
+        "good": "Nutritious Jerky",
+        "side": "buy",
+        "price": 668,
+        "quantity": 150,
+        "source": "https://www.youtube.com/watch?v=M1x_yZe0Fy0"
+      }
+    ],
+    "notes": "Post-1.16 in-game capture (23 Aug 2026). Trading Stall UI: \"Buy Trade\" lists what the stall sells (with stock), \"Sell Trade\" lists \"Purchase Price Status\" (what it buys, price, and the quantity after which its price drops). NPC is the generic \"Trade Manager\". Stock/requests can change at weekly/periodic refresh. MapGenie id inferred from HUD \"Mount Benus\" + selling Rock Salt next to the Salt Mine (medium).",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943215",
+      "https://www.youtube.com/watch?v=M1x_yZe0Fy0"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "mapgenieId": 1043009,
+    "name": "Silvermoon Trade Group Trading Stall (Coast Windmill Watchtower)",
+    "settlement": "Coast Windmill Watchtower (Eastern Outpost)",
+    "region": "Delesyia",
+    "kind": "stall",
+    "npc": "Trade Manager (unnamed)",
+    "faction": "Silvermoon Trade Group",
+    "sells": [
+      "Calligraphic Paintings",
+      "Ceramic"
+    ],
+    "buys": [
+      "Ceremonial Sword",
+      "Sugar",
+      "Salt",
+      "Silk"
+    ],
+    "observedPrices": [
+      {
+        "good": "Calligraphic Paintings",
+        "side": "sell",
+        "price": 244,
+        "quantity": 40,
+        "source": "https://www.youtube.com/watch?v=3YJlS4HSMKQ"
+      },
+      {
+        "good": "Ceramic",
+        "side": "sell",
+        "price": 243,
+        "quantity": 38,
+        "source": "https://www.youtube.com/watch?v=3YJlS4HSMKQ"
+      },
+      {
+        "good": "Ceremonial Sword",
+        "side": "buy",
+        "price": 1142,
+        "quantity": 20,
+        "source": "https://www.youtube.com/watch?v=3YJlS4HSMKQ"
+      },
+      {
+        "good": "Sugar",
+        "side": "buy",
+        "price": 785,
+        "quantity": 150,
+        "source": "https://www.youtube.com/watch?v=3YJlS4HSMKQ"
+      },
+      {
+        "good": "Salt",
+        "side": "buy",
+        "price": 389,
+        "quantity": 200,
+        "source": "https://www.youtube.com/watch?v=3YJlS4HSMKQ"
+      },
+      {
+        "good": "Silk",
+        "side": "buy",
+        "price": 1228,
+        "quantity": 30,
+        "source": "https://www.youtube.com/watch?v=3YJlS4HSMKQ"
+      }
+    ],
+    "notes": "Post-1.16 in-game capture (23 Aug 2026). Trading Stall UI: \"Buy Trade\" lists what the stall sells (with stock), \"Sell Trade\" lists \"Purchase Price Status\" (what it buys, price, and the quantity after which its price drops). NPC is the generic \"Trade Manager\". Stock/requests can change at weekly/periodic refresh.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=1043009",
+      "https://www.youtube.com/watch?v=3YJlS4HSMKQ"
+    ],
+    "confidence": "high"
+  },
+  {
+    "mapgenieId": 943279,
+    "name": "Trading Stall (Abandoned Cliffside Cabin)",
+    "settlement": "Abandoned Cliffside Cabin",
+    "region": "Delesyia",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943279",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 943332,
+    "name": "Trading Stall (Aeronautical Research Base)",
+    "settlement": "Aeronautical Research Base",
+    "region": "Delesyia",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943332",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 943812,
+    "name": "Trading Stall (Bravgork Shipyard)",
+    "settlement": "Bravgork Shipyard",
+    "region": "Delesyia",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943812",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 1043007,
+    "name": "Trading Stall (Coastal Cliff Bandit Camp)",
+    "settlement": "Coastal Cliff Bandit Camp",
+    "region": "Delesyia",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=1043007",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 943230,
+    "name": "Trading Stall (Delesyia West Gate)",
+    "settlement": "Delesyia West Gate",
+    "region": "Delesyia",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943230",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 943229,
+    "name": "Trading Stall (Delesyian Ruins)",
+    "settlement": "Delesyian Ruins",
+    "region": "Delesyia",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943229",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 1043008,
+    "name": "Trading Stall (Delesyian Ruins)",
+    "settlement": "Delesyian Ruins",
+    "region": "Delesyia",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=1043008",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 1043006,
+    "name": "Trading Stall (Eastern Deleysian Coast Shipwreck)",
+    "settlement": "Eastern Deleysian Coast Shipwreck",
+    "region": "Delesyia",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=1043006",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 943201,
+    "name": "Trading Stall (Estuary Dock)",
+    "settlement": "Estuary Dock",
+    "region": "Delesyia",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943201",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 943260,
+    "name": "Trading Stall (Gorthak Ironworks)",
+    "settlement": "Gorthak Ironworks",
+    "region": "Delesyia",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943260",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 943280,
+    "name": "Trading Stall (Krall Foundry)",
+    "settlement": "Krall Foundry",
+    "region": "Delesyia",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943280",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 941085,
+    "name": "Trading Stall (Northern Outpost)",
+    "settlement": "Northern Outpost",
+    "region": "Delesyia",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=941085",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 943226,
+    "name": "Trading Stall (Steelspike Armory)",
+    "settlement": "Steelspike Armory",
+    "region": "Delesyia",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943226",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 1089003,
+    "name": "Trading Stall (Wyvern's Cradle)",
+    "settlement": "Wyvern's Cradle",
+    "region": "Delesyia",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=1089003",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 943258,
+    "name": "Trading Stall (Zargan Tankworks)",
+    "settlement": "Zargan Tankworks",
+    "region": "Delesyia",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943258",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": null,
+    "name": "Free Trading Trading Stall (Waterbright Terrace)",
+    "settlement": "Waterbright Terrace (Demeniss)",
+    "region": "Demeniss",
+    "kind": "stall",
+    "npc": "Trade Manager (unnamed)",
+    "faction": "Free Trading",
+    "sells": [
+      "Honey",
+      "Calligraphic Paintings"
+    ],
+    "buys": [
+      "Fish Meat",
+      "Nacre Lacquer",
+      "Horseshoe",
+      "Ivory",
+      "Frost Ghost's Tear"
+    ],
+    "observedPrices": [
+      {
+        "good": "Honey",
+        "side": "sell",
+        "price": 172,
+        "quantity": 35,
+        "source": "https://www.youtube.com/watch?v=cuyhWgIPNjA"
+      },
+      {
+        "good": "Calligraphic Paintings",
+        "side": "sell",
+        "price": 302,
+        "quantity": 39,
+        "source": "https://www.youtube.com/watch?v=cuyhWgIPNjA"
+      },
+      {
+        "good": "Fish Meat",
+        "side": "buy",
+        "price": 508,
+        "quantity": 150,
+        "source": "https://www.youtube.com/watch?v=cuyhWgIPNjA"
+      },
+      {
+        "good": "Nacre Lacquer",
+        "side": "buy",
+        "price": 1236,
+        "quantity": 20,
+        "source": "https://www.youtube.com/watch?v=cuyhWgIPNjA"
+      },
+      {
+        "good": "Horseshoe",
+        "side": "buy",
+        "price": 578,
+        "quantity": 50,
+        "source": "https://www.youtube.com/watch?v=cuyhWgIPNjA"
+      },
+      {
+        "good": "Ivory",
+        "side": "buy",
+        "price": 1711,
+        "quantity": 20,
+        "source": "https://www.youtube.com/watch?v=cuyhWgIPNjA"
+      },
+      {
+        "good": "Frost Ghost's Tear",
+        "side": "buy",
+        "price": 177235,
+        "quantity": 1,
+        "source": "https://www.youtube.com/watch?v=cuyhWgIPNjA"
+      }
+    ],
+    "notes": "Post-1.16 in-game capture (18 Aug 2026). Trading Stall UI: \"Buy Trade\" lists what the stall sells (with stock), \"Sell Trade\" lists \"Purchase Price Status\" (what it buys, price, and the quantity after which its price drops). NPC is the generic \"Trade Manager\". Stock/requests can change at weekly/periodic refresh. Frost Ghost's Tear price verified on screenshot. Waterbright Terrace has no MapGenie pin match.",
+    "sources": [
+      "https://www.youtube.com/watch?v=cuyhWgIPNjA"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "mapgenieId": 947242,
+    "name": "Goldleaf Merchant Guild Trading Stall - Trade Manager (Thornbriar Riverside Post)",
+    "settlement": "Thornbriar Riverside Post",
+    "region": "Demeniss",
+    "kind": "stall",
+    "npc": null,
+    "faction": "Goldleaf Merchant Guild",
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=947242",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 943205,
+    "name": "Silvermoon Trade Group Trading Stall - Trade Manager (Lacus Farm)",
+    "settlement": "Lacus Farm",
+    "region": "Demeniss",
+    "kind": "stall",
+    "npc": null,
+    "faction": "Silvermoon Trade Group",
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "MapGenie: \"Silvermoon Trade Group Trading Stall - Trade Manager (Lacus Farm)\" unlocks after the Silvermoon quest chain (A Promise / A Promise Beyond the Shadows). Goods not captured. No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943205",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 1097796,
+    "name": "Trading Center (Cloister of Enlightenment)",
+    "settlement": "Cloister of Enlightenment",
+    "region": "Demeniss",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "MapGenie labels this 'Trading Center', but it is not one of the 13 launch-era posts; it is presumably one of the 133 trading posts added in patch 1.16 (several such MapGenie 'Trading Center' pins are in-game 'Trading Stall's, e.g. 938309). Kind is inferred. No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=1097796",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 938285,
+    "name": "Trading Center (Crescent Lake)",
+    "settlement": "Crescent Lake",
+    "region": "Demeniss",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "MapGenie labels this 'Trading Center', but it is not one of the 13 launch-era posts; it is presumably one of the 133 trading posts added in patch 1.16 (several such MapGenie 'Trading Center' pins are in-game 'Trading Stall's, e.g. 938309). Kind is inferred. No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=938285",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 1055024,
+    "name": "Trading Center (Demeniss West Gate)",
+    "settlement": "Demeniss West Gate",
+    "region": "Demeniss",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "MapGenie labels this 'Trading Center', but it is not one of the 13 launch-era posts; it is presumably one of the 133 trading posts added in patch 1.16 (several such MapGenie 'Trading Center' pins are in-game 'Trading Stall's, e.g. 938309). Kind is inferred. No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=1055024",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 1055029,
+    "name": "Trading Center (Frosthold)",
+    "settlement": "Frosthold",
+    "region": "Demeniss",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "MapGenie labels this 'Trading Center', but it is not one of the 13 launch-era posts; it is presumably one of the 133 trading posts added in patch 1.16 (several such MapGenie 'Trading Center' pins are in-game 'Trading Stall's, e.g. 938309). Kind is inferred. No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=1055029",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 1055056,
+    "name": "Trading Center (Stronghoof Saddlery)",
+    "settlement": "Stronghoof Saddlery",
+    "region": "Demeniss",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "MapGenie labels this 'Trading Center', but it is not one of the 13 launch-era posts; it is presumably one of the 133 trading posts added in patch 1.16 (several such MapGenie 'Trading Center' pins are in-game 'Trading Stall's, e.g. 938309). Kind is inferred. No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=1055056",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 1055055,
+    "name": "Trading Center (Sunharvest Farm)",
+    "settlement": "Sunharvest Farm",
+    "region": "Demeniss",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "MapGenie labels this 'Trading Center', but it is not one of the 13 launch-era posts; it is presumably one of the 133 trading posts added in patch 1.16 (several such MapGenie 'Trading Center' pins are in-game 'Trading Stall's, e.g. 938309). Kind is inferred. No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=1055055",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 960075,
+    "name": "Trading Stall (Abandoned Lakeside Cabin)",
+    "settlement": "Abandoned Lakeside Cabin",
+    "region": "Demeniss",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=960075",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 1044513,
+    "name": "Trading Stall (Bloodsteel South Gate)",
+    "settlement": "Bloodsteel South Gate",
+    "region": "Demeniss",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=1044513",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 941406,
+    "name": "Trading Stall (Breesman Pasture)",
+    "settlement": "Breesman Pasture",
+    "region": "Demeniss",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=941406",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 940338,
+    "name": "Trading Stall (Demeniss Castle)",
+    "settlement": "Demeniss Castle",
+    "region": "Demeniss",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=940338",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 1055022,
+    "name": "Trading Stall (Demeniss South Gate)",
+    "settlement": "Demeniss South Gate",
+    "region": "Demeniss",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=1055022",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 943298,
+    "name": "Trading Stall (Demeniss Supply Camp)",
+    "settlement": "Demeniss Supply Camp",
+    "region": "Demeniss",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943298",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 943206,
+    "name": "Trading Stall (Flame Knights Castle)",
+    "settlement": "Flame Knights Castle",
+    "region": "Demeniss",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943206",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 941400,
+    "name": "Trading Stall (Grey Rock Dock)",
+    "settlement": "Grey Rock Dock",
+    "region": "Demeniss",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=941400",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 949217,
+    "name": "Trading Stall (Hayscent Farm)",
+    "settlement": "Hayscent Farm",
+    "region": "Demeniss",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=949217",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 941403,
+    "name": "Trading Stall (Hidden Grove Ranch)",
+    "settlement": "Hidden Grove Ranch",
+    "region": "Demeniss",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=941403",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 941396,
+    "name": "Trading Stall (Horseshoe Lake Perch)",
+    "settlement": "Horseshoe Lake Perch",
+    "region": "Demeniss",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=941396",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 941399,
+    "name": "Trading Stall (Ironwood Farm)",
+    "settlement": "Ironwood Farm",
+    "region": "Demeniss",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=941399",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 1044512,
+    "name": "Trading Stall (Nightfell Expedition Camp)",
+    "settlement": "Nightfell Expedition Camp",
+    "region": "Demeniss",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=1044512",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 943213,
+    "name": "Trading Stall (Oakbarrel Winery)",
+    "settlement": "Oakbarrel Winery",
+    "region": "Demeniss",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943213",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 941408,
+    "name": "Trading Stall (Stonewell Farm)",
+    "settlement": "Stonewell Farm",
+    "region": "Demeniss",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=941408",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 940357,
+    "name": "Trading Stall (Tariv)",
+    "settlement": "Tariv",
+    "region": "Demeniss",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [
+      "Nutritious Jerky"
+    ],
+    "observedPrices": [
+      {
+        "good": "Nutritious Jerky",
+        "side": "buy",
+        "price": 365,
+        "quantity": 200,
+        "source": "https://www.youtube.com/watch?v=GT64EOwz_es"
+      },
+      {
+        "good": "Nutritious Jerky",
+        "side": "buy",
+        "price": 292,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=GT64EOwz_es"
+      }
+    ],
+    "notes": "GT64EOwz_es (26 Sep 2026): sold Packaged Nutritious Jerky at the \"Tariv Sorcerer trading post\" - first 200 at full price 365, last batch at 292; price was still depressed later in the session and seemed to recover after a couple of in-game days. Mapping to this Tariv pin is by name only.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=940357",
+      "https://www.youtube.com/watch?v=GT64EOwz_es"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 943232,
+    "name": "Trading Stall (Thornbriar Guard Post)",
+    "settlement": "Thornbriar Guard Post",
+    "region": "Demeniss",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943232",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 943130,
+    "name": "Free Trading Trading Stall (Argent Peaks Sentry Camp)",
+    "settlement": "Argent Peaks Sentry Camp",
+    "region": "Hernand",
+    "kind": "stall",
+    "npc": null,
+    "faction": "Free Trading",
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943130",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 943129,
+    "name": "Goldleaf Merchant Guild Trading Stall (Argent Peaks Bandit Camp)",
+    "settlement": "Argent Peaks Bandit Camp",
+    "region": "Hernand",
+    "kind": "stall",
+    "npc": null,
+    "faction": "Goldleaf Merchant Guild",
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943129",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 943131,
+    "name": "Goldleaf Merchant Guild Trading Stall (North Hernand Fishing Dock)",
+    "settlement": "North Hernand Fishing Dock",
+    "region": "Hernand",
+    "kind": "stall",
+    "npc": null,
+    "faction": "Goldleaf Merchant Guild",
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943131",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 941407,
+    "name": "Redwind Merchant Guild Trading Stall (Vellua)",
+    "settlement": "Vellua (Grace Estate)",
+    "region": "Hernand",
+    "kind": "stall",
+    "npc": "Trade Manager (unnamed)",
+    "faction": "Redwind Merchant Guild",
+    "sells": [
+      "Fish Meat",
+      "Tobacco",
+      "Ceramic",
+      "Red Ginseng",
+      "Horseshoe"
+    ],
+    "buys": [
+      "Field Cloth Armor",
+      "Nacre Lacquer",
+      "Calligraphic Paintings",
+      "Premium Mussels"
+    ],
+    "observedPrices": [
+      {
+        "good": "Fish Meat",
+        "side": "sell",
+        "price": 139,
+        "quantity": 80,
+        "source": "https://www.youtube.com/watch?v=sE5-Ies7jxs"
+      },
+      {
+        "good": "Tobacco",
+        "side": "sell",
+        "price": 464,
+        "quantity": 28,
+        "source": "https://www.youtube.com/watch?v=sE5-Ies7jxs"
+      },
+      {
+        "good": "Ceramic",
+        "side": "sell",
+        "price": 114,
+        "quantity": 4200,
+        "source": "https://www.youtube.com/watch?v=sE5-Ies7jxs"
+      },
+      {
+        "good": "Red Ginseng",
+        "side": "sell",
+        "price": 253,
+        "quantity": 3600,
+        "source": "https://www.youtube.com/watch?v=sE5-Ies7jxs"
+      },
+      {
+        "good": "Horseshoe",
+        "side": "sell",
+        "price": 166,
+        "quantity": 3000,
+        "source": "https://www.youtube.com/watch?v=sE5-Ies7jxs"
+      },
+      {
+        "good": "Field Cloth Armor",
+        "side": "buy",
+        "price": 511,
+        "quantity": 150,
+        "source": "https://www.youtube.com/watch?v=sE5-Ies7jxs"
+      },
+      {
+        "good": "Nacre Lacquer",
+        "side": "buy",
+        "price": 2116,
+        "quantity": 20,
+        "source": "https://www.youtube.com/watch?v=sE5-Ies7jxs"
+      },
+      {
+        "good": "Calligraphic Paintings",
+        "side": "buy",
+        "price": 595,
+        "quantity": 150,
+        "source": "https://www.youtube.com/watch?v=sE5-Ies7jxs"
+      },
+      {
+        "good": "Premium Mussels",
+        "side": "buy",
+        "price": 6281,
+        "quantity": 64,
+        "source": "https://www.youtube.com/watch?v=sE5-Ies7jxs"
+      }
+    ],
+    "notes": "Post-1.16 in-game capture (7 Nov 2026). Trading Stall UI: \"Buy Trade\" lists what the stall sells (with stock), \"Sell Trade\" lists \"Purchase Price Status\" (what it buys, price, and the quantity after which its price drops). NPC is the generic \"Trade Manager\". Stock/requests can change at weekly/periodic refresh. Stock figures 4200/3600/3000 verified on screenshot (player arrived by ship - \"Ship Cargo Hold\"). Mapped by HUD \"Vellua\" (medium).",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=941407",
+      "https://www.youtube.com/watch?v=sE5-Ies7jxs"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "mapgenieId": 943127,
+    "name": "Silvermoon Trade Group Trading Stall (Inksworth Bindery)",
+    "settlement": "Inksworth Bindery",
+    "region": "Hernand",
+    "kind": "stall",
+    "npc": null,
+    "faction": "Silvermoon Trade Group",
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943127",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 943133,
+    "name": "Silvermoon Trade Group Trading Stall (Karin Quarry)",
+    "settlement": "Karin Quarry (Rocca's Hill)",
+    "region": "Hernand",
+    "kind": "stall",
+    "npc": "Trade Manager (unnamed)",
+    "faction": "Silvermoon Trade Group",
+    "sells": [
+      "Glass",
+      "Pelt",
+      "Flint Kit"
+    ],
+    "buys": [
+      "Fish Meat",
+      "Cheese",
+      "Nutritious Jerky",
+      "Wine",
+      "Prickly Pear Chocolate"
+    ],
+    "observedPrices": [
+      {
+        "good": "Glass",
+        "side": "sell",
+        "price": 315,
+        "quantity": 27,
+        "source": "https://www.youtube.com/watch?v=r2oM2e6LLtI"
+      },
+      {
+        "good": "Pelt",
+        "side": "sell",
+        "price": 188,
+        "quantity": 36,
+        "source": "https://www.youtube.com/watch?v=r2oM2e6LLtI"
+      },
+      {
+        "good": "Flint Kit",
+        "side": "sell",
+        "price": 221,
+        "quantity": 60,
+        "source": "https://www.youtube.com/watch?v=r2oM2e6LLtI"
+      },
+      {
+        "good": "Fish Meat",
+        "side": "buy",
+        "price": 409,
+        "quantity": 150,
+        "source": "https://www.youtube.com/watch?v=r2oM2e6LLtI"
+      },
+      {
+        "good": "Cheese",
+        "side": "buy",
+        "price": 353,
+        "quantity": 200,
+        "source": "https://www.youtube.com/watch?v=r2oM2e6LLtI"
+      },
+      {
+        "good": "Nutritious Jerky",
+        "side": "buy",
+        "price": 593,
+        "quantity": 150,
+        "source": "https://www.youtube.com/watch?v=r2oM2e6LLtI"
+      },
+      {
+        "good": "Wine",
+        "side": "buy",
+        "price": 817,
+        "quantity": 50,
+        "source": "https://www.youtube.com/watch?v=r2oM2e6LLtI"
+      },
+      {
+        "good": "Prickly Pear Chocolate",
+        "side": "buy",
+        "price": 44634,
+        "quantity": null,
+        "source": "https://www.youtube.com/watch?v=r2oM2e6LLtI"
+      }
+    ],
+    "notes": "Post-1.16 in-game capture (21 Aug 2026). Trading Stall UI: \"Buy Trade\" lists what the stall sells (with stock), \"Sell Trade\" lists \"Purchase Price Status\" (what it buys, price, and the quantity after which its price drops). NPC is the generic \"Trade Manager\". Stock/requests can change at weekly/periodic refresh.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943133",
+      "https://www.youtube.com/watch?v=r2oM2e6LLtI"
+    ],
+    "confidence": "high"
+  },
+  {
+    "mapgenieId": 943126,
+    "name": "Silvermoon Trade Group Trading Stall (Rodbel Fishing Dock)",
+    "settlement": "Rodbel Fishing Dock (Serkis Estate)",
+    "region": "Hernand",
+    "kind": "stall",
+    "npc": "Trade Manager (unnamed)",
+    "faction": "Silvermoon Trade Group",
+    "sells": [
+      "Silk",
+      "Calligraphic Paintings",
+      "Fish Meat"
+    ],
+    "buys": [
+      "Sugar",
+      "Gun",
+      "Flint Kit",
+      "Jade",
+      "Bottled Ship"
+    ],
+    "observedPrices": [
+      {
+        "good": "Silk",
+        "side": "sell",
+        "price": 390,
+        "quantity": 29,
+        "source": "https://www.youtube.com/watch?v=P8QrUZIHSEM"
+      },
+      {
+        "good": "Calligraphic Paintings",
+        "side": "sell",
+        "price": 232,
+        "quantity": 40,
+        "source": "https://www.youtube.com/watch?v=P8QrUZIHSEM"
+      },
+      {
+        "good": "Fish Meat",
+        "side": "sell",
+        "price": 265,
+        "quantity": 80,
+        "source": "https://www.youtube.com/watch?v=P8QrUZIHSEM"
+      },
+      {
+        "good": "Sugar",
+        "side": "buy",
+        "price": 506,
+        "quantity": 150,
+        "source": "https://www.youtube.com/watch?v=P8QrUZIHSEM"
+      },
+      {
+        "good": "Gun",
+        "side": "buy",
+        "price": 1753,
+        "quantity": 30,
+        "source": "https://www.youtube.com/watch?v=P8QrUZIHSEM"
+      },
+      {
+        "good": "Flint Kit",
+        "side": "buy",
+        "price": 914,
+        "quantity": 50,
+        "source": "https://www.youtube.com/watch?v=P8QrUZIHSEM"
+      },
+      {
+        "good": "Jade",
+        "side": "buy",
+        "price": 1067,
+        "quantity": 20,
+        "source": "https://www.youtube.com/watch?v=P8QrUZIHSEM"
+      },
+      {
+        "good": "Bottled Ship",
+        "side": "buy",
+        "price": 134266,
+        "quantity": 1,
+        "source": "https://www.youtube.com/watch?v=P8QrUZIHSEM"
+      }
+    ],
+    "notes": "Post-1.16 in-game capture (21 Aug 2026). Trading Stall UI: \"Buy Trade\" lists what the stall sells (with stock), \"Sell Trade\" lists \"Purchase Price Status\" (what it buys, price, and the quantity after which its price drops). NPC is the generic \"Trade Manager\". Stock/requests can change at weekly/periodic refresh. Bottled Ship price verified on screenshot.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943126",
+      "https://www.youtube.com/watch?v=P8QrUZIHSEM"
+    ],
+    "confidence": "high"
+  },
+  {
+    "mapgenieId": 995767,
+    "name": "Silvermoon Trade Group Trading Stall - Trade Manager (Halssius Ranch)",
+    "settlement": "Halssius Ranch",
+    "region": "Hernand",
+    "kind": "stall",
+    "npc": null,
+    "faction": "Silvermoon Trade Group",
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "MapGenie: \"Silvermoon Trade Group Trading Stall - Trade Manager (Halssius Ranch)\" unlocks after the Silvermoon quest chain (A Promise / A Promise Beyond the Shadows). Goods not captured. No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=995767",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 943132,
+    "name": "Silvermoon Trading Group Trading Stall (Riverward Outpost)",
+    "settlement": "Riverward Outpost",
+    "region": "Hernand",
+    "kind": "stall",
+    "npc": null,
+    "faction": "Silvermoon Trade Group",
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943132",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 1055023,
+    "name": "Trading Center (Fort Anvil)",
+    "settlement": "Fort Anvil",
+    "region": "Hernand",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "MapGenie labels this 'Trading Center', but it is not one of the 13 launch-era posts; it is presumably one of the 133 trading posts added in patch 1.16 (several such MapGenie 'Trading Center' pins are in-game 'Trading Stall's, e.g. 938309). Kind is inferred. No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=1055023",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 938299,
+    "name": "Trading Center (Southern Calphade Guard Post)",
+    "settlement": "Southern Calphade Guard Post",
+    "region": "Hernand",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "MapGenie labels this 'Trading Center', but it is not one of the 13 launch-era posts; it is presumably one of the 133 trading posts added in patch 1.16 (several such MapGenie 'Trading Center' pins are in-game 'Trading Stall's, e.g. 938309). Kind is inferred. No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=938299",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 936842,
+    "name": "Trading Center (Twilight Breeze Hearth)",
+    "settlement": "Twilight Breeze Hearth",
+    "region": "Hernand",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "MapGenie labels this 'Trading Center', but it is not one of the 13 launch-era posts; it is presumably one of the 133 trading posts added in patch 1.16 (several such MapGenie 'Trading Center' pins are in-game 'Trading Stall's, e.g. 938309). Kind is inferred. No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=936842",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 944609,
+    "name": "Trading Stall (Anvil Hill Bandit Camp)",
+    "settlement": "Anvil Hill Bandit Camp",
+    "region": "Hernand",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=944609",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 940381,
+    "name": "Trading Stall (Arboria Craftshop)",
+    "settlement": "Arboria Craftshop",
+    "region": "Hernand",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=940381",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 947249,
+    "name": "Trading Stall (Arroweye Posthouse)",
+    "settlement": "Arroweye Posthouse",
+    "region": "Hernand",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=947249",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 1054040,
+    "name": "Trading Stall (Calphade Logging Camp)",
+    "settlement": "Calphade Logging Camp",
+    "region": "Hernand",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=1054040",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 941419,
+    "name": "Trading Stall (Calphade Northern Depot)",
+    "settlement": "Calphade Northern Depot",
+    "region": "Hernand",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=941419",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 1053050,
+    "name": "Trading Stall (Calphade Outpost)",
+    "settlement": "Calphade Outpost",
+    "region": "Hernand",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=1053050",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 943135,
+    "name": "Trading Stall (Emberwind Workshop)",
+    "settlement": "Emberwind Workshop",
+    "region": "Hernand",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943135",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 943112,
+    "name": "Trading Stall (Fort Perwin)",
+    "settlement": "Fort Perwin",
+    "region": "Hernand",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943112",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 1044519,
+    "name": "Trading Stall (Goldenfist Arena)",
+    "settlement": "Goldenfist Arena",
+    "region": "Hernand",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=1044519",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 940999,
+    "name": "Trading Stall (Greenfield Highlands Camp)",
+    "settlement": "Greenfield Highlands Camp",
+    "region": "Hernand",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=940999",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 1044523,
+    "name": "Trading Stall (Halssius Apothecary)",
+    "settlement": "Halssius Apothecary",
+    "region": "Hernand",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=1044523",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 941019,
+    "name": "Trading Stall (Hernand North Gate)",
+    "settlement": "Hernand North Gate",
+    "region": "Hernand",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=941019",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 942707,
+    "name": "Trading Stall (Hernandian Ruins)",
+    "settlement": "Hernandian Ruins",
+    "region": "Hernand",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=942707",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 947481,
+    "name": "Trading Stall (Mistwind Bandit Camp)",
+    "settlement": "Mistwind Bandit Camp",
+    "region": "Hernand",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=947481",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 943136,
+    "name": "Trading Stall (Pollengarth Apiary)",
+    "settlement": "Pollengarth Apiary",
+    "region": "Hernand",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943136",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 940335,
+    "name": "Trading Stall (Sunrise Plains Bandit Camp)",
+    "settlement": "Sunrise Plains Bandit Camp",
+    "region": "Hernand",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=940335",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 943128,
+    "name": "Trading Stall (Warspike North Gate)",
+    "settlement": "Warspike North Gate",
+    "region": "Hernand",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943128",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": null,
+    "name": "Goldleaf Merchant Guild Trading Stall (Upper Denn River)",
+    "settlement": "Upper Denn River (Scorched Mountain / Skallcove)",
+    "region": "Pailune",
+    "kind": "stall",
+    "npc": "Trade Manager (unnamed)",
+    "faction": "Goldleaf Merchant Guild",
+    "sells": [
+      "Lightning-Struck Jujube Tree"
+    ],
+    "buys": [
+      "Pelt",
+      "Horseshoe",
+      "Brimstone",
+      "Flint Kit",
+      "Pearl Remembrance Lamp"
+    ],
+    "observedPrices": [
+      {
+        "good": "Lightning-Struck Jujube Tree",
+        "side": "sell",
+        "price": 71904,
+        "quantity": 1,
+        "source": "https://www.youtube.com/watch?v=SR0X5VrnzWw"
+      },
+      {
+        "good": "Pelt",
+        "side": "buy",
+        "price": 652,
+        "quantity": 150,
+        "source": "https://www.youtube.com/watch?v=SR0X5VrnzWw"
+      },
+      {
+        "good": "Horseshoe",
+        "side": "buy",
+        "price": 944,
+        "quantity": 50,
+        "source": "https://www.youtube.com/watch?v=SR0X5VrnzWw"
+      },
+      {
+        "good": "Brimstone",
+        "side": "buy",
+        "price": 486,
+        "quantity": 160,
+        "source": "https://www.youtube.com/watch?v=SR0X5VrnzWw"
+      },
+      {
+        "good": "Flint Kit",
+        "side": "buy",
+        "price": 730,
+        "quantity": 50,
+        "source": "https://www.youtube.com/watch?v=SR0X5VrnzWw"
+      },
+      {
+        "good": "Pearl Remembrance Lamp",
+        "side": "buy",
+        "price": 667513,
+        "quantity": 5,
+        "source": "https://www.youtube.com/watch?v=SR0X5VrnzWw"
+      }
+    ],
+    "notes": "Post-1.16 in-game capture (5 Nov 2026). Trading Stall UI: \"Buy Trade\" lists what the stall sells (with stock), \"Sell Trade\" lists \"Purchase Price Status\" (what it buys, price, and the quantity after which its price drops). NPC is the generic \"Trade Manager\". Stock/requests can change at weekly/periodic refresh. Pearl Remembrance Lamp price verified on screenshot. MapGenie pin uncertain: candidates 947370 (Denn River Bandit Camp) or 1055026 (near Skallcove).",
+    "sources": [
+      "https://www.youtube.com/watch?v=SR0X5VrnzWw"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "mapgenieId": 941401,
+    "name": "Silvermoon Trade Group Trading Stall (Halbert Harpoonery)",
+    "settlement": "Halbert Harpoonery (Knytlingar Territory)",
+    "region": "Pailune",
+    "kind": "stall",
+    "npc": "Trade Manager (unnamed)",
+    "faction": "Silvermoon Trade Group",
+    "sells": [
+      "Resin"
+    ],
+    "buys": [
+      "Red Ginseng",
+      "Black Pepper",
+      "Brimstone",
+      "Flint Kit",
+      "Wind-up Table Clock"
+    ],
+    "observedPrices": [
+      {
+        "good": "Resin",
+        "side": "sell",
+        "price": 26533,
+        "quantity": 3,
+        "source": "https://www.youtube.com/watch?v=gm5GTb4JV7M"
+      },
+      {
+        "good": "Red Ginseng",
+        "side": "buy",
+        "price": 1303,
+        "quantity": 30,
+        "source": "https://www.youtube.com/watch?v=gm5GTb4JV7M"
+      },
+      {
+        "good": "Black Pepper",
+        "side": "buy",
+        "price": 1238,
+        "quantity": 150,
+        "source": "https://www.youtube.com/watch?v=gm5GTb4JV7M"
+      },
+      {
+        "good": "Brimstone",
+        "side": "buy",
+        "price": 721,
+        "quantity": 160,
+        "source": "https://www.youtube.com/watch?v=gm5GTb4JV7M"
+      },
+      {
+        "good": "Flint Kit",
+        "side": "buy",
+        "price": 914,
+        "quantity": 50,
+        "source": "https://www.youtube.com/watch?v=gm5GTb4JV7M"
+      },
+      {
+        "good": "Wind-up Table Clock",
+        "side": "buy",
+        "price": 275558,
+        "quantity": 1,
+        "source": "https://www.youtube.com/watch?v=gm5GTb4JV7M"
+      }
+    ],
+    "notes": "Post-1.16 in-game capture (10 Aug 2026). Trading Stall UI: \"Buy Trade\" lists what the stall sells (with stock), \"Sell Trade\" lists \"Purchase Price Status\" (what it buys, price, and the quantity after which its price drops). NPC is the generic \"Trade Manager\". Stock/requests can change at weekly/periodic refresh. Wind-up Table Clock price verified on screenshot.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=941401",
+      "https://www.youtube.com/watch?v=gm5GTb4JV7M"
+    ],
+    "confidence": "high"
+  },
+  {
+    "mapgenieId": 1055026,
+    "name": "Trading Center (Tangled Root Hideout)",
+    "settlement": "Tangled Root Hideout",
+    "region": "Pailune",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "MapGenie labels this 'Trading Center', but it is not one of the 13 launch-era posts; it is presumably one of the 133 trading posts added in patch 1.16 (several such MapGenie 'Trading Center' pins are in-game 'Trading Stall's, e.g. 938309). Kind is inferred. No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=1055026",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 938344,
+    "name": "Trading Center (Twinpath Western Hearth)",
+    "settlement": "Twinpath Western Hearth",
+    "region": "Pailune",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "MapGenie labels this 'Trading Center', but it is not one of the 13 launch-era posts; it is presumably one of the 133 trading posts added in patch 1.16 (several such MapGenie 'Trading Center' pins are in-game 'Trading Stall's, e.g. 938309). Kind is inferred. No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=938344",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 947477,
+    "name": "Trading Stall (Calphade North Gate)",
+    "settlement": "Calphade North Gate",
+    "region": "Pailune",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=947477",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 947370,
+    "name": "Trading Stall (Denn River Bandit Camp)",
+    "settlement": "Denn River Bandit Camp",
+    "region": "Pailune",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=947370",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 943294,
+    "name": "Trading Stall (Forest Altar)",
+    "settlement": "Forest Altar",
+    "region": "Pailune",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943294",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 943223,
+    "name": "Trading Stall (Fort Askelund Gate)",
+    "settlement": "Fort Askelund Gate",
+    "region": "Pailune",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=943223",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 955997,
+    "name": "Trading Stall (Frost Camp)",
+    "settlement": "Frost Camp",
+    "region": "Pailune",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=955997",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 955705,
+    "name": "Trading Stall (Moss Hollow Cabin)",
+    "settlement": "Moss Hollow Cabin",
+    "region": "Pailune",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=955705",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 955715,
+    "name": "Trading Stall (Odeck Floodgate)",
+    "settlement": "Odeck Floodgate",
+    "region": "Pailune",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=955715",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 1053044,
+    "name": "Trading Stall (Skoghorn Dock)",
+    "settlement": "Skoghorn Dock",
+    "region": "Pailune",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=1053044",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 947480,
+    "name": "Trading Stall (Snowy Plains Hearth)",
+    "settlement": "Snowy Plains Hearth",
+    "region": "Pailune",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=947480",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 995765,
+    "name": "Trading Stall (Trovak Camp)",
+    "settlement": "Trovak Camp",
+    "region": "Pailune",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=995765",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  },
+  {
+    "mapgenieId": 960073,
+    "name": "Trading Stall (Wolfsnare Trapsmith)",
+    "settlement": "Wolfsnare Trapsmith",
+    "region": "Pailune",
+    "kind": "stall",
+    "npc": null,
+    "faction": null,
+    "sells": [],
+    "buys": [],
+    "observedPrices": [],
+    "notes": "No goods captured. Captured stalls each sold 1-5 packaged goods and bought 4-5 (see other stall entries), so this one almost certainly trades packaged goods too.",
+    "sources": [
+      "https://mapgenie.io/crimson-desert/maps/pywel?locationIds=960073",
+      "https://steamcommunity.com/games/3321460/announcements/detail/692016318956701164"
+    ],
+    "confidence": "low"
+  }
+]

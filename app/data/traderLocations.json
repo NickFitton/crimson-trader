@@ -1,0 +1,10332 @@
+[
+ {
+  "id": "mg-561795",
+  "mapgenieId": 561795,
+  "storeId": "RW_Rock",
+  "title": "Trading Center",
+  "place": "Arcosa Trade Depot",
+  "region": "Crimson Desert",
+  "kind": "center",
+  "position": [
+   1586.6,
+   1231.8
+  ],
+  "unlock": null,
+  "faction": "Redwind Merchant Guild",
+  "sells": [
+   {
+    "good": "brimstone",
+    "min": 144,
+    "max": 261,
+    "quantity": 50
+   },
+   {
+    "good": "carpets",
+    "min": 257,
+    "max": 495,
+    "quantity": 50
+   },
+   {
+    "good": "flintKit",
+    "min": 208,
+    "max": 377,
+    "quantity": 75
+   },
+   {
+    "good": "ivory",
+    "min": 384,
+    "max": 696,
+    "quantity": 75
+   },
+   {
+    "good": "tobacco",
+    "min": 187,
+    "max": 360,
+    "quantity": 75
+   }
+  ],
+  "buys": [
+   {
+    "good": "ceramic",
+    "min": 414,
+    "max": 736,
+    "quantity": 750
+   },
+   {
+    "good": "chainmail",
+    "min": 567,
+    "max": 1037,
+    "quantity": 250
+   },
+   {
+    "good": "cheese",
+    "min": 292,
+    "max": 520,
+    "quantity": 1000
+   },
+   {
+    "good": "flour",
+    "min": 270,
+    "max": 480,
+    "quantity": 1000
+   },
+   {
+    "good": "glass",
+    "min": 353,
+    "max": 655,
+    "quantity": 250
+   },
+   {
+    "good": "honey",
+    "min": 287,
+    "max": 525,
+    "quantity": 750
+   },
+   {
+    "good": "nutritiousJerky",
+    "min": 286,
+    "max": 530,
+    "quantity": 750
+   },
+   {
+    "good": "pelt",
+    "min": 553,
+    "max": 951,
+    "quantity": 750
+   },
+   {
+    "good": "premiumToolBundle",
+    "min": 25344,
+    "max": 35904,
+    "quantity": 3
+   },
+   {
+    "good": "silk",
+    "min": 487,
+    "max": 905,
+    "quantity": 150
+   },
+   {
+    "good": "wine",
+    "min": 950,
+    "max": 1610,
+    "quantity": 750
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-940367",
+  "mapgenieId": 940367,
+  "storeId": "101",
+  "title": "Trading Post",
+  "place": "Desert Freesword Camp",
+  "region": "Crimson Desert",
+  "kind": "center",
+  "position": [
+   1520.3,
+   1198.7
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "clothArmor",
+    "min": 124,
+    "max": 238,
+    "quantity": 40
+   },
+   {
+    "good": "flintKit",
+    "min": 169,
+    "max": 325,
+    "quantity": 55
+   },
+   {
+    "good": "horseshoe",
+    "min": 183,
+    "max": 352,
+    "quantity": 26
+   }
+  ],
+  "buys": [
+   {
+    "good": "cannonPowder",
+    "min": 630,
+    "max": 1152,
+    "quantity": 60
+   },
+   {
+    "good": "jade",
+    "min": 638,
+    "max": 1186,
+    "quantity": 20
+   },
+   {
+    "good": "sugar",
+    "min": 513,
+    "max": 912,
+    "quantity": 150
+   },
+   {
+    "good": "sword",
+    "min": 538,
+    "max": 998,
+    "quantity": 30
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-938321",
+  "mapgenieId": 938321,
+  "storeId": "100",
+  "title": "Trading Center",
+  "place": "Desert Ruins",
+  "region": "Crimson Desert",
+  "kind": "center",
+  "position": [
+   1492.1,
+   990.2
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "cheese",
+    "min": 130,
+    "max": 221,
+    "quantity": 50
+   },
+   {
+    "good": "sugar",
+    "min": 228,
+    "max": 388,
+    "quantity": 37
+   }
+  ],
+  "buys": [
+   {
+    "good": "carpets",
+    "min": 554,
+    "max": 1030,
+    "quantity": 20
+   },
+   {
+    "good": "lacquer",
+    "min": 1339,
+    "max": 2269,
+    "quantity": 20
+   },
+   {
+    "good": "pelt",
+    "min": 553,
+    "max": 951,
+    "quantity": 150
+   },
+   {
+    "good": "wool",
+    "min": 273,
+    "max": 499,
+    "quantity": 200
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-938309",
+  "mapgenieId": 938309,
+  "storeId": "80",
+  "title": "Trading Center",
+  "place": "Izvatu Bandit Camp",
+  "region": "Crimson Desert",
+  "kind": "center",
+  "position": [
+   1437.6,
+   1094.7
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "clothArmor",
+    "min": 190,
+    "max": 314,
+    "quantity": 35
+   },
+   {
+    "good": "paintings",
+    "min": 160,
+    "max": 290,
+    "quantity": 18
+   }
+  ],
+  "buys": [
+   {
+    "good": "brimstone",
+    "min": 297,
+    "max": 558,
+    "quantity": 160
+   },
+   {
+    "good": "carpets",
+    "min": 653,
+    "max": 1228,
+    "quantity": 20
+   },
+   {
+    "good": "honey",
+    "min": 271,
+    "max": 508,
+    "quantity": 150
+   },
+   {
+    "good": "sword",
+    "min": 634,
+    "max": 1190,
+    "quantity": 20
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-549717",
+  "mapgenieId": 549717,
+  "storeId": "GL_Tash",
+  "title": "Trading Center - Nix",
+  "place": "Redsand Farm",
+  "region": "Crimson Desert",
+  "kind": "center",
+  "position": [
+   1502.2,
+   1081.7
+  ],
+  "unlock": null,
+  "faction": "Goldleaf Merchant Guild",
+  "sells": [
+   {
+    "good": "fish",
+    "min": 172,
+    "max": 292,
+    "quantity": 100
+   },
+   {
+    "good": "flour",
+    "min": 156,
+    "max": 252,
+    "quantity": 150
+   },
+   {
+    "good": "ginseng",
+    "min": 530,
+    "max": 811,
+    "quantity": 75
+   },
+   {
+    "good": "pepper",
+    "min": 140,
+    "max": 270,
+    "quantity": 100
+   },
+   {
+    "good": "sugar",
+    "min": 296,
+    "max": 479,
+    "quantity": 150
+   }
+  ],
+  "buys": [
+   {
+    "good": "brimstone",
+    "min": 297,
+    "max": 558,
+    "quantity": 750
+   },
+   {
+    "good": "cannonPowder",
+    "min": 630,
+    "max": 1152,
+    "quantity": 300
+   },
+   {
+    "good": "carpets",
+    "min": 554,
+    "max": 1030,
+    "quantity": 100
+   },
+   {
+    "good": "ceramic",
+    "min": 414,
+    "max": 736,
+    "quantity": 750
+   },
+   {
+    "good": "divineMushrooms",
+    "min": 63360,
+    "max": 106560,
+    "quantity": 2
+   },
+   {
+    "good": "flintKit",
+    "min": 338,
+    "max": 650,
+    "quantity": 250
+   },
+   {
+    "good": "glowingMushroom",
+    "min": 14080,
+    "max": 23680,
+    "quantity": 10
+   },
+   {
+    "good": "gun",
+    "min": 714,
+    "max": 1306,
+    "quantity": 150
+   },
+   {
+    "good": "gunpowder",
+    "min": 470,
+    "max": 874,
+    "quantity": 300
+   },
+   {
+    "good": "sword",
+    "min": 672,
+    "max": 1229,
+    "quantity": 100
+   },
+   {
+    "good": "tobacco",
+    "min": 403,
+    "max": 749,
+    "quantity": 150
+   },
+   {
+    "good": "wool",
+    "min": 273,
+    "max": 499,
+    "quantity": 1000
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-947267",
+  "mapgenieId": 947267,
+  "storeId": "99",
+  "title": "Trading Post",
+  "place": "Right Eye Watchtower",
+  "region": "Crimson Desert",
+  "kind": "center",
+  "position": [
+   1541.2,
+   1162.3
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "horseshoe",
+    "min": 282,
+    "max": 479,
+    "quantity": 36
+   },
+   {
+    "good": "salt",
+    "min": 115,
+    "max": 209,
+    "quantity": 15
+   }
+  ],
+  "buys": [
+   {
+    "good": "cannonPowder",
+    "min": 630,
+    "max": 1152,
+    "quantity": 60
+   },
+   {
+    "good": "gun",
+    "min": 571,
+    "max": 1061,
+    "quantity": 30
+   },
+   {
+    "good": "gunpowder",
+    "min": 588,
+    "max": 1075,
+    "quantity": 60
+   },
+   {
+    "good": "pepper",
+    "min": 302,
+    "max": 562,
+    "quantity": 150
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-562977",
+  "mapgenieId": 562977,
+  "storeId": "GL_Urdavah",
+  "title": "Trading Center - Norfix",
+  "place": "Saltroad Trading Post",
+  "region": "Crimson Desert",
+  "kind": "center",
+  "position": [
+   1407.8,
+   852.4
+  ],
+  "unlock": null,
+  "faction": "Goldleaf Merchant Guild",
+  "sells": [
+   {
+    "good": "fish",
+    "min": 224,
+    "max": 361,
+    "quantity": 100
+   },
+   {
+    "good": "flour",
+    "min": 156,
+    "max": 252,
+    "quantity": 150
+   },
+   {
+    "good": "honey",
+    "min": 213,
+    "max": 344,
+    "quantity": 100
+   },
+   {
+    "good": "pepper",
+    "min": 173,
+    "max": 313,
+    "quantity": 100
+   },
+   {
+    "good": "salt",
+    "min": 144,
+    "max": 245,
+    "quantity": 150
+   },
+   {
+    "good": "wine",
+    "min": 264,
+    "max": 449,
+    "quantity": 75
+   }
+  ],
+  "buys": [
+   {
+    "good": "armor",
+    "min": 972,
+    "max": 1728,
+    "quantity": 100
+   },
+   {
+    "good": "cannonPowder",
+    "min": 810,
+    "max": 1440,
+    "quantity": 300
+   },
+   {
+    "good": "carpets",
+    "min": 693,
+    "max": 1267,
+    "quantity": 100
+   },
+   {
+    "good": "ceramic",
+    "min": 524,
+    "max": 902,
+    "quantity": 750
+   },
+   {
+    "good": "gunpowder",
+    "min": 756,
+    "max": 1344,
+    "quantity": 300
+   },
+   {
+    "good": "horseshoe",
+    "min": 395,
+    "max": 733,
+    "quantity": 250
+   },
+   {
+    "good": "ivory",
+    "min": 672,
+    "max": 1248,
+    "quantity": 100
+   },
+   {
+    "good": "premiumLubricant",
+    "min": 58080,
+    "max": 97680,
+    "quantity": 3
+   },
+   {
+    "good": "queenBeeHoneyExtract",
+    "min": 105600,
+    "max": 177600,
+    "quantity": 2
+   },
+   {
+    "good": "silk",
+    "min": 609,
+    "max": 1114,
+    "quantity": 150
+   },
+   {
+    "good": "sword",
+    "min": 864,
+    "max": 1536,
+    "quantity": 100
+   },
+   {
+    "good": "tobacco",
+    "min": 504,
+    "max": 922,
+    "quantity": 150
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-549695",
+  "mapgenieId": 549695,
+  "storeId": "RW_Desert",
+  "title": "Trading Center",
+  "place": "Varnia Saltroad Camp",
+  "region": "Crimson Desert",
+  "kind": "center",
+  "position": [
+   1805.9,
+   475.4
+  ],
+  "unlock": null,
+  "faction": "Redwind Merchant Guild",
+  "sells": [
+   {
+    "good": "armor",
+    "min": 432,
+    "max": 734,
+    "quantity": 50
+   },
+   {
+    "good": "cannonPowder",
+    "min": 360,
+    "max": 612,
+    "quantity": 75
+   },
+   {
+    "good": "carpets",
+    "min": 396,
+    "max": 673,
+    "quantity": 75
+   },
+   {
+    "good": "gun",
+    "min": 326,
+    "max": 592,
+    "quantity": 50
+   },
+   {
+    "good": "gunpowder",
+    "min": 336,
+    "max": 571,
+    "quantity": 75
+   },
+   {
+    "good": "tobacco",
+    "min": 230,
+    "max": 418,
+    "quantity": 75
+   }
+  ],
+  "buys": [
+   {
+    "good": "ceramic",
+    "min": 414,
+    "max": 736,
+    "quantity": 250
+   },
+   {
+    "good": "chainmail",
+    "min": 567,
+    "max": 1037,
+    "quantity": 250
+   },
+   {
+    "good": "cheese",
+    "min": 370,
+    "max": 637,
+    "quantity": 1000
+   },
+   {
+    "good": "coolant",
+    "min": 49808,
+    "max": 83768,
+    "quantity": 3
+   },
+   {
+    "good": "eversnowRoot",
+    "min": 211200,
+    "max": 355200,
+    "quantity": 2
+   },
+   {
+    "good": "fish",
+    "min": 198,
+    "max": 267,
+    "quantity": 750
+   },
+   {
+    "good": "ginseng",
+    "min": 1373,
+    "max": 2246,
+    "quantity": 150
+   },
+   {
+    "good": "glass",
+    "min": 353,
+    "max": 655,
+    "quantity": 250
+   },
+   {
+    "good": "nutritiousJerky",
+    "min": 357,
+    "max": 653,
+    "quantity": 750
+   },
+   {
+    "good": "paintings",
+    "min": 570,
+    "max": 980,
+    "quantity": 750
+   },
+   {
+    "good": "pepper",
+    "min": 616,
+    "max": 1058,
+    "quantity": 750
+   },
+   {
+    "good": "silk",
+    "min": 609,
+    "max": 1114,
+    "quantity": 150
+   },
+   {
+    "good": "wine",
+    "min": 594,
+    "max": 1056,
+    "quantity": 250
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-938327",
+  "mapgenieId": 938327,
+  "storeId": "79",
+  "title": "Trading Center",
+  "place": "Well of Patience",
+  "region": "Crimson Desert",
+  "kind": "center",
+  "position": [
+   1311.0,
+   1054.4
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "lacquer",
+    "min": 670,
+    "max": 986,
+    "quantity": 19
+   },
+   {
+    "good": "sword",
+    "min": 461,
+    "max": 730,
+    "quantity": 17
+   }
+  ],
+  "buys": [
+   {
+    "good": "freezingStone",
+    "min": 69120,
+    "max": 97920,
+    "quantity": 1
+   },
+   {
+    "good": "ginseng",
+    "min": 1045,
+    "max": 1810,
+    "quantity": 30
+   },
+   {
+    "good": "jade",
+    "min": 752,
+    "max": 1414,
+    "quantity": 20
+   },
+   {
+    "good": "salt",
+    "min": 238,
+    "max": 446,
+    "quantity": 200
+   },
+   {
+    "good": "tobacco",
+    "min": 374,
+    "max": 720,
+    "quantity": 30
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-549688",
+  "mapgenieId": 549688,
+  "storeId": "\uc655\uc2e4 Varnia",
+  "title": "Royal Trading Post",
+  "place": "Varnia Trading Post",
+  "region": "Crimson Desert",
+  "kind": "royal",
+  "position": [
+   1959.0,
+   258.4
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [],
+  "buys": [],
+  "royalRequests": [
+   {
+    "good": "ceramic",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "glass",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "carpets",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "wool",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "wine",
+    "quantities": [
+     150,
+     180,
+     200
+    ]
+   },
+   {
+    "good": "ivory",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "gunpowder",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "cheese",
+    "quantities": [
+     150,
+     200,
+     250
+    ]
+   },
+   {
+    "good": "fish",
+    "quantities": [
+     150,
+     180,
+     200
+    ]
+   },
+   {
+    "good": "paintings",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "sword",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "armor",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "gun",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "pelt",
+    "quantities": [
+     200,
+     250,
+     300
+    ]
+   },
+   {
+    "good": "honey",
+    "quantities": [
+     200,
+     250,
+     300
+    ]
+   },
+   {
+    "good": "flour",
+    "quantities": [
+     200,
+     250,
+     300
+    ]
+   },
+   {
+    "good": "salt",
+    "quantities": [
+     150,
+     200,
+     250
+    ]
+   },
+   {
+    "good": "brimstone",
+    "quantities": [
+     150,
+     180,
+     200
+    ]
+   },
+   {
+    "good": "pepper",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "ginseng",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "lacquer",
+    "quantities": [
+     400,
+     450,
+     500
+    ]
+   },
+   {
+    "good": "tobacco",
+    "quantities": [
+     300,
+     350,
+     400
+    ]
+   },
+   {
+    "good": "silk",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "sugar",
+    "quantities": [
+     300,
+     350,
+     400
+    ]
+   },
+   {
+    "good": "jade",
+    "quantities": [
+     400,
+     450,
+     500
+    ]
+   },
+   {
+    "good": "clothArmor",
+    "quantities": [
+     150,
+     180,
+     200
+    ]
+   },
+   {
+    "good": "chainmail",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mg-943305",
+  "mapgenieId": 943305,
+  "storeId": "132",
+  "title": "Trading Stall",
+  "place": "Alabaster Bridge",
+  "region": "Crimson Desert",
+  "kind": "stall",
+  "position": [
+   1873.1,
+   271.2
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "brimstone",
+    "min": 171,
+    "max": 297,
+    "quantity": 36
+   },
+   {
+    "good": "jade",
+    "min": 274,
+    "max": 547,
+    "quantity": 20
+   },
+   {
+    "good": "salt",
+    "min": 94,
+    "max": 180,
+    "quantity": 17
+   }
+  ],
+  "buys": [
+   {
+    "good": "ceramic",
+    "min": 690,
+    "max": 1104,
+    "quantity": 150
+   },
+   {
+    "good": "fish",
+    "min": 645,
+    "max": 1032,
+    "quantity": 150
+   },
+   {
+    "good": "glass",
+    "min": 454,
+    "max": 857,
+    "quantity": 50
+   },
+   {
+    "good": "horseshoe",
+    "min": 508,
+    "max": 959,
+    "quantity": 50
+   },
+   {
+    "good": "lacquer",
+    "min": 1693,
+    "max": 2660,
+    "quantity": 20
+   },
+   {
+    "good": "sugar",
+    "min": 673,
+    "max": 1117,
+    "quantity": 200
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-959955",
+  "mapgenieId": 959955,
+  "storeId": "93",
+  "title": "Trading Stall",
+  "place": "Batihar",
+  "region": "Crimson Desert",
+  "kind": "stall",
+  "position": [
+   1637.2,
+   1009.7
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "gun",
+    "min": 265,
+    "max": 510,
+    "quantity": 27
+   },
+   {
+    "good": "sword",
+    "min": 307,
+    "max": 557,
+    "quantity": 29
+   }
+  ],
+  "buys": [
+   {
+    "good": "flour",
+    "min": 270,
+    "max": 480,
+    "quantity": 200
+   },
+   {
+    "good": "salt",
+    "min": 252,
+    "max": 461,
+    "quantity": 200
+   },
+   {
+    "good": "tobacco",
+    "min": 403,
+    "max": 749,
+    "quantity": 50
+   },
+   {
+    "good": "wool",
+    "min": 273,
+    "max": 499,
+    "quantity": 200
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "cd-83",
+  "mapgenieId": null,
+  "storeId": "83",
+  "title": "Trading Stall",
+  "place": "Crimson Mountains Fortress",
+  "region": "Crimson Desert",
+  "kind": "stall",
+  "position": [
+   1720.0,
+   1120.3
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "glass",
+    "min": 252,
+    "max": 428,
+    "quantity": 49
+   },
+   {
+    "good": "horseshoe",
+    "min": 183,
+    "max": 352,
+    "quantity": 25
+   },
+   {
+    "good": "silk",
+    "min": 226,
+    "max": 435,
+    "quantity": 28
+   }
+  ],
+  "buys": [
+   {
+    "good": "flour",
+    "min": 270,
+    "max": 480,
+    "quantity": 200
+   },
+   {
+    "good": "ginseng",
+    "min": 1123,
+    "max": 1903,
+    "quantity": 30
+   },
+   {
+    "good": "honey",
+    "min": 287,
+    "max": 525,
+    "quantity": 150
+   },
+   {
+    "good": "nutritiousJerky",
+    "min": 286,
+    "max": 530,
+    "quantity": 150
+   },
+   {
+    "good": "tobacco",
+    "min": 403,
+    "max": 749,
+    "quantity": 30
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943204",
+  "mapgenieId": 943204,
+  "storeId": "95",
+  "title": "Trading Stall",
+  "place": "Crimson Mountains Ironcrawler Station",
+  "region": "Crimson Desert",
+  "kind": "stall",
+  "position": [
+   1534.4,
+   987.8
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "ceramic",
+    "min": 175,
+    "max": 304,
+    "quantity": 48
+   },
+   {
+    "good": "paintings",
+    "min": 150,
+    "max": 280,
+    "quantity": 38
+   },
+   {
+    "good": "silk",
+    "min": 209,
+    "max": 418,
+    "quantity": 25
+   }
+  ],
+  "buys": [
+   {
+    "good": "armor",
+    "min": 994,
+    "max": 1771,
+    "quantity": 20
+   },
+   {
+    "good": "flour",
+    "min": 354,
+    "max": 588,
+    "quantity": 200
+   },
+   {
+    "good": "honey",
+    "min": 377,
+    "max": 672,
+    "quantity": 150
+   },
+   {
+    "good": "jade",
+    "min": 1049,
+    "max": 1870,
+    "quantity": 20
+   },
+   {
+    "good": "sword",
+    "min": 883,
+    "max": 1574,
+    "quantity": 20
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "cd-130",
+  "mapgenieId": null,
+  "storeId": "130",
+  "title": "Trading Stall",
+  "place": "Crimson Wall Depot",
+  "region": "Crimson Desert",
+  "kind": "stall",
+  "position": [
+   1365.6,
+   1301.7
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "ceremonialBowl",
+    "min": 29184,
+    "max": 43776,
+    "quantity": 2
+   }
+  ],
+  "buys": [
+   {
+    "good": "ceramic",
+    "min": 423,
+    "max": 754,
+    "quantity": 150
+   },
+   {
+    "good": "clothArmor",
+    "min": 342,
+    "max": 646,
+    "quantity": 150
+   },
+   {
+    "good": "flintKit",
+    "min": 598,
+    "max": 1066,
+    "quantity": 50
+   },
+   {
+    "good": "lacquer",
+    "min": 1097,
+    "max": 1823,
+    "quantity": 20
+   },
+   {
+    "good": "paintings",
+    "min": 460,
+    "max": 820,
+    "quantity": 150
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-941351",
+  "mapgenieId": 941351,
+  "storeId": "128",
+  "title": "Trading Stall",
+  "place": "Desert Ruins",
+  "region": "Crimson Desert",
+  "kind": "stall",
+  "position": [
+   1109.9,
+   997.4
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "scorpionInAmber",
+    "min": 37632,
+    "max": 56448,
+    "quantity": 1
+   }
+  ],
+  "buys": [
+   {
+    "good": "brimstone",
+    "min": 414,
+    "max": 738,
+    "quantity": 160
+   },
+   {
+    "good": "flintKit",
+    "min": 598,
+    "max": 1066,
+    "quantity": 50
+   },
+   {
+    "good": "sugar",
+    "min": 673,
+    "max": 1117,
+    "quantity": 150
+   },
+   {
+    "good": "tobacco",
+    "min": 518,
+    "max": 979,
+    "quantity": 30
+   },
+   {
+    "good": "wine",
+    "min": 607,
+    "max": 1082,
+    "quantity": 50
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943268",
+  "mapgenieId": 943268,
+  "storeId": "102",
+  "title": "Trading Stall",
+  "place": "Desert Ruins",
+  "region": "Crimson Desert",
+  "kind": "stall",
+  "position": [
+   1668.2,
+   674.5
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "sword",
+    "min": 384,
+    "max": 653,
+    "quantity": 17
+   },
+   {
+    "good": "tobacco",
+    "min": 230,
+    "max": 418,
+    "quantity": 19
+   }
+  ],
+  "buys": [
+   {
+    "good": "chainmail",
+    "min": 923,
+    "max": 1588,
+    "quantity": 50
+   },
+   {
+    "good": "clothArmor",
+    "min": 542,
+    "max": 931,
+    "quantity": 150
+   },
+   {
+    "good": "sugar",
+    "min": 650,
+    "max": 1117,
+    "quantity": 150
+   },
+   {
+    "good": "wool",
+    "min": 445,
+    "max": 764,
+    "quantity": 200
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943281",
+  "mapgenieId": 943281,
+  "storeId": "97",
+  "title": "Trading Stall",
+  "place": "Desert Ruins",
+  "region": "Crimson Desert",
+  "kind": "stall",
+  "position": [
+   1779.7,
+   506.1
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "gunpowder",
+    "min": 336,
+    "max": 571,
+    "quantity": 26
+   },
+   {
+    "good": "salt",
+    "min": 115,
+    "max": 209,
+    "quantity": 36
+   }
+  ],
+  "buys": [
+   {
+    "good": "clothArmor",
+    "min": 332,
+    "max": 608,
+    "quantity": 150
+   },
+   {
+    "good": "flintKit",
+    "min": 585,
+    "max": 1040,
+    "quantity": 50
+   },
+   {
+    "good": "flour",
+    "min": 402,
+    "max": 696,
+    "quantity": 60
+   },
+   {
+    "good": "ivory",
+    "min": 672,
+    "max": 1248,
+    "quantity": 20
+   },
+   {
+    "good": "paintings",
+    "min": 450,
+    "max": 800,
+    "quantity": 150
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "cd-82",
+  "mapgenieId": null,
+  "storeId": "82",
+  "title": "Trading Stall",
+  "place": "Desert Ruins",
+  "region": "Crimson Desert",
+  "kind": "stall",
+  "position": [
+   1655.7,
+   1162.5
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "horseshoe",
+    "min": 183,
+    "max": 352,
+    "quantity": 29
+   },
+   {
+    "good": "tobacco",
+    "min": 187,
+    "max": 360,
+    "quantity": 26
+   }
+  ],
+  "buys": [
+   {
+    "good": "armor",
+    "min": 756,
+    "max": 1382,
+    "quantity": 20
+   },
+   {
+    "good": "lacquer",
+    "min": 1339,
+    "max": 2269,
+    "quantity": 20
+   },
+   {
+    "good": "paintings",
+    "min": 450,
+    "max": 800,
+    "quantity": 150
+   },
+   {
+    "good": "sword",
+    "min": 672,
+    "max": 1229,
+    "quantity": 20
+   },
+   {
+    "good": "whiteDeerHide",
+    "min": 158400,
+    "max": 266400,
+    "quantity": 1
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "cd-81",
+  "mapgenieId": null,
+  "storeId": "81",
+  "title": "Trading Stall",
+  "place": "Drywind Valley Ironcrawler Station",
+  "region": "Crimson Desert",
+  "kind": "stall",
+  "position": [
+   1656.5,
+   1384.1
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "ceramic",
+    "min": 221,
+    "max": 350,
+    "quantity": 36
+   },
+   {
+    "good": "tobacco",
+    "min": 288,
+    "max": 475,
+    "quantity": 26
+   }
+  ],
+  "buys": [
+   {
+    "good": "carpets",
+    "min": 515,
+    "max": 990,
+    "quantity": 20
+   },
+   {
+    "good": "flintKit",
+    "min": 429,
+    "max": 806,
+    "quantity": 50
+   },
+   {
+    "good": "salt",
+    "min": 238,
+    "max": 446,
+    "quantity": 200
+   },
+   {
+    "good": "wine",
+    "min": 436,
+    "max": 818,
+    "quantity": 50
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "cd-92",
+  "mapgenieId": null,
+  "storeId": "92",
+  "title": "Trading Stall",
+  "place": "Duzhar",
+  "region": "Crimson Desert",
+  "kind": "stall",
+  "position": [
+   1625.5,
+   1055.4
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "clothArmor",
+    "min": 124,
+    "max": 238,
+    "quantity": 37
+   },
+   {
+    "good": "silk",
+    "min": 226,
+    "max": 435,
+    "quantity": 29
+   }
+  ],
+  "buys": [
+   {
+    "good": "brimstone",
+    "min": 315,
+    "max": 576,
+    "quantity": 160
+   },
+   {
+    "good": "cheese",
+    "min": 292,
+    "max": 520,
+    "quantity": 200
+   },
+   {
+    "good": "codeOfSolumen",
+    "min": 190080,
+    "max": 319680,
+    "quantity": 1
+   },
+   {
+    "good": "flintKit",
+    "min": 455,
+    "max": 832,
+    "quantity": 50
+   },
+   {
+    "good": "wine",
+    "min": 462,
+    "max": 845,
+    "quantity": 50
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-959953",
+  "mapgenieId": 959953,
+  "storeId": "94",
+  "title": "Trading Stall",
+  "place": "Forebearer's Barrens Flag Stop",
+  "region": "Crimson Desert",
+  "kind": "stall",
+  "position": [
+   1633.1,
+   942.9
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "ginseng",
+    "min": 312,
+    "max": 530,
+    "quantity": 37
+   },
+   {
+    "good": "pepper",
+    "min": 140,
+    "max": 270,
+    "quantity": 40
+   }
+  ],
+  "buys": [
+   {
+    "good": "brimstone",
+    "min": 315,
+    "max": 576,
+    "quantity": 160
+   },
+   {
+    "good": "cannonPowder",
+    "min": 630,
+    "max": 1152,
+    "quantity": 60
+   },
+   {
+    "good": "ceramic",
+    "min": 414,
+    "max": 736,
+    "quantity": 150
+   },
+   {
+    "good": "ivory",
+    "min": 840,
+    "max": 1536,
+    "quantity": 20
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-954016",
+  "mapgenieId": 954016,
+  "storeId": "91",
+  "title": "Trading Stall",
+  "place": "Hangman's Pass",
+  "region": "Crimson Desert",
+  "kind": "stall",
+  "position": [
+   1864.1,
+   1172.6
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "pelt",
+    "min": 233,
+    "max": 388,
+    "quantity": 39
+   },
+   {
+    "good": "sword",
+    "min": 288,
+    "max": 538,
+    "quantity": 20
+   }
+  ],
+  "buys": [
+   {
+    "good": "fish",
+    "min": 507,
+    "max": 843,
+    "quantity": 150
+   },
+   {
+    "good": "honey",
+    "min": 377,
+    "max": 672,
+    "quantity": 150
+   },
+   {
+    "good": "salt",
+    "min": 331,
+    "max": 590,
+    "quantity": 200
+   },
+   {
+    "good": "wine",
+    "min": 607,
+    "max": 1082,
+    "quantity": 50
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "cd-84",
+  "mapgenieId": null,
+  "storeId": "84",
+  "title": "Trading Stall",
+  "place": "Hyena Den",
+  "region": "Crimson Desert",
+  "kind": "stall",
+  "position": [
+   1608.8,
+   1123.4
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "ivory",
+    "min": 384,
+    "max": 696,
+    "quantity": 18
+   },
+   {
+    "good": "jade",
+    "min": 365,
+    "max": 661,
+    "quantity": 28
+   }
+  ],
+  "buys": [
+   {
+    "good": "chainmail",
+    "min": 454,
+    "max": 842,
+    "quantity": 50
+   },
+   {
+    "good": "fish",
+    "min": 387,
+    "max": 688,
+    "quantity": 150
+   },
+   {
+    "good": "nutritiousJerky",
+    "min": 286,
+    "max": 530,
+    "quantity": 150
+   },
+   {
+    "good": "pelt",
+    "min": 553,
+    "max": 951,
+    "quantity": 150
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943311",
+  "mapgenieId": 943311,
+  "storeId": "131",
+  "title": "Trading Stall",
+  "place": "Merchant's Resting Place",
+  "region": "Crimson Desert",
+  "kind": "stall",
+  "position": [
+   1730.7,
+   617.3
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "glass",
+    "min": 164,
+    "max": 315,
+    "quantity": 30
+   },
+   {
+    "good": "jade",
+    "min": 296,
+    "max": 570,
+    "quantity": 30
+   },
+   {
+    "good": "pelt",
+    "min": 330,
+    "max": 504,
+    "quantity": 36
+   }
+  ],
+  "buys": [
+   {
+    "good": "brimstone",
+    "min": 405,
+    "max": 720,
+    "quantity": 160
+   },
+   {
+    "good": "ginseng",
+    "min": 1373,
+    "max": 2246,
+    "quantity": 30
+   },
+   {
+    "good": "gun",
+    "min": 714,
+    "max": 1306,
+    "quantity": 30
+   },
+   {
+    "good": "pepper",
+    "min": 378,
+    "max": 691,
+    "quantity": 150
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "cd-77",
+  "mapgenieId": null,
+  "storeId": "77",
+  "title": "Trading Stall",
+  "place": "Musket First Outpost",
+  "region": "Crimson Desert",
+  "kind": "stall",
+  "position": [
+   1442.8,
+   1278.3
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "chainmail",
+    "min": 324,
+    "max": 535,
+    "quantity": 26
+   },
+   {
+    "good": "horseshoe",
+    "min": 282,
+    "max": 465,
+    "quantity": 30
+   }
+  ],
+  "buys": [
+   {
+    "good": "cannonPowder",
+    "min": 594,
+    "max": 1116,
+    "quantity": 60
+   },
+   {
+    "good": "cheese",
+    "min": 130,
+    "max": 260,
+    "quantity": 200
+   },
+   {
+    "good": "compass",
+    "min": 46080,
+    "max": 65280,
+    "quantity": 1
+   },
+   {
+    "good": "gun",
+    "min": 673,
+    "max": 1265,
+    "quantity": 30
+   },
+   {
+    "good": "gunpowder",
+    "min": 554,
+    "max": 1042,
+    "quantity": 60
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-941005",
+  "mapgenieId": 941005,
+  "storeId": "57",
+  "title": "Trading Stall",
+  "place": "Roadside Watchtower",
+  "region": "Crimson Desert",
+  "kind": "stall",
+  "position": [
+   1570.4,
+   1268.6
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "flintKit",
+    "min": 312,
+    "max": 494,
+    "quantity": 25
+   },
+   {
+    "good": "tobacco",
+    "min": 288,
+    "max": 475,
+    "quantity": 27
+   }
+  ],
+  "buys": [
+   {
+    "good": "fish",
+    "min": 361,
+    "max": 654,
+    "quantity": 150
+   },
+   {
+    "good": "nutritiousJerky",
+    "min": 265,
+    "max": 510,
+    "quantity": 150
+   },
+   {
+    "good": "pelt",
+    "min": 514,
+    "max": 912,
+    "quantity": 150
+   },
+   {
+    "good": "wool",
+    "min": 257,
+    "max": 484,
+    "quantity": 200
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-959954",
+  "mapgenieId": 959954,
+  "storeId": "85",
+  "title": "Trading Stall",
+  "place": "Rockshard Mountain Ironcrawler Station",
+  "region": "Crimson Desert",
+  "kind": "stall",
+  "position": [
+   1679.0,
+   966.2
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "clothArmor",
+    "min": 124,
+    "max": 238,
+    "quantity": 37
+   },
+   {
+    "good": "honey",
+    "min": 131,
+    "max": 238,
+    "quantity": 38
+   }
+  ],
+  "buys": [
+   {
+    "good": "chainmail",
+    "min": 454,
+    "max": 842,
+    "quantity": 50
+   },
+   {
+    "good": "flintKit",
+    "min": 455,
+    "max": 832,
+    "quantity": 50
+   },
+   {
+    "good": "glass",
+    "min": 353,
+    "max": 655,
+    "quantity": 50
+   },
+   {
+    "good": "sugar",
+    "min": 513,
+    "max": 912,
+    "quantity": 150
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943262",
+  "mapgenieId": 943262,
+  "storeId": "133",
+  "title": "Trading Stall",
+  "place": "Saltroad Camp",
+  "region": "Crimson Desert",
+  "kind": "stall",
+  "position": [
+   1601.5,
+   737.1
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "ceramic",
+    "min": 147,
+    "max": 267,
+    "quantity": 38
+   },
+   {
+    "good": "cheese",
+    "min": 221,
+    "max": 338,
+    "quantity": 29
+   },
+   {
+    "good": "lacquer",
+    "min": 484,
+    "max": 781,
+    "quantity": 15
+   }
+  ],
+  "buys": [
+   {
+    "good": "brimstone",
+    "min": 315,
+    "max": 576,
+    "quantity": 160
+   },
+   {
+    "good": "compass",
+    "min": 84480,
+    "max": 142080,
+    "quantity": 1
+   },
+   {
+    "good": "flour",
+    "min": 270,
+    "max": 480,
+    "quantity": 200
+   },
+   {
+    "good": "horseshoe",
+    "min": 508,
+    "max": 959,
+    "quantity": 30
+   },
+   {
+    "good": "jade",
+    "min": 798,
+    "max": 1459,
+    "quantity": 20
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943299",
+  "mapgenieId": 943299,
+  "storeId": "129",
+  "title": "Trading Stall",
+  "place": "Sandhaven",
+  "region": "Crimson Desert",
+  "kind": "stall",
+  "position": [
+   1778.3,
+   351.3
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "varnianWater",
+    "min": 36864,
+    "max": 55296,
+    "quantity": 1
+   }
+  ],
+  "buys": [
+   {
+    "good": "ceramic",
+    "min": 524,
+    "max": 902,
+    "quantity": 150
+   },
+   {
+    "good": "nutritiousJerky",
+    "min": 357,
+    "max": 653,
+    "quantity": 150
+   },
+   {
+    "good": "paintings",
+    "min": 570,
+    "max": 980,
+    "quantity": 150
+   },
+   {
+    "good": "pelt",
+    "min": 698,
+    "max": 1183,
+    "quantity": 150
+   },
+   {
+    "good": "wool",
+    "min": 351,
+    "max": 624,
+    "quantity": 200
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-959925",
+  "mapgenieId": 959925,
+  "storeId": "87",
+  "title": "Trading Stall",
+  "place": "Sandshift Basin Ironcrawler Station",
+  "region": "Crimson Desert",
+  "kind": "stall",
+  "position": [
+   1797.3,
+   1033.4
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "ivory",
+    "min": 360,
+    "max": 672,
+    "quantity": 35
+   },
+   {
+    "good": "sword",
+    "min": 307,
+    "max": 557,
+    "quantity": 19
+   },
+   {
+    "good": "tobacco",
+    "min": 187,
+    "max": 360,
+    "quantity": 19
+   }
+  ],
+  "buys": [
+   {
+    "good": "lacquer",
+    "min": 1693,
+    "max": 2660,
+    "quantity": 20
+   },
+   {
+    "good": "paintings",
+    "min": 590,
+    "max": 980,
+    "quantity": 150
+   },
+   {
+    "good": "pepper",
+    "min": 389,
+    "max": 734,
+    "quantity": 150
+   },
+   {
+    "good": "scorpionInAmber",
+    "min": 79968,
+    "max": 127008,
+    "quantity": 1
+   },
+   {
+    "good": "silk",
+    "min": 626,
+    "max": 1183,
+    "quantity": 30
+   },
+   {
+    "good": "sugar",
+    "min": 673,
+    "max": 1117,
+    "quantity": 150
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-959974",
+  "mapgenieId": 959974,
+  "storeId": "88",
+  "title": "Trading Stall",
+  "place": "Sandshift Village",
+  "region": "Crimson Desert",
+  "kind": "stall",
+  "position": [
+   1852.1,
+   987.6
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "cheese",
+    "min": 104,
+    "max": 188,
+    "quantity": 65
+   },
+   {
+    "good": "salt",
+    "min": 94,
+    "max": 180,
+    "quantity": 70
+   }
+  ],
+  "buys": [
+   {
+    "good": "clothArmor",
+    "min": 399,
+    "max": 722,
+    "quantity": 180
+   },
+   {
+    "good": "glass",
+    "min": 529,
+    "max": 958,
+    "quantity": 80
+   },
+   {
+    "good": "gun",
+    "min": 1081,
+    "max": 1918,
+    "quantity": 40
+   },
+   {
+    "good": "jade",
+    "min": 1208,
+    "max": 2143,
+    "quantity": 30
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-953984",
+  "mapgenieId": 953984,
+  "storeId": "90",
+  "title": "Trading Stall",
+  "place": "Sandswept Ruins",
+  "region": "Crimson Desert",
+  "kind": "stall",
+  "position": [
+   1924.0,
+   1085.7
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "brimstone",
+    "min": 135,
+    "max": 252,
+    "quantity": 35
+   },
+   {
+    "good": "flintKit",
+    "min": 195,
+    "max": 364,
+    "quantity": 16
+   }
+  ],
+  "buys": [
+   {
+    "good": "ginseng",
+    "min": 1420,
+    "max": 2231,
+    "quantity": 30
+   },
+   {
+    "good": "horseshoe",
+    "min": 508,
+    "max": 959,
+    "quantity": 50
+   },
+   {
+    "good": "pelt",
+    "min": 436,
+    "max": 776,
+    "quantity": 150
+   },
+   {
+    "good": "pepper",
+    "min": 389,
+    "max": 734,
+    "quantity": 150
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943225",
+  "mapgenieId": 943225,
+  "storeId": "86",
+  "title": "Trading Stall",
+  "place": "Timeworn Ruins",
+  "region": "Crimson Desert",
+  "kind": "stall",
+  "position": [
+   1751.2,
+   1081.8
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "brimstone",
+    "min": 117,
+    "max": 225,
+    "quantity": 18
+   },
+   {
+    "good": "ceramic",
+    "min": 147,
+    "max": 267,
+    "quantity": 70
+   }
+  ],
+  "buys": [
+   {
+    "good": "carpets",
+    "min": 554,
+    "max": 1030,
+    "quantity": 20
+   },
+   {
+    "good": "cheese",
+    "min": 292,
+    "max": 520,
+    "quantity": 200
+   },
+   {
+    "good": "frostGhostsTear",
+    "min": 179520,
+    "max": 301920,
+    "quantity": 1
+   },
+   {
+    "good": "gunpowder",
+    "min": 588,
+    "max": 1075,
+    "quantity": 60
+   },
+   {
+    "good": "silk",
+    "min": 487,
+    "max": 905,
+    "quantity": 30
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943313",
+  "mapgenieId": 943313,
+  "storeId": "96",
+  "title": "Trading Stall",
+  "place": "Verdant Paradise",
+  "region": "Crimson Desert",
+  "kind": "stall",
+  "position": [
+   1858.4,
+   707.2
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "varnianWater",
+    "min": 36864,
+    "max": 55296,
+    "quantity": 1
+   }
+  ],
+  "buys": [
+   {
+    "good": "cheese",
+    "min": 384,
+    "max": 637,
+    "quantity": 200
+   },
+   {
+    "good": "honey",
+    "min": 377,
+    "max": 672,
+    "quantity": 150
+   },
+   {
+    "good": "lacquer",
+    "min": 1693,
+    "max": 2660,
+    "quantity": 20
+   },
+   {
+    "good": "silk",
+    "min": 626,
+    "max": 1183,
+    "quantity": 30
+   },
+   {
+    "good": "wine",
+    "min": 607,
+    "max": 1082,
+    "quantity": 50
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-941393",
+  "mapgenieId": 941393,
+  "storeId": "31",
+  "title": "Trading Stall",
+  "place": "Well of Enlightenment",
+  "region": "Crimson Desert",
+  "kind": "stall",
+  "position": [
+   1154.7,
+   1015.5
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "scorpionInAmber",
+    "min": 37632,
+    "max": 56448,
+    "quantity": 1
+   }
+  ],
+  "buys": [
+   {
+    "good": "carpets",
+    "min": 554,
+    "max": 1030,
+    "quantity": 20
+   },
+   {
+    "good": "horseshoe",
+    "min": 395,
+    "max": 733,
+    "quantity": 50
+   },
+   {
+    "good": "ivory",
+    "min": 840,
+    "max": 1536,
+    "quantity": 20
+   },
+   {
+    "good": "wine",
+    "min": 462,
+    "max": 845,
+    "quantity": 50
+   },
+   {
+    "good": "wool",
+    "min": 273,
+    "max": 499,
+    "quantity": 200
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-953665",
+  "mapgenieId": 953665,
+  "storeId": "89",
+  "title": "Trading Stall",
+  "place": "Wildbloom Springs",
+  "region": "Crimson Desert",
+  "kind": "stall",
+  "position": [
+   1995.1,
+   1056.5
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "nutritiousJerky",
+    "min": 112,
+    "max": 214,
+    "quantity": 50
+   },
+   {
+    "good": "wine",
+    "min": 172,
+    "max": 330,
+    "quantity": 40
+   }
+  ],
+  "buys": [
+   {
+    "good": "armor",
+    "min": 1145,
+    "max": 2030,
+    "quantity": 30
+   },
+   {
+    "good": "ivory",
+    "min": 1272,
+    "max": 2256,
+    "quantity": 30
+   },
+   {
+    "good": "jade",
+    "min": 1208,
+    "max": 2143,
+    "quantity": 30
+   },
+   {
+    "good": "salt",
+    "min": 382,
+    "max": 677,
+    "quantity": 250
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-554985",
+  "mapgenieId": 554985,
+  "storeId": "RW_Del",
+  "title": "Trading Center",
+  "place": "Fullharvest Farm",
+  "region": "Delesyia",
+  "kind": "center",
+  "position": [
+   1718.1,
+   1671.7
+  ],
+  "unlock": null,
+  "faction": "Redwind Merchant Guild",
+  "sells": [
+   {
+    "good": "armor",
+    "min": 518,
+    "max": 821,
+    "quantity": 50
+   },
+   {
+    "good": "cannonPowder",
+    "min": 288,
+    "max": 522,
+    "quantity": 50
+   },
+   {
+    "good": "flintKit",
+    "min": 208,
+    "max": 377,
+    "quantity": 75
+   },
+   {
+    "good": "gunpowder",
+    "min": 269,
+    "max": 487,
+    "quantity": 50
+   },
+   {
+    "good": "sword",
+    "min": 307,
+    "max": 557,
+    "quantity": 50
+   },
+   {
+    "good": "windupTableClock",
+    "min": 61440,
+    "max": 92160,
+    "quantity": 1
+   }
+  ],
+  "buys": [
+   {
+    "good": "cheese",
+    "min": 228,
+    "max": 416,
+    "quantity": 1000
+   },
+   {
+    "good": "flour",
+    "min": 210,
+    "max": 384,
+    "quantity": 1000
+   },
+   {
+    "good": "freezingStone",
+    "min": 97920,
+    "max": 155520,
+    "quantity": 3
+   },
+   {
+    "good": "ginseng",
+    "min": 889,
+    "max": 1529,
+    "quantity": 150
+   },
+   {
+    "good": "glass",
+    "min": 76,
+    "max": 126,
+    "quantity": 750,
+    "suspect": true
+   },
+   {
+    "good": "gun",
+    "min": 122,
+    "max": 204,
+    "quantity": 150,
+    "suspect": true
+   },
+   {
+    "good": "horseshoe",
+    "min": 395,
+    "max": 733,
+    "quantity": 750
+   },
+   {
+    "good": "lacquer",
+    "min": 1246,
+    "max": 2158,
+    "quantity": 300
+   },
+   {
+    "good": "pelt",
+    "min": 514,
+    "max": 912,
+    "quantity": 300
+   },
+   {
+    "good": "salt",
+    "min": 43,
+    "max": 72,
+    "quantity": 1000,
+    "suspect": true
+   },
+   {
+    "good": "wool",
+    "min": 445,
+    "max": 764,
+    "quantity": 750
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-549744",
+  "mapgenieId": 549744,
+  "storeId": "GL_Del",
+  "title": "Trading Center",
+  "place": "Mechaloop Ironcrawler Station",
+  "region": "Delesyia",
+  "kind": "center",
+  "position": [
+   1821.9,
+   1678.1
+  ],
+  "unlock": null,
+  "faction": "Goldleaf Merchant Guild",
+  "sells": [
+   {
+    "good": "fish",
+    "min": 112,
+    "max": 215,
+    "quantity": 100
+   },
+   {
+    "good": "honey",
+    "min": 213,
+    "max": 344,
+    "quantity": 100
+   },
+   {
+    "good": "nutritiousJerky",
+    "min": 163,
+    "max": 296,
+    "quantity": 100
+   },
+   {
+    "good": "pepper",
+    "min": 162,
+    "max": 302,
+    "quantity": 150
+   },
+   {
+    "good": "wine",
+    "min": 172,
+    "max": 330,
+    "quantity": 75
+   }
+  ],
+  "buys": [
+   {
+    "good": "brimstoneCrystal",
+    "min": 95040,
+    "max": 159840,
+    "quantity": 2
+   },
+   {
+    "good": "clothArmor",
+    "min": 332,
+    "max": 608,
+    "quantity": 750
+   },
+   {
+    "good": "jade",
+    "min": 1026,
+    "max": 1824,
+    "quantity": 100
+   },
+   {
+    "good": "lacquer",
+    "min": 1060,
+    "max": 1823,
+    "quantity": 100
+   },
+   {
+    "good": "pelt",
+    "min": 553,
+    "max": 951,
+    "quantity": 100
+   },
+   {
+    "good": "resin",
+    "min": 63448,
+    "max": 106708,
+    "quantity": 2
+   },
+   {
+    "good": "silk",
+    "min": 609,
+    "max": 1114,
+    "quantity": 150
+   },
+   {
+    "good": "tobacco",
+    "min": 504,
+    "max": 922,
+    "quantity": 150
+   },
+   {
+    "good": "wool",
+    "min": 218,
+    "max": 406,
+    "quantity": 1000
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-562274",
+  "mapgenieId": 562274,
+  "storeId": "SM_Del",
+  "title": "Trading Center",
+  "place": "Stoneward Harbor",
+  "region": "Delesyia",
+  "kind": "center",
+  "position": [
+   1644.6,
+   1861.6
+  ],
+  "unlock": null,
+  "faction": "Silvermoon Trade Group",
+  "sells": [
+   {
+    "good": "chainmail",
+    "min": 243,
+    "max": 454,
+    "quantity": 75
+   },
+   {
+    "good": "clothArmor",
+    "min": 142,
+    "max": 266,
+    "quantity": 100
+   },
+   {
+    "good": "paintings",
+    "min": 150,
+    "max": 280,
+    "quantity": 100
+   },
+   {
+    "good": "tobacco",
+    "min": 216,
+    "max": 403,
+    "quantity": 75
+   },
+   {
+    "good": "wool",
+    "min": 94,
+    "max": 187,
+    "quantity": 150
+   }
+  ],
+  "buys": [
+   {
+    "good": "cannonPowder",
+    "min": 648,
+    "max": 1224,
+    "quantity": 300
+   },
+   {
+    "good": "cheese",
+    "min": 299,
+    "max": 533,
+    "quantity": 1000
+   },
+   {
+    "good": "compass",
+    "min": 65280,
+    "max": 103680,
+    "quantity": 3
+   },
+   {
+    "good": "honey",
+    "min": 295,
+    "max": 558,
+    "quantity": 750
+   },
+   {
+    "good": "pepper",
+    "min": 497,
+    "max": 886,
+    "quantity": 750
+   },
+   {
+    "good": "silk",
+    "min": 800,
+    "max": 1427,
+    "quantity": 150
+   },
+   {
+    "good": "telescope",
+    "min": 42240,
+    "max": 71040,
+    "quantity": 3
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-549747",
+  "mapgenieId": 549747,
+  "storeId": "\uc655\uc2e4 Delesyia",
+  "title": "Royal Trading Post",
+  "place": "Port Deleysia",
+  "region": "Delesyia",
+  "kind": "royal",
+  "position": [
+   1840.2,
+   1637.8
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [],
+  "buys": [],
+  "royalRequests": [
+   {
+    "good": "ceramic",
+    "quantities": [
+     200,
+     250,
+     300
+    ]
+   },
+   {
+    "good": "glass",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "carpets",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "wool",
+    "quantities": [
+     200,
+     250,
+     300
+    ]
+   },
+   {
+    "good": "wine",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "ivory",
+    "quantities": [
+     400,
+     450,
+     500
+    ]
+   },
+   {
+    "good": "gunpowder",
+    "quantities": [
+     150,
+     180,
+     200
+    ]
+   },
+   {
+    "good": "cheese",
+    "quantities": [
+     150,
+     200,
+     250
+    ]
+   },
+   {
+    "good": "fish",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "paintings",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "sword",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "armor",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "gun",
+    "quantities": [
+     150,
+     180,
+     200
+    ]
+   },
+   {
+    "good": "pelt",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "honey",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "flour",
+    "quantities": [
+     200,
+     250,
+     300
+    ]
+   },
+   {
+    "good": "salt",
+    "quantities": [
+     150,
+     200,
+     250
+    ]
+   },
+   {
+    "good": "brimstone",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "pepper",
+    "quantities": [
+     300,
+     350,
+     400
+    ]
+   },
+   {
+    "good": "ginseng",
+    "quantities": [
+     300,
+     350,
+     400
+    ]
+   },
+   {
+    "good": "lacquer",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "tobacco",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "silk",
+    "quantities": [
+     400,
+     450,
+     500
+    ]
+   },
+   {
+    "good": "sugar",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "jade",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "clothArmor",
+    "quantities": [
+     150,
+     180,
+     200
+    ]
+   },
+   {
+    "good": "chainmail",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mg-943215",
+  "mapgenieId": 943215,
+  "storeId": "120",
+  "title": "Trading Stall",
+  "place": "Abandoned Cliffside Cabin",
+  "region": "Delesyia",
+  "kind": "stall",
+  "position": [
+   1867.8,
+   1893.1
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "rockSalt",
+    "min": 18432,
+    "max": 27648,
+    "quantity": 3
+   }
+  ],
+  "buys": [
+   {
+    "good": "cannonPowder",
+    "min": 648,
+    "max": 1224,
+    "quantity": 60
+   },
+   {
+    "good": "clothArmor",
+    "min": 864,
+    "max": 1358,
+    "quantity": 20
+   },
+   {
+    "good": "flintKit",
+    "min": 468,
+    "max": 884,
+    "quantity": 50
+   },
+   {
+    "good": "nutritiousJerky",
+    "min": 469,
+    "max": 836,
+    "quantity": 150
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943279",
+  "mapgenieId": 943279,
+  "storeId": "69",
+  "title": "Trading Stall",
+  "place": "Abandoned Cliffside Cabin",
+  "region": "Delesyia",
+  "kind": "stall",
+  "position": [
+   1870.8,
+   1916.2
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "ceramic",
+    "min": 138,
+    "max": 258,
+    "quantity": 36
+   },
+   {
+    "good": "salt",
+    "min": 115,
+    "max": 209,
+    "quantity": 27
+   }
+  ],
+  "buys": [
+   {
+    "good": "brimstone",
+    "min": 531,
+    "max": 882,
+    "quantity": 20
+   },
+   {
+    "good": "cheese",
+    "min": 299,
+    "max": 533,
+    "quantity": 200
+   },
+   {
+    "good": "gunpowder",
+    "min": 605,
+    "max": 1142,
+    "quantity": 200
+   },
+   {
+    "good": "pelt",
+    "min": 572,
+    "max": 951,
+    "quantity": 150
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943332",
+  "mapgenieId": 943332,
+  "storeId": "67",
+  "title": "Trading Stall",
+  "place": "Aeronautical Research Base",
+  "region": "Delesyia",
+  "kind": "stall",
+  "position": [
+   1973.0,
+   1965.0
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "ginseng",
+    "min": 203,
+    "max": 390,
+    "quantity": 45
+   },
+   {
+    "good": "pepper",
+    "min": 119,
+    "max": 227,
+    "quantity": 70
+   },
+   {
+    "good": "salt",
+    "min": 79,
+    "max": 151,
+    "quantity": 60
+   }
+  ],
+  "buys": [
+   {
+    "good": "clothArmor",
+    "min": 504,
+    "max": 893,
+    "quantity": 180
+   },
+   {
+    "good": "fish",
+    "min": 361,
+    "max": 654,
+    "quantity": 180
+   },
+   {
+    "good": "gun",
+    "min": 857,
+    "max": 1550,
+    "quantity": 40
+   },
+   {
+    "good": "wine",
+    "min": 554,
+    "max": 1003,
+    "quantity": 80
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943296",
+  "mapgenieId": 943296,
+  "storeId": "61",
+  "title": "Trading Stall",
+  "place": "Ancient Ruins",
+  "region": "Delesyia",
+  "kind": "stall",
+  "position": [
+   1400.1,
+   1732.4
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "ginseng",
+    "min": 374,
+    "max": 624,
+    "quantity": 28
+   },
+   {
+    "good": "honey",
+    "min": 98,
+    "max": 197,
+    "quantity": 36
+   }
+  ],
+  "buys": [
+   {
+    "good": "chainmail",
+    "min": 97,
+    "max": 162,
+    "quantity": 50,
+    "suspect": true
+   },
+   {
+    "good": "cheese",
+    "min": 299,
+    "max": 533,
+    "quantity": 200
+   },
+   {
+    "good": "gun",
+    "min": 734,
+    "max": 1387,
+    "quantity": 30
+   },
+   {
+    "good": "pelt",
+    "min": 572,
+    "max": 951,
+    "quantity": 150
+   },
+   {
+    "good": "rockSalt",
+    "min": 27648,
+    "max": 39168,
+    "quantity": 1
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943812",
+  "mapgenieId": 943812,
+  "storeId": "126",
+  "title": "Trading Stall",
+  "place": "Bravgork Shipyard",
+  "region": "Delesyia",
+  "kind": "stall",
+  "position": [
+   1511.0,
+   1553.1
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "bottledShip",
+    "min": 26880,
+    "max": 40320,
+    "quantity": 2
+   }
+  ],
+  "buys": [
+   {
+    "good": "cannonPowder",
+    "min": 648,
+    "max": 1224,
+    "quantity": 60
+   },
+   {
+    "good": "glass",
+    "min": 454,
+    "max": 857,
+    "quantity": 50
+   },
+   {
+    "good": "jade",
+    "min": 1345,
+    "max": 2234,
+    "quantity": 20
+   },
+   {
+    "good": "wine",
+    "min": 475,
+    "max": 898,
+    "quantity": 50
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-1043009",
+  "mapgenieId": 1043009,
+  "storeId": "65",
+  "title": "Trading Stall",
+  "place": "Coast Windmill Watchtower",
+  "region": "Delesyia",
+  "kind": "stall",
+  "position": [
+   1863.4,
+   1750.3
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "ceramic",
+    "min": 147,
+    "max": 267,
+    "quantity": 38
+   },
+   {
+    "good": "paintings",
+    "min": 160,
+    "max": 290,
+    "quantity": 40
+   }
+  ],
+  "buys": [
+   {
+    "good": "salt",
+    "min": 43,
+    "max": 72,
+    "quantity": 200,
+    "suspect": true
+   },
+   {
+    "good": "silk",
+    "min": 609,
+    "max": 1114,
+    "quantity": 30
+   },
+   {
+    "good": "sugar",
+    "min": 399,
+    "max": 730,
+    "quantity": 150
+   },
+   {
+    "good": "sword",
+    "min": 672,
+    "max": 1229,
+    "quantity": 20
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-1043007",
+  "mapgenieId": 1043007,
+  "storeId": "70",
+  "title": "Trading Stall",
+  "place": "Coastal Cliff Bandit Camp",
+  "region": "Delesyia",
+  "kind": "stall",
+  "position": [
+   1984.0,
+   1848.4
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "cheese",
+    "min": 84,
+    "max": 162,
+    "quantity": 29
+   },
+   {
+    "good": "honey",
+    "min": 107,
+    "max": 205,
+    "quantity": 35
+   }
+  ],
+  "buys": [
+   {
+    "good": "ceramic",
+    "min": 414,
+    "max": 736,
+    "quantity": 150
+   },
+   {
+    "good": "flintKit",
+    "min": 364,
+    "max": 676,
+    "quantity": 50
+   },
+   {
+    "good": "flour",
+    "min": 210,
+    "max": 384,
+    "quantity": 200
+   },
+   {
+    "good": "lacquer",
+    "min": 1060,
+    "max": 1823,
+    "quantity": 20
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "cd-55",
+  "mapgenieId": null,
+  "storeId": "55",
+  "title": "Trading Stall",
+  "place": "Cornfield Farmhouse",
+  "region": "Delesyia",
+  "kind": "stall",
+  "position": [
+   1733.2,
+   1447.5
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "cheese",
+    "min": 104,
+    "max": 188,
+    "quantity": 46
+   },
+   {
+    "good": "flour",
+    "min": 96,
+    "max": 174,
+    "quantity": 46
+   }
+  ],
+  "buys": [
+   {
+    "good": "ivory",
+    "min": 1080,
+    "max": 1920,
+    "quantity": 20
+   },
+   {
+    "good": "pelt",
+    "min": 436,
+    "max": 776,
+    "quantity": 150
+   },
+   {
+    "good": "tobacco",
+    "min": 504,
+    "max": 922,
+    "quantity": 30
+   },
+   {
+    "good": "wool",
+    "min": 218,
+    "max": 406,
+    "quantity": 200
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943230",
+  "mapgenieId": 943230,
+  "storeId": "74",
+  "title": "Trading Stall",
+  "place": "Delesyia West Gate",
+  "region": "Delesyia",
+  "kind": "stall",
+  "position": [
+   1611.5,
+   1593.9
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "armor",
+    "min": 346,
+    "max": 626,
+    "quantity": 20
+   },
+   {
+    "good": "paintings",
+    "min": 160,
+    "max": 290,
+    "quantity": 30
+   }
+  ],
+  "buys": [
+   {
+    "good": "flour",
+    "min": 210,
+    "max": 384,
+    "quantity": 200
+   },
+   {
+    "good": "honey",
+    "min": 230,
+    "max": 426,
+    "quantity": 150
+   },
+   {
+    "good": "ivory",
+    "min": 1080,
+    "max": 1920,
+    "quantity": 20
+   },
+   {
+    "good": "jade",
+    "min": 1026,
+    "max": 1824,
+    "quantity": 20
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943229",
+  "mapgenieId": 943229,
+  "storeId": "122",
+  "title": "Trading Stall",
+  "place": "Delesyian Ruins",
+  "region": "Delesyia",
+  "kind": "stall",
+  "position": [
+   1692.2,
+   1571.1
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "fish",
+    "min": 95,
+    "max": 181,
+    "quantity": 50
+   },
+   {
+    "good": "tobacco",
+    "min": 230,
+    "max": 418,
+    "quantity": 20
+   }
+  ],
+  "buys": [
+   {
+    "good": "ceramic",
+    "min": 524,
+    "max": 902,
+    "quantity": 180
+   },
+   {
+    "good": "honey",
+    "min": 287,
+    "max": 525,
+    "quantity": 180
+   },
+   {
+    "good": "horseshoe",
+    "min": 494,
+    "max": 902,
+    "quantity": 80
+   },
+   {
+    "good": "salt",
+    "min": 43,
+    "max": 72,
+    "quantity": 250,
+    "suspect": true
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-1043008",
+  "mapgenieId": 1043008,
+  "storeId": "68",
+  "title": "Trading Stall",
+  "place": "Delesyian Ruins",
+  "region": "Delesyia",
+  "kind": "stall",
+  "position": [
+   1925.5,
+   1951.2
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "ivory",
+    "min": 480,
+    "max": 816,
+    "quantity": 16
+   },
+   {
+    "good": "jade",
+    "min": 456,
+    "max": 775,
+    "quantity": 15
+   }
+  ],
+  "buys": [
+   {
+    "good": "gunpowder",
+    "min": 470,
+    "max": 874,
+    "quantity": 60
+   },
+   {
+    "good": "honey",
+    "min": 230,
+    "max": 426,
+    "quantity": 150
+   },
+   {
+    "good": "nutritiousJerky",
+    "min": 357,
+    "max": 653,
+    "quantity": 150
+   },
+   {
+    "good": "sugar",
+    "min": 399,
+    "max": 730,
+    "quantity": 150
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-1043006",
+  "mapgenieId": 1043006,
+  "storeId": "64",
+  "title": "Trading Stall",
+  "place": "Eastern Deleysian Coast Shipwreck",
+  "region": "Delesyia",
+  "kind": "stall",
+  "position": [
+   1961.8,
+   1778.5
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "fish",
+    "min": 112,
+    "max": 215,
+    "quantity": 35
+   },
+   {
+    "good": "ginseng",
+    "min": 406,
+    "max": 655,
+    "quantity": 16
+   }
+  ],
+  "buys": [
+   {
+    "good": "cannonPowder",
+    "min": 468,
+    "max": 900,
+    "quantity": 150
+   },
+   {
+    "good": "coolant",
+    "min": 27168,
+    "max": 38488,
+    "quantity": 1
+   },
+   {
+    "good": "glass",
+    "min": 76,
+    "max": 126,
+    "quantity": 50,
+    "suspect": true
+   },
+   {
+    "good": "gunpowder",
+    "min": 470,
+    "max": 874,
+    "quantity": 60
+   },
+   {
+    "good": "silk",
+    "min": 609,
+    "max": 1114,
+    "quantity": 30
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943214",
+  "mapgenieId": 943214,
+  "storeId": "66",
+  "title": "Trading Stall",
+  "place": "Eastern Hills Flag Stop",
+  "region": "Delesyia",
+  "kind": "stall",
+  "position": [
+   1682.7,
+   1747.1
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "carpets",
+    "min": 317,
+    "max": 574,
+    "quantity": 32
+   },
+   {
+    "good": "jade",
+    "min": 456,
+    "max": 775,
+    "quantity": 16
+   }
+  ],
+  "buys": [
+   {
+    "good": "cannonPowder",
+    "min": 504,
+    "max": 936,
+    "quantity": 60
+   },
+   {
+    "good": "cheese",
+    "min": 228,
+    "max": 416,
+    "quantity": 200
+   },
+   {
+    "good": "fish",
+    "min": 241,
+    "max": 447,
+    "quantity": 150
+   },
+   {
+    "good": "nutritiousJerky",
+    "min": 357,
+    "max": 653,
+    "quantity": 150
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943201",
+  "mapgenieId": 943201,
+  "storeId": "58",
+  "title": "Trading Stall",
+  "place": "Estuary Dock",
+  "region": "Delesyia",
+  "kind": "stall",
+  "position": [
+   1742.8,
+   1532.8
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "fish",
+    "min": 95,
+    "max": 181,
+    "quantity": 95
+   },
+   {
+    "good": "pepper",
+    "min": 173,
+    "max": 313,
+    "quantity": 37
+   }
+  ],
+  "buys": [
+   {
+    "good": "flour",
+    "min": 210,
+    "max": 384,
+    "quantity": 200
+   },
+   {
+    "good": "ivory",
+    "min": 1080,
+    "max": 1920,
+    "quantity": 20
+   },
+   {
+    "good": "lacquer",
+    "min": 1060,
+    "max": 1823,
+    "quantity": 20
+   },
+   {
+    "good": "premiumLubricant",
+    "min": 44880,
+    "max": 71280,
+    "quantity": 1
+   },
+   {
+    "good": "salt",
+    "min": 43,
+    "max": 72,
+    "quantity": 200,
+    "suspect": true
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "cd-56",
+  "mapgenieId": null,
+  "storeId": "56",
+  "title": "Trading Stall",
+  "place": "Fisher's Haven",
+  "region": "Delesyia",
+  "kind": "stall",
+  "position": [
+   1814.9,
+   1499.4
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "pearl",
+    "min": 19200,
+    "max": 28800,
+    "quantity": 3
+   }
+  ],
+  "buys": [
+   {
+    "good": "flintKit",
+    "min": 468,
+    "max": 884,
+    "quantity": 50
+   },
+   {
+    "good": "salt",
+    "min": 43,
+    "max": 72,
+    "quantity": 200,
+    "suspect": true
+   },
+   {
+    "good": "tobacco",
+    "min": 662,
+    "max": 1181,
+    "quantity": 30
+   },
+   {
+    "good": "wine",
+    "min": 475,
+    "max": 898,
+    "quantity": 50
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-954029",
+  "mapgenieId": 954029,
+  "storeId": "127",
+  "title": "Trading Stall",
+  "place": "Gearmelt Trading Post",
+  "region": "Delesyia",
+  "kind": "stall",
+  "position": [
+   1617.5,
+   1400.1
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "pricklyPearChocolate",
+    "min": 17200,
+    "max": 25800,
+    "quantity": 3
+   }
+  ],
+  "buys": [
+   {
+    "good": "honey",
+    "min": 295,
+    "max": 558,
+    "quantity": 150
+   },
+   {
+    "good": "salt",
+    "min": 259,
+    "max": 490,
+    "quantity": 200
+   },
+   {
+    "good": "silk",
+    "min": 800,
+    "max": 1427,
+    "quantity": 30
+   },
+   {
+    "good": "sugar",
+    "min": 524,
+    "max": 935,
+    "quantity": 150
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943260",
+  "mapgenieId": 943260,
+  "storeId": "60",
+  "title": "Trading Stall",
+  "place": "Gorthak Ironworks",
+  "region": "Delesyia",
+  "kind": "stall",
+  "position": [
+   1494.9,
+   1656.1
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "carpets",
+    "min": 317,
+    "max": 574,
+    "quantity": 50
+   },
+   {
+    "good": "flintKit",
+    "min": 169,
+    "max": 325,
+    "quantity": 28
+   },
+   {
+    "good": "ivory",
+    "min": 480,
+    "max": 816,
+    "quantity": 17
+   }
+  ],
+  "buys": [
+   {
+    "good": "chainmail",
+    "min": 97,
+    "max": 162,
+    "quantity": 50,
+    "suspect": true
+   },
+   {
+    "good": "fish",
+    "min": 241,
+    "max": 447,
+    "quantity": 150
+   },
+   {
+    "good": "horseshoe",
+    "min": 395,
+    "max": 733,
+    "quantity": 50
+   },
+   {
+    "good": "wine",
+    "min": 370,
+    "max": 686,
+    "quantity": 50
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943280",
+  "mapgenieId": 943280,
+  "storeId": "125",
+  "title": "Trading Stall",
+  "place": "Krall Foundry",
+  "region": "Delesyia",
+  "kind": "stall",
+  "position": [
+   1546.3,
+   1636.0
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "premiumLubricant",
+    "min": 21120,
+    "max": 31680,
+    "quantity": 3
+   }
+  ],
+  "buys": [
+   {
+    "good": "glass",
+    "min": 353,
+    "max": 655,
+    "quantity": 50
+   },
+   {
+    "good": "honey",
+    "min": 230,
+    "max": 426,
+    "quantity": 150
+   },
+   {
+    "good": "pricklyPearChocolate",
+    "min": 25800,
+    "max": 36550,
+    "quantity": 1
+   },
+   {
+    "good": "salt",
+    "min": 202,
+    "max": 374,
+    "quantity": 200
+   },
+   {
+    "good": "tobacco",
+    "min": 504,
+    "max": 922,
+    "quantity": 30
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "cd-59",
+  "mapgenieId": null,
+  "storeId": "59",
+  "title": "Trading Stall",
+  "place": "Marni's Outpost",
+  "region": "Delesyia",
+  "kind": "stall",
+  "position": [
+   1617.6,
+   1507.1
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "chainmail",
+    "min": 211,
+    "max": 405,
+    "quantity": 40
+   },
+   {
+    "good": "clothArmor",
+    "min": 124,
+    "max": 238,
+    "quantity": 46
+   }
+  ],
+  "buys": [
+   {
+    "good": "armor",
+    "min": 756,
+    "max": 1382,
+    "quantity": 30
+   },
+   {
+    "good": "cannonPowder",
+    "min": 630,
+    "max": 1152,
+    "quantity": 90
+   },
+   {
+    "good": "gunpowder",
+    "min": 588,
+    "max": 1075,
+    "quantity": 90
+   },
+   {
+    "good": "sword",
+    "min": 864,
+    "max": 1536,
+    "quantity": 30
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-941085",
+  "mapgenieId": 941085,
+  "storeId": "63",
+  "title": "Trading Stall",
+  "place": "Northern Outpost",
+  "region": "Delesyia",
+  "kind": "stall",
+  "position": [
+   1794.9,
+   1767.0
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "armor",
+    "min": 346,
+    "max": 626,
+    "quantity": 20
+   },
+   {
+    "good": "flintKit",
+    "min": 169,
+    "max": 325,
+    "quantity": 30
+   }
+  ],
+  "buys": [
+   {
+    "good": "cheese",
+    "min": 228,
+    "max": 416,
+    "quantity": 200
+   },
+   {
+    "good": "flour",
+    "min": 210,
+    "max": 384,
+    "quantity": 200
+   },
+   {
+    "good": "gun",
+    "min": 122,
+    "max": 204,
+    "quantity": 30,
+    "suspect": true
+   },
+   {
+    "good": "tobacco",
+    "min": 504,
+    "max": 922,
+    "quantity": 30
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943255",
+  "mapgenieId": 943255,
+  "storeId": "124",
+  "title": "Trading Stall",
+  "place": "Rustfield Scrapyard",
+  "region": "Delesyia",
+  "kind": "stall",
+  "position": [
+   1514.4,
+   1744.5
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "premiumToolBundle",
+    "min": 16896,
+    "max": 25344,
+    "quantity": 3
+   }
+  ],
+  "buys": [
+   {
+    "good": "brimstone",
+    "min": 405,
+    "max": 720,
+    "quantity": 160
+   },
+   {
+    "good": "fish",
+    "min": 241,
+    "max": 447,
+    "quantity": 150
+   },
+   {
+    "good": "flour",
+    "min": 210,
+    "max": 384,
+    "quantity": 200
+   },
+   {
+    "good": "gunpowder",
+    "min": 470,
+    "max": 874,
+    "quantity": 60
+   },
+   {
+    "good": "lightningstruckJujubeTree",
+    "min": 147840,
+    "max": 248640,
+    "quantity": 1
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "cd-75",
+  "mapgenieId": null,
+  "storeId": "75",
+  "title": "Trading Stall",
+  "place": "Silverbrook Ruins",
+  "region": "Delesyia",
+  "kind": "stall",
+  "position": [
+   1666.8,
+   1642.8
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "gunpowder",
+    "min": 218,
+    "max": 420,
+    "quantity": 29
+   },
+   {
+    "good": "sugar",
+    "min": 182,
+    "max": 331,
+    "quantity": 48
+   }
+  ],
+  "buys": [
+   {
+    "good": "armor",
+    "min": 605,
+    "max": 1123,
+    "quantity": 20
+   },
+   {
+    "good": "ginseng",
+    "min": 889,
+    "max": 1529,
+    "quantity": 30
+   },
+   {
+    "good": "ivory",
+    "min": 1080,
+    "max": 1920,
+    "quantity": 20
+   },
+   {
+    "good": "salt",
+    "min": 43,
+    "max": 72,
+    "quantity": 200,
+    "suspect": true
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943226",
+  "mapgenieId": 943226,
+  "storeId": "76",
+  "title": "Trading Stall",
+  "place": "Steelspike Armory",
+  "region": "Delesyia",
+  "kind": "stall",
+  "position": [
+   1589.5,
+   1776.0
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "gun",
+    "min": 265,
+    "max": 510,
+    "quantity": 30
+   },
+   {
+    "good": "salt",
+    "min": 94,
+    "max": 180,
+    "quantity": 50
+   },
+   {
+    "good": "sugar",
+    "min": 182,
+    "max": 331,
+    "quantity": 40
+   }
+  ],
+  "buys": [
+   {
+    "good": "chainmail",
+    "min": 567,
+    "max": 1037,
+    "quantity": 50
+   },
+   {
+    "good": "divineMushrooms",
+    "min": 63360,
+    "max": 106560,
+    "quantity": 1
+   },
+   {
+    "good": "fish",
+    "min": 241,
+    "max": 447,
+    "quantity": 150
+   },
+   {
+    "good": "ginseng",
+    "min": 889,
+    "max": 1529,
+    "quantity": 30
+   },
+   {
+    "good": "gunpowder",
+    "min": 470,
+    "max": 874,
+    "quantity": 60
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-1089003",
+  "mapgenieId": 1089003,
+  "storeId": "62",
+  "title": "Trading Stall",
+  "place": "Wyvern's Cradle",
+  "region": "Delesyia",
+  "kind": "stall",
+  "position": [
+   1417.3,
+   1849.8
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "cheese",
+    "min": 98,
+    "max": 182,
+    "quantity": 46
+   },
+   {
+    "good": "fish",
+    "min": 129,
+    "max": 241,
+    "quantity": 35
+   }
+  ],
+  "buys": [
+   {
+    "good": "bottledShip",
+    "min": 57120,
+    "max": 90720,
+    "quantity": 1
+   },
+   {
+    "good": "gunpowder",
+    "min": 605,
+    "max": 1142,
+    "quantity": 60
+   },
+   {
+    "good": "honey",
+    "min": 295,
+    "max": 558,
+    "quantity": 150
+   },
+   {
+    "good": "jade",
+    "min": 821,
+    "max": 1550,
+    "quantity": 20
+   },
+   {
+    "good": "wool",
+    "min": 359,
+    "max": 640,
+    "quantity": 200
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943258",
+  "mapgenieId": 943258,
+  "storeId": "123",
+  "title": "Trading Stall",
+  "place": "Zargan Tankworks",
+  "region": "Delesyia",
+  "kind": "stall",
+  "position": [
+   1444.5,
+   1626.3
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "coolant",
+    "min": 18112,
+    "max": 27168,
+    "quantity": 3
+   }
+  ],
+  "buys": [
+   {
+    "good": "armor",
+    "min": 994,
+    "max": 1771,
+    "quantity": 20
+   },
+   {
+    "good": "cannonPowder",
+    "min": 648,
+    "max": 1224,
+    "quantity": 60
+   },
+   {
+    "good": "gun",
+    "min": 734,
+    "max": 1387,
+    "quantity": 30
+   },
+   {
+    "good": "gunpowder",
+    "min": 101,
+    "max": 168,
+    "quantity": 60,
+    "suspect": true
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-1097796",
+  "mapgenieId": 1097796,
+  "storeId": "78",
+  "title": "Trading Center",
+  "place": "Cloister of Enlightenment",
+  "region": "Demeniss",
+  "kind": "center",
+  "position": [
+   1357.6,
+   1151.1
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "armor",
+    "min": 346,
+    "max": 626,
+    "quantity": 39
+   },
+   {
+    "good": "ivory",
+    "min": 624,
+    "max": 1008,
+    "quantity": 18
+   }
+  ],
+  "buys": [
+   {
+    "good": "chainmail",
+    "min": 454,
+    "max": 842,
+    "quantity": 50
+   },
+   {
+    "good": "ginseng",
+    "min": 546,
+    "max": 998,
+    "quantity": 30
+   },
+   {
+    "good": "pelt",
+    "min": 272,
+    "max": 504,
+    "quantity": 150
+   },
+   {
+    "good": "silk",
+    "min": 609,
+    "max": 1114,
+    "quantity": 30
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-938285",
+  "mapgenieId": 938285,
+  "storeId": "34",
+  "title": "Trading Center",
+  "place": "Crescent Lake",
+  "region": "Demeniss",
+  "kind": "center",
+  "position": [
+   1029.4,
+   1273.6
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "ginseng",
+    "min": 312,
+    "max": 515,
+    "quantity": 28
+   },
+   {
+    "good": "wine",
+    "min": 317,
+    "max": 502,
+    "quantity": 26
+   }
+  ],
+  "buys": [
+   {
+    "good": "flintKit",
+    "min": 429,
+    "max": 806,
+    "quantity": 50
+   },
+   {
+    "good": "lacquer",
+    "min": 781,
+    "max": 1414,
+    "quantity": 20
+   },
+   {
+    "good": "silk",
+    "min": 574,
+    "max": 1079,
+    "quantity": 30
+   },
+   {
+    "good": "telescope",
+    "min": 32640,
+    "max": 51840,
+    "quantity": 1
+   },
+   {
+    "good": "tobacco",
+    "min": 605,
+    "max": 1094,
+    "quantity": 30
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-1055024",
+  "mapgenieId": 1055024,
+  "storeId": "27",
+  "title": "Trading Center",
+  "place": "Demeniss West Gate",
+  "region": "Demeniss",
+  "kind": "center",
+  "position": [
+   974.6,
+   1591.5
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "clothArmor",
+    "min": 124,
+    "max": 238,
+    "quantity": 35
+   },
+   {
+    "good": "flintKit",
+    "min": 208,
+    "max": 377,
+    "quantity": 25
+   }
+  ],
+  "buys": [
+   {
+    "good": "glowingMushroom",
+    "min": 10880,
+    "max": 17280,
+    "quantity": 3
+   },
+   {
+    "good": "lacquer",
+    "min": 651,
+    "max": 1190,
+    "quantity": 30
+   },
+   {
+    "good": "paintings",
+    "min": 350,
+    "max": 640,
+    "quantity": 150
+   },
+   {
+    "good": "pepper",
+    "min": 486,
+    "max": 864,
+    "quantity": 150
+   },
+   {
+    "good": "silk",
+    "min": 609,
+    "max": 1114,
+    "quantity": 30
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-1055029",
+  "mapgenieId": 1055029,
+  "storeId": "115",
+  "title": "Trading Center",
+  "place": "Frosthold",
+  "region": "Demeniss",
+  "kind": "center",
+  "position": [
+   1046.6,
+   1107.6
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "freezingStone",
+    "min": 46080,
+    "max": 69120,
+    "quantity": 1
+   }
+  ],
+  "buys": [
+   {
+    "good": "flintKit",
+    "min": 598,
+    "max": 1066,
+    "quantity": 50
+   },
+   {
+    "good": "ivory",
+    "min": 1800,
+    "max": 2880,
+    "quantity": 20
+   },
+   {
+    "good": "pelt",
+    "min": 446,
+    "max": 795,
+    "quantity": 150
+   },
+   {
+    "good": "wool",
+    "min": 281,
+    "max": 530,
+    "quantity": 200
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-555182",
+  "mapgenieId": 555182,
+  "storeId": "GL_Dem",
+  "title": "Trading Center",
+  "place": "Golden Trading Post",
+  "region": "Demeniss",
+  "kind": "center",
+  "position": [
+   1018.3,
+   1415.0
+  ],
+  "unlock": "Goldleaf Merchant Guild - Pioneer of the Golden Path",
+  "faction": "Goldleaf Merchant Guild",
+  "sells": [
+   {
+    "good": "flour",
+    "min": 78,
+    "max": 150,
+    "quantity": 150
+   },
+   {
+    "good": "ginseng",
+    "min": 250,
+    "max": 452,
+    "quantity": 75
+   },
+   {
+    "good": "nutritiousJerky",
+    "min": 163,
+    "max": 296,
+    "quantity": 75
+   },
+   {
+    "good": "salt",
+    "min": 115,
+    "max": 209,
+    "quantity": 150
+   },
+   {
+    "good": "sugar",
+    "min": 148,
+    "max": 285,
+    "quantity": 100
+   }
+  ],
+  "buys": [
+   {
+    "good": "carpets",
+    "min": 554,
+    "max": 1030,
+    "quantity": 100
+   },
+   {
+    "good": "clothArmor",
+    "min": 266,
+    "max": 494,
+    "quantity": 750
+   },
+   {
+    "good": "codeOfSolumen",
+    "min": 103680,
+    "max": 146880,
+    "quantity": 2
+   },
+   {
+    "good": "glass",
+    "min": 441,
+    "max": 806,
+    "quantity": 250
+   },
+   {
+    "good": "horseshoe",
+    "min": 395,
+    "max": 733,
+    "quantity": 250
+   },
+   {
+    "good": "ivory",
+    "min": 1368,
+    "max": 2352,
+    "quantity": 100
+   },
+   {
+    "good": "jade",
+    "min": 638,
+    "max": 1186,
+    "quantity": 100
+   },
+   {
+    "good": "lacquer",
+    "min": 837,
+    "max": 1488,
+    "quantity": 100
+   },
+   {
+    "good": "paintings",
+    "min": 350,
+    "max": 640,
+    "quantity": 750
+   },
+   {
+    "good": "pepper",
+    "min": 486,
+    "max": 864,
+    "quantity": 750
+   },
+   {
+    "good": "silk",
+    "min": 609,
+    "max": 1114,
+    "quantity": 150
+   },
+   {
+    "good": "varnianWater",
+    "min": 55296,
+    "max": 78336,
+    "quantity": 2
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-553024",
+  "mapgenieId": 553024,
+  "storeId": "SM_Dem",
+  "title": "Trading Center",
+  "place": "Silvermoon Tradehouse",
+  "region": "Demeniss",
+  "kind": "center",
+  "position": [
+   1346.7,
+   1600.9
+  ],
+  "unlock": null,
+  "faction": "Silvermoon Trade Group",
+  "sells": [
+   {
+    "good": "ceramic",
+    "min": 110,
+    "max": 221,
+    "quantity": 100
+   },
+   {
+    "good": "glass",
+    "min": 189,
+    "max": 353,
+    "quantity": 75
+   },
+   {
+    "good": "horseshoe",
+    "min": 169,
+    "max": 338,
+    "quantity": 75
+   },
+   {
+    "good": "lacquer",
+    "min": 279,
+    "max": 521,
+    "quantity": 50
+   },
+   {
+    "good": "paintings",
+    "min": 120,
+    "max": 240,
+    "quantity": 100
+   },
+   {
+    "good": "silk",
+    "min": 261,
+    "max": 487,
+    "quantity": 75
+   }
+  ],
+  "buys": [
+   {
+    "good": "armor",
+    "min": 778,
+    "max": 1469,
+    "quantity": 100
+   },
+   {
+    "good": "bottledShip",
+    "min": 40320,
+    "max": 57120,
+    "quantity": 3
+   },
+   {
+    "good": "cannonPowder",
+    "min": 828,
+    "max": 1476,
+    "quantity": 300
+   },
+   {
+    "good": "carpets",
+    "min": 713,
+    "max": 1346,
+    "quantity": 100
+   },
+   {
+    "good": "cheese",
+    "min": 234,
+    "max": 442,
+    "quantity": 1000
+   },
+   {
+    "good": "fish",
+    "min": 310,
+    "max": 585,
+    "quantity": 750
+   },
+   {
+    "good": "honey",
+    "min": 295,
+    "max": 558,
+    "quantity": 750
+   },
+   {
+    "good": "lightningstruckJujubeTree",
+    "min": 114240,
+    "max": 181440,
+    "quantity": 3
+   },
+   {
+    "good": "tobacco",
+    "min": 850,
+    "max": 1411,
+    "quantity": 150
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-1055056",
+  "mapgenieId": 1055056,
+  "storeId": "29",
+  "title": "Trading Center",
+  "place": "Stronghoof Saddlery",
+  "region": "Demeniss",
+  "kind": "center",
+  "position": [
+   1252.6,
+   1413.1
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "brimstone",
+    "min": 117,
+    "max": 225,
+    "quantity": 40
+   },
+   {
+    "good": "gun",
+    "min": 326,
+    "max": 592,
+    "quantity": 30
+   },
+   {
+    "good": "horseshoe",
+    "min": 183,
+    "max": 352,
+    "quantity": 50
+   },
+   {
+    "good": "tobacco",
+    "min": 288,
+    "max": 490,
+    "quantity": 29
+   }
+  ],
+  "buys": [
+   {
+    "good": "ivory",
+    "min": 1368,
+    "max": 2352,
+    "quantity": 20
+   },
+   {
+    "good": "silk",
+    "min": 609,
+    "max": 1114,
+    "quantity": 30
+   },
+   {
+    "good": "sugar",
+    "min": 319,
+    "max": 593,
+    "quantity": 150
+   },
+   {
+    "good": "whiteDeerHide",
+    "min": 122400,
+    "max": 194400,
+    "quantity": 1
+   },
+   {
+    "good": "wool",
+    "min": 218,
+    "max": 406,
+    "quantity": 200
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-1055055",
+  "mapgenieId": 1055055,
+  "storeId": "72",
+  "title": "Trading Center",
+  "place": "Sunharvest Farm",
+  "region": "Demeniss",
+  "kind": "center",
+  "position": [
+   1322.5,
+   1423.1
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "armor",
+    "min": 281,
+    "max": 540,
+    "quantity": 20
+   },
+   {
+    "good": "flour",
+    "min": 78,
+    "max": 150,
+    "quantity": 90
+   },
+   {
+    "good": "sword",
+    "min": 250,
+    "max": 480,
+    "quantity": 20
+   }
+  ],
+  "buys": [
+   {
+    "good": "cheese",
+    "min": 182,
+    "max": 338,
+    "quantity": 200
+   },
+   {
+    "good": "lacquer",
+    "min": 837,
+    "max": 1488,
+    "quantity": 20
+   },
+   {
+    "good": "pepper",
+    "min": 486,
+    "max": 864,
+    "quantity": 150
+   },
+   {
+    "good": "wine",
+    "min": 462,
+    "max": 845,
+    "quantity": 50
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943205",
+  "mapgenieId": 943205,
+  "storeId": "20",
+  "title": "Silvermoon Trade Group Trading Stall - Trade Manager",
+  "place": "Lacus Farm",
+  "region": "Demeniss",
+  "kind": "manager",
+  "position": [
+   1048.1,
+   1471.5
+  ],
+  "unlock": "Complete [A Promise](https://mapgenie.io/crimson-desert/maps/pywel?locationIds=942167)",
+  "faction": null,
+  "sells": [
+   {
+    "good": "flour",
+    "min": 66,
+    "max": 126,
+    "quantity": 90
+   },
+   {
+    "good": "pelt",
+    "min": 155,
+    "max": 281,
+    "quantity": 35
+   },
+   {
+    "good": "wool",
+    "min": 101,
+    "max": 195,
+    "quantity": 48
+   }
+  ],
+  "buys": [
+   {
+    "good": "carpets",
+    "min": 693,
+    "max": 1267,
+    "quantity": 200
+   },
+   {
+    "good": "gun",
+    "min": 714,
+    "max": 1306,
+    "quantity": 30
+   },
+   {
+    "good": "gunpowder",
+    "min": 588,
+    "max": 1075,
+    "quantity": 60
+   },
+   {
+    "good": "pepper",
+    "min": 486,
+    "max": 864,
+    "quantity": 150
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-947242",
+  "mapgenieId": 947242,
+  "storeId": "25",
+  "title": "Goldleaf Merchant Guild Trading Stall - Trade Manager",
+  "place": "Thornbriar Riverside Post",
+  "region": "Demeniss",
+  "kind": "manager",
+  "position": [
+   1087.2,
+   1833.6
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "flour",
+    "min": 66,
+    "max": 126,
+    "quantity": 45
+   },
+   {
+    "good": "nutritiousJerky",
+    "min": 133,
+    "max": 255,
+    "quantity": 48
+   }
+  ],
+  "buys": [
+   {
+    "good": "armor",
+    "min": 605,
+    "max": 1123,
+    "quantity": 20
+   },
+   {
+    "good": "brimstoneCrystal",
+    "min": 73440,
+    "max": 116640,
+    "quantity": 1
+   },
+   {
+    "good": "gun",
+    "min": 714,
+    "max": 1306,
+    "quantity": 30
+   },
+   {
+    "good": "pelt",
+    "min": 340,
+    "max": 621,
+    "quantity": 150
+   },
+   {
+    "good": "sugar",
+    "min": 319,
+    "max": 593,
+    "quantity": 150
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-556436",
+  "mapgenieId": 556436,
+  "storeId": "\uc655\uc2e4 Demeniss",
+  "title": "Royal Trading Post",
+  "place": "Demeniss Tribunal",
+  "region": "Demeniss",
+  "kind": "royal",
+  "position": [
+   1157.2,
+   1485.1
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [],
+  "buys": [],
+  "royalRequests": [
+   {
+    "good": "ceramic",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "glass",
+    "quantities": [
+     300,
+     350,
+     400
+    ]
+   },
+   {
+    "good": "carpets",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "wool",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "wine",
+    "quantities": [
+     150,
+     180,
+     200
+    ]
+   },
+   {
+    "good": "ivory",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "gunpowder",
+    "quantities": [
+     300,
+     350,
+     400
+    ]
+   },
+   {
+    "good": "cheese",
+    "quantities": [
+     150,
+     180,
+     200
+    ]
+   },
+   {
+    "good": "fish",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "paintings",
+    "quantities": [
+     200,
+     250,
+     300
+    ]
+   },
+   {
+    "good": "sword",
+    "quantities": [
+     400,
+     450,
+     500
+    ]
+   },
+   {
+    "good": "armor",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "gun",
+    "quantities": [
+     400,
+     450,
+     500
+    ]
+   },
+   {
+    "good": "pelt",
+    "quantities": [
+     150,
+     180,
+     200
+    ]
+   },
+   {
+    "good": "honey",
+    "quantities": [
+     150,
+     180,
+     200
+    ]
+   },
+   {
+    "good": "flour",
+    "quantities": [
+     200,
+     250,
+     300
+    ]
+   },
+   {
+    "good": "salt",
+    "quantities": [
+     150,
+     200,
+     250
+    ]
+   },
+   {
+    "good": "brimstone",
+    "quantities": [
+     200,
+     250,
+     300
+    ]
+   },
+   {
+    "good": "pepper",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "ginseng",
+    "quantities": [
+     150,
+     180,
+     200
+    ]
+   },
+   {
+    "good": "lacquer",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "tobacco",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "silk",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "sugar",
+    "quantities": [
+     150,
+     180,
+     200
+    ]
+   },
+   {
+    "good": "jade",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "clothArmor",
+    "quantities": [
+     150,
+     180,
+     200
+    ]
+   },
+   {
+    "good": "chainmail",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mg-561036",
+  "mapgenieId": 561036,
+  "storeId": null,
+  "title": "Provisions Trading Center",
+  "place": "Brookfield Marketplace",
+  "region": "Demeniss",
+  "kind": "specialist",
+  "position": [
+   1372.2,
+   1438.4
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [],
+  "buys": [],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-560992",
+  "mapgenieId": 560992,
+  "storeId": null,
+  "title": "Timber Trading Post",
+  "place": "Hidden Grove Ranch",
+  "region": "Demeniss",
+  "kind": "specialist",
+  "position": [
+   1182.7,
+   1386.0
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [],
+  "buys": [],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-557112",
+  "mapgenieId": 557112,
+  "storeId": null,
+  "title": "Military Trading Post",
+  "place": "Volwork Armory",
+  "region": "Demeniss",
+  "kind": "specialist",
+  "position": [
+   1386.0,
+   1505.8
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [],
+  "buys": [],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-960075",
+  "mapgenieId": 960075,
+  "storeId": "98",
+  "title": "Trading Stall",
+  "place": "Abandoned Lakeside Cabin",
+  "region": "Demeniss",
+  "kind": "stall",
+  "position": [
+   1520.2,
+   1376.4
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "honey",
+    "min": 107,
+    "max": 205,
+    "quantity": 35
+   },
+   {
+    "good": "paintings",
+    "min": 200,
+    "max": 330,
+    "quantity": 39
+   }
+  ],
+  "buys": [
+   {
+    "good": "fish",
+    "min": 224,
+    "max": 430,
+    "quantity": 150
+   },
+   {
+    "good": "frostGhostsTear",
+    "min": 138720,
+    "max": 220320,
+    "quantity": 1
+   },
+   {
+    "good": "horseshoe",
+    "min": 367,
+    "max": 705,
+    "quantity": 50
+   },
+   {
+    "good": "ivory",
+    "min": 1272,
+    "max": 2256,
+    "quantity": 20
+   },
+   {
+    "good": "lacquer",
+    "min": 781,
+    "max": 1414,
+    "quantity": 20
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-1044513",
+  "mapgenieId": 1044513,
+  "storeId": "21",
+  "title": "Trading Stall",
+  "place": "Bloodsteel South Gate",
+  "region": "Demeniss",
+  "kind": "stall",
+  "position": [
+   1002.6,
+   2002.2
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "armor",
+    "min": 259,
+    "max": 518,
+    "quantity": 15
+   },
+   {
+    "good": "gunpowder",
+    "min": 252,
+    "max": 470,
+    "quantity": 25
+   }
+  ],
+  "buys": [
+   {
+    "good": "cheese",
+    "min": 234,
+    "max": 442,
+    "quantity": 200
+   },
+   {
+    "good": "gun",
+    "min": 938,
+    "max": 1673,
+    "quantity": 30
+   },
+   {
+    "good": "sugar",
+    "min": 410,
+    "max": 775,
+    "quantity": 150
+   },
+   {
+    "good": "sword",
+    "min": 691,
+    "max": 1306,
+    "quantity": 20
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-941406",
+  "mapgenieId": 941406,
+  "storeId": "32",
+  "title": "Trading Stall",
+  "place": "Breesman Pasture",
+  "region": "Demeniss",
+  "kind": "stall",
+  "position": [
+   1259.1,
+   1345.1
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "chainmail",
+    "min": 211,
+    "max": 405,
+    "quantity": 28
+   },
+   {
+    "good": "clothArmor",
+    "min": 124,
+    "max": 238,
+    "quantity": 38
+   },
+   {
+    "good": "horseshoe",
+    "min": 155,
+    "max": 296,
+    "quantity": 60
+   }
+  ],
+  "buys": [
+   {
+    "good": "cannonPowder",
+    "min": 630,
+    "max": 1152,
+    "quantity": 60
+   },
+   {
+    "good": "cheese",
+    "min": 182,
+    "max": 338,
+    "quantity": 200
+   },
+   {
+    "good": "gunpowder",
+    "min": 588,
+    "max": 1075,
+    "quantity": 60
+   },
+   {
+    "good": "resin",
+    "min": 49028,
+    "max": 77868,
+    "quantity": 1
+   },
+   {
+    "good": "wine",
+    "min": 462,
+    "max": 845,
+    "quantity": 50
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-940338",
+  "mapgenieId": 940338,
+  "storeId": "28",
+  "title": "Trading Stall",
+  "place": "Demeniss Castle",
+  "region": "Demeniss",
+  "kind": "stall",
+  "position": [
+   1149.1,
+   1549.5
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "fish",
+    "min": 112,
+    "max": 215,
+    "quantity": 37
+   },
+   {
+    "good": "nutritiousJerky",
+    "min": 112,
+    "max": 214,
+    "quantity": 100
+   }
+  ],
+  "buys": [
+   {
+    "good": "chainmail",
+    "min": 454,
+    "max": 842,
+    "quantity": 50
+   },
+   {
+    "good": "clothArmor",
+    "min": 266,
+    "max": 494,
+    "quantity": 150
+   },
+   {
+    "good": "ivory",
+    "min": 1368,
+    "max": 2352,
+    "quantity": 20
+   },
+   {
+    "good": "jade",
+    "min": 638,
+    "max": 1186,
+    "quantity": 20
+   },
+   {
+    "good": "queenBeeHoneyExtract",
+    "min": 81600,
+    "max": 129600,
+    "quantity": 1
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-1055022",
+  "mapgenieId": 1055022,
+  "storeId": "121",
+  "title": "Trading Stall",
+  "place": "Demeniss South Gate",
+  "region": "Demeniss",
+  "kind": "stall",
+  "position": [
+   1059.0,
+   1644.9
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "sugar",
+    "min": 148,
+    "max": 285,
+    "quantity": 37
+   },
+   {
+    "good": "wine",
+    "min": 317,
+    "max": 502,
+    "quantity": 35
+   }
+  ],
+  "buys": [
+   {
+    "good": "armor",
+    "min": 605,
+    "max": 1123,
+    "quantity": 20
+   },
+   {
+    "good": "paintings",
+    "min": 350,
+    "max": 640,
+    "quantity": 150
+   },
+   {
+    "good": "pelt",
+    "min": 272,
+    "max": 504,
+    "quantity": 150
+   },
+   {
+    "good": "sword",
+    "min": 538,
+    "max": 998,
+    "quantity": 20
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943298",
+  "mapgenieId": 943298,
+  "storeId": "71",
+  "title": "Trading Stall",
+  "place": "Demeniss Supply Camp",
+  "region": "Demeniss",
+  "kind": "stall",
+  "position": [
+   1406.5,
+   1366.4
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "glass",
+    "min": 202,
+    "max": 365,
+    "quantity": 27
+   },
+   {
+    "good": "pelt",
+    "min": 155,
+    "max": 281,
+    "quantity": 26
+   },
+   {
+    "good": "tobacco",
+    "min": 187,
+    "max": 360,
+    "quantity": 60
+   }
+  ],
+  "buys": [
+   {
+    "good": "ginseng",
+    "min": 546,
+    "max": 998,
+    "quantity": 20
+   },
+   {
+    "good": "pepper",
+    "min": 486,
+    "max": 864,
+    "quantity": 150
+   },
+   {
+    "good": "salt",
+    "min": 252,
+    "max": 461,
+    "quantity": 200
+   },
+   {
+    "good": "sugar",
+    "min": 319,
+    "max": 593,
+    "quantity": 150
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943206",
+  "mapgenieId": 943206,
+  "storeId": "2",
+  "title": "Trading Stall",
+  "place": "Flame Knights Castle",
+  "region": "Demeniss",
+  "kind": "stall",
+  "position": [
+   973.5,
+   1422.7
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "chainmail",
+    "min": 211,
+    "max": 405,
+    "quantity": 25
+   },
+   {
+    "good": "wool",
+    "min": 101,
+    "max": 195,
+    "quantity": 38
+   }
+  ],
+  "buys": [
+   {
+    "good": "carpets",
+    "min": 554,
+    "max": 1030,
+    "quantity": 20
+   },
+   {
+    "good": "cheese",
+    "min": 182,
+    "max": 338,
+    "quantity": 200
+   },
+   {
+    "good": "resin",
+    "min": 34608,
+    "max": 49028,
+    "quantity": 1
+   },
+   {
+    "good": "tobacco",
+    "min": 648,
+    "max": 1152,
+    "quantity": 30
+   },
+   {
+    "good": "wine",
+    "min": 462,
+    "max": 845,
+    "quantity": 50
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-941400",
+  "mapgenieId": 941400,
+  "storeId": "36",
+  "title": "Trading Stall",
+  "place": "Grey Rock Dock",
+  "region": "Demeniss",
+  "kind": "stall",
+  "position": [
+   909.2,
+   1274.6
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "fish",
+    "min": 86,
+    "max": 172,
+    "quantity": 85
+   },
+   {
+    "good": "flintKit",
+    "min": 169,
+    "max": 325,
+    "quantity": 50
+   }
+  ],
+  "buys": [
+   {
+    "good": "ceramic",
+    "min": 488,
+    "max": 865,
+    "quantity": 180
+   },
+   {
+    "good": "ginseng",
+    "min": 827,
+    "max": 1466,
+    "quantity": 40
+   },
+   {
+    "good": "pepper",
+    "min": 724,
+    "max": 1253,
+    "quantity": 180
+   },
+   {
+    "good": "salt",
+    "min": 382,
+    "max": 677,
+    "quantity": 250
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-949217",
+  "mapgenieId": 949217,
+  "storeId": "19",
+  "title": "Trading Stall",
+  "place": "Hayscent Farm",
+  "region": "Demeniss",
+  "kind": "stall",
+  "position": [
+   936.6,
+   1474.6
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "cheese",
+    "min": 130,
+    "max": 214,
+    "quantity": 48
+   },
+   {
+    "good": "flour",
+    "min": 102,
+    "max": 174,
+    "quantity": 100
+   }
+  ],
+  "buys": [
+   {
+    "good": "ceramic",
+    "min": 304,
+    "max": 570,
+    "quantity": 150
+   },
+   {
+    "good": "glass",
+    "min": 416,
+    "max": 781,
+    "quantity": 50
+   },
+   {
+    "good": "horseshoe",
+    "min": 367,
+    "max": 705,
+    "quantity": 50
+   },
+   {
+    "good": "lacquer",
+    "min": 781,
+    "max": 1414,
+    "quantity": 20
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-941403",
+  "mapgenieId": 941403,
+  "storeId": "30",
+  "title": "Trading Stall",
+  "place": "Hidden Grove Ranch",
+  "region": "Demeniss",
+  "kind": "stall",
+  "position": [
+   1175.2,
+   1396.7
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "carpets",
+    "min": 257,
+    "max": 495,
+    "quantity": 19
+   },
+   {
+    "good": "jade",
+    "min": 296,
+    "max": 570,
+    "quantity": 17
+   },
+   {
+    "good": "pelt",
+    "min": 126,
+    "max": 242,
+    "quantity": 70
+   }
+  ],
+  "buys": [
+   {
+    "good": "ceramic",
+    "min": 322,
+    "max": 589,
+    "quantity": 150
+   },
+   {
+    "good": "honey",
+    "min": 230,
+    "max": 426,
+    "quantity": 150
+   },
+   {
+    "good": "silk",
+    "min": 609,
+    "max": 1114,
+    "quantity": 30
+   },
+   {
+    "good": "wool",
+    "min": 218,
+    "max": 406,
+    "quantity": 200
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-941396",
+  "mapgenieId": 941396,
+  "storeId": "54",
+  "title": "Trading Stall",
+  "place": "Horseshoe Lake Perch",
+  "region": "Demeniss",
+  "kind": "stall",
+  "position": [
+   1484.5,
+   1485.9
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "cannonPowder",
+    "min": 234,
+    "max": 450,
+    "quantity": 35
+   },
+   {
+    "good": "gun",
+    "min": 204,
+    "max": 408,
+    "quantity": 40
+   }
+  ],
+  "buys": [
+   {
+    "good": "chainmail",
+    "min": 97,
+    "max": 162,
+    "quantity": 80,
+    "suspect": true
+   },
+   {
+    "good": "clothArmor",
+    "min": 399,
+    "max": 722,
+    "quantity": 180
+   },
+   {
+    "good": "horseshoe",
+    "min": 592,
+    "max": 1072,
+    "quantity": 80
+   },
+   {
+    "good": "nutritiousJerky",
+    "min": 428,
+    "max": 775,
+    "quantity": 180
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-941399",
+  "mapgenieId": 941399,
+  "storeId": "24",
+  "title": "Trading Stall",
+  "place": "Ironwood Farm",
+  "region": "Demeniss",
+  "kind": "stall",
+  "position": [
+   1065.0,
+   1738.0
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "flintKit",
+    "min": 208,
+    "max": 377,
+    "quantity": 20
+   },
+   {
+    "good": "flour",
+    "min": 78,
+    "max": 150,
+    "quantity": 80
+   },
+   {
+    "good": "tobacco",
+    "min": 288,
+    "max": 490,
+    "quantity": 27
+   }
+  ],
+  "buys": [
+   {
+    "good": "ceremonialBowl",
+    "min": 62016,
+    "max": 98496,
+    "quantity": 1
+   },
+   {
+    "good": "gunpowder",
+    "min": 588,
+    "max": 1075,
+    "quantity": 60
+   },
+   {
+    "good": "salt",
+    "min": 252,
+    "max": 461,
+    "quantity": 200
+   },
+   {
+    "good": "sugar",
+    "min": 399,
+    "max": 730,
+    "quantity": 150
+   },
+   {
+    "good": "sword",
+    "min": 538,
+    "max": 998,
+    "quantity": 20
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-1044512",
+  "mapgenieId": 1044512,
+  "storeId": "113",
+  "title": "Trading Stall",
+  "place": "Nightfell Expedition Camp",
+  "region": "Demeniss",
+  "kind": "stall",
+  "position": [
+   1157.6,
+   1888.7
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "compass",
+    "min": 30720,
+    "max": 46080,
+    "quantity": 2
+   }
+  ],
+  "buys": [
+   {
+    "good": "gunpowder",
+    "min": 773,
+    "max": 1378,
+    "quantity": 60
+   },
+   {
+    "good": "lacquer",
+    "min": 1097,
+    "max": 1823,
+    "quantity": 20
+   },
+   {
+    "good": "sugar",
+    "min": 410,
+    "max": 775,
+    "quantity": 150
+   },
+   {
+    "good": "tobacco",
+    "min": 850,
+    "max": 1411,
+    "quantity": 30
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943213",
+  "mapgenieId": 943213,
+  "storeId": "73",
+  "title": "Trading Stall",
+  "place": "Oakbarrel Winery",
+  "region": "Demeniss",
+  "kind": "stall",
+  "position": [
+   1379.0,
+   1542.5
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "nutritiousJerky",
+    "min": 204,
+    "max": 337,
+    "quantity": 47
+   },
+   {
+    "good": "wine",
+    "min": 211,
+    "max": 383,
+    "quantity": 60
+   }
+  ],
+  "buys": [
+   {
+    "good": "brimstone",
+    "min": 54,
+    "max": 90,
+    "quantity": 160,
+    "suspect": true
+   },
+   {
+    "good": "carpets",
+    "min": 713,
+    "max": 1346,
+    "quantity": 150
+   },
+   {
+    "good": "flintKit",
+    "min": 455,
+    "max": 832,
+    "quantity": 50
+   },
+   {
+    "good": "windupTableClock",
+    "min": 92160,
+    "max": 130560,
+    "quantity": 1
+   },
+   {
+    "good": "wool",
+    "min": 281,
+    "max": 530,
+    "quantity": 50
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-941408",
+  "mapgenieId": 941408,
+  "storeId": "3",
+  "title": "Trading Stall",
+  "place": "Stonewell Farm",
+  "region": "Demeniss",
+  "kind": "stall",
+  "position": [
+   930.9,
+   1390.6
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "armor",
+    "min": 518,
+    "max": 821,
+    "quantity": 29
+   },
+   {
+    "good": "brimstone",
+    "min": 324,
+    "max": 477,
+    "quantity": 28
+   }
+  ],
+  "buys": [
+   {
+    "good": "gunpowder",
+    "min": 756,
+    "max": 1344,
+    "quantity": 60
+   },
+   {
+    "good": "horseshoe",
+    "min": 395,
+    "max": 733,
+    "quantity": 150
+   },
+   {
+    "good": "pelt",
+    "min": 349,
+    "max": 660,
+    "quantity": 150
+   },
+   {
+    "good": "wine",
+    "min": 343,
+    "max": 660,
+    "quantity": 200
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-940357",
+  "mapgenieId": 940357,
+  "storeId": "33",
+  "title": "Trading Stall",
+  "place": "Tariv",
+  "region": "Demeniss",
+  "kind": "stall",
+  "position": [
+   1123.4,
+   1210.8
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "brimstone",
+    "min": 90,
+    "max": 180,
+    "quantity": 80
+   },
+   {
+    "good": "flintKit",
+    "min": 195,
+    "max": 364,
+    "quantity": 26
+   }
+  ],
+  "buys": [
+   {
+    "good": "eversnowRoot",
+    "min": 163200,
+    "max": 259200,
+    "quantity": 1
+   },
+   {
+    "good": "ginseng",
+    "min": 718,
+    "max": 1279,
+    "quantity": 30
+   },
+   {
+    "good": "lacquer",
+    "min": 1097,
+    "max": 1823,
+    "quantity": 20
+   },
+   {
+    "good": "nutritiousJerky",
+    "min": 469,
+    "max": 836,
+    "quantity": 150
+   },
+   {
+    "good": "wine",
+    "min": 607,
+    "max": 1082,
+    "quantity": 50
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943232",
+  "mapgenieId": 943232,
+  "storeId": "22",
+  "title": "Trading Stall",
+  "place": "Thornbriar Guard Post",
+  "region": "Demeniss",
+  "kind": "stall",
+  "position": [
+   1031.8,
+   1900.3
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "fish",
+    "min": 103,
+    "max": 206,
+    "quantity": 38
+   },
+   {
+    "good": "pepper",
+    "min": 130,
+    "max": 259,
+    "quantity": 38
+   }
+  ],
+  "buys": [
+   {
+    "good": "cheese",
+    "min": 234,
+    "max": 442,
+    "quantity": 200
+   },
+   {
+    "good": "salt",
+    "min": 331,
+    "max": 590,
+    "quantity": 200
+   },
+   {
+    "good": "sword",
+    "min": 691,
+    "max": 1306,
+    "quantity": 20
+   },
+   {
+    "good": "telescope",
+    "min": 32640,
+    "max": 51840,
+    "quantity": 1
+   },
+   {
+    "good": "tobacco",
+    "min": 850,
+    "max": 1411,
+    "quantity": 30
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-1055023",
+  "mapgenieId": 1055023,
+  "storeId": "110",
+  "title": "Trading Center",
+  "place": "Fort Anvil",
+  "region": "Hernand",
+  "kind": "center",
+  "position": [
+   784.8,
+   1638.0
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "silk",
+    "min": 226,
+    "max": 435,
+    "quantity": 27
+   },
+   {
+    "good": "wool",
+    "min": 101,
+    "max": 195,
+    "quantity": 46
+   }
+  ],
+  "buys": [
+   {
+    "good": "honey",
+    "min": 230,
+    "max": 426,
+    "quantity": 150
+   },
+   {
+    "good": "ivory",
+    "min": 2112,
+    "max": 3456,
+    "quantity": 20
+   },
+   {
+    "good": "jade",
+    "min": 798,
+    "max": 1459,
+    "quantity": 20
+   },
+   {
+    "good": "pearl",
+    "min": 40800,
+    "max": 64800,
+    "quantity": 1
+   },
+   {
+    "good": "sugar",
+    "min": 399,
+    "max": 730,
+    "quantity": 150
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-556210",
+  "mapgenieId": 556210,
+  "storeId": "GL",
+  "title": "Trading Center",
+  "place": "Goldleaf Guildhouse",
+  "region": "Hernand",
+  "kind": "center",
+  "position": [
+   796.0,
+   1743.3
+  ],
+  "unlock": null,
+  "faction": "Goldleaf Merchant Guild",
+  "sells": [
+   {
+    "good": "cheese",
+    "min": 84,
+    "max": 162,
+    "quantity": 150
+   },
+   {
+    "good": "honey",
+    "min": 107,
+    "max": 205,
+    "quantity": 100
+   },
+   {
+    "good": "pepper",
+    "min": 140,
+    "max": 270,
+    "quantity": 100
+   },
+   {
+    "good": "salt",
+    "min": 144,
+    "max": 245,
+    "quantity": 150
+   },
+   {
+    "good": "sugar",
+    "min": 182,
+    "max": 331,
+    "quantity": 100
+   }
+  ],
+  "buys": [
+   {
+    "good": "brimstone",
+    "min": 252,
+    "max": 468,
+    "quantity": 800
+   },
+   {
+    "good": "chainmail",
+    "min": 454,
+    "max": 842,
+    "quantity": 250
+   },
+   {
+    "good": "frostGhostsTear",
+    "min": 138720,
+    "max": 220320,
+    "quantity": 2
+   },
+   {
+    "good": "glass",
+    "min": 567,
+    "max": 1008,
+    "quantity": 250
+   },
+   {
+    "good": "gun",
+    "min": 918,
+    "max": 1632,
+    "quantity": 150
+   },
+   {
+    "good": "ivory",
+    "min": 840,
+    "max": 1536,
+    "quantity": 100
+   },
+   {
+    "good": "jade",
+    "min": 798,
+    "max": 1459,
+    "quantity": 100
+   },
+   {
+    "good": "paintings",
+    "min": 350,
+    "max": 640,
+    "quantity": 750
+   },
+   {
+    "good": "pearl",
+    "min": 40800,
+    "max": 64800,
+    "quantity": 3
+   },
+   {
+    "good": "pelt",
+    "min": 272,
+    "max": 504,
+    "quantity": 750
+   },
+   {
+    "good": "scorpionInAmber",
+    "min": 79968,
+    "max": 127008,
+    "quantity": 2
+   },
+   {
+    "good": "silk",
+    "min": 487,
+    "max": 905,
+    "quantity": 150
+   },
+   {
+    "good": "windupTableClock",
+    "min": 130560,
+    "max": 207360,
+    "quantity": 3
+   },
+   {
+    "good": "wool",
+    "min": 218,
+    "max": 406,
+    "quantity": 1000
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-938299",
+  "mapgenieId": 938299,
+  "storeId": "43",
+  "title": "Trading Center",
+  "place": "Southern Calphade Guard Post",
+  "region": "Hernand",
+  "kind": "center",
+  "position": [
+   474.6,
+   1318.9
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "chainmail",
+    "min": 211,
+    "max": 405,
+    "quantity": 60
+   },
+   {
+    "good": "fish",
+    "min": 112,
+    "max": 215,
+    "quantity": 37
+   },
+   {
+    "good": "nutritiousJerky",
+    "min": 133,
+    "max": 255,
+    "quantity": 26
+   }
+  ],
+  "buys": [
+   {
+    "good": "armor",
+    "min": 756,
+    "max": 1382,
+    "quantity": 20
+   },
+   {
+    "good": "carpets",
+    "min": 891,
+    "max": 1584,
+    "quantity": 20
+   },
+   {
+    "good": "coolant",
+    "min": 38488,
+    "max": 61128,
+    "quantity": 1
+   },
+   {
+    "good": "lightningstruckJujubeTree",
+    "min": 80640,
+    "max": 114240,
+    "quantity": 1
+   },
+   {
+    "good": "sword",
+    "min": 672,
+    "max": 1229,
+    "quantity": 20
+   },
+   {
+    "good": "tobacco",
+    "min": 1037,
+    "max": 1757,
+    "quantity": 30
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-936842",
+  "mapgenieId": 936842,
+  "storeId": "16",
+  "title": "Trading Center",
+  "place": "Twilight Breeze Hearth",
+  "region": "Hernand",
+  "kind": "center",
+  "position": [
+   579.5,
+   2101.4
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "sugar",
+    "min": 171,
+    "max": 319,
+    "quantity": 40
+   },
+   {
+    "good": "wine",
+    "min": 251,
+    "max": 436,
+    "quantity": 48
+   }
+  ],
+  "buys": [
+   {
+    "good": "ceramic",
+    "min": 55,
+    "max": 92,
+    "quantity": 150,
+    "suspect": true
+   },
+   {
+    "good": "paintings",
+    "min": 590,
+    "max": 980,
+    "quantity": 150
+   },
+   {
+    "good": "salt",
+    "min": 259,
+    "max": 490,
+    "quantity": 200
+   },
+   {
+    "good": "varnianWater",
+    "min": 101376,
+    "max": 170496,
+    "quantity": 1
+   },
+   {
+    "good": "wool",
+    "min": 281,
+    "max": 530,
+    "quantity": 200
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-995767",
+  "mapgenieId": 995767,
+  "storeId": "23",
+  "title": "Silvermoon Trade Group Trading Stall - Trade Manager",
+  "place": "Halssius Ranch",
+  "region": "Hernand",
+  "kind": "manager",
+  "position": [
+   943.6,
+   1638.2
+  ],
+  "unlock": "Complete [A Promise Beyond the Shadows](https://mapgenie.io/crimson-desert/maps/pywel?locationIds=942167)",
+  "faction": null,
+  "sells": [
+   {
+    "good": "ceramic",
+    "min": 110,
+    "max": 221,
+    "quantity": 45
+   },
+   {
+    "good": "cheese",
+    "min": 78,
+    "max": 156,
+    "quantity": 120
+   },
+   {
+    "good": "wool",
+    "min": 187,
+    "max": 296,
+    "quantity": 50
+   }
+  ],
+  "buys": [
+   {
+    "good": "fish",
+    "min": 284,
+    "max": 533,
+    "quantity": 180
+   },
+   {
+    "good": "honey",
+    "min": 271,
+    "max": 508,
+    "quantity": 180
+   },
+   {
+    "good": "pepper",
+    "min": 896,
+    "max": 1490,
+    "quantity": 180
+   },
+   {
+    "good": "salt",
+    "min": 382,
+    "max": 677,
+    "quantity": 250
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-543988",
+  "mapgenieId": 543988,
+  "storeId": "\uc655\uc2e4 Hernand",
+  "title": "Royal Trading Post",
+  "place": "Hernand Castle",
+  "region": "Hernand",
+  "kind": "royal",
+  "position": [
+   676.7,
+   1569.1
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [],
+  "buys": [],
+  "royalRequests": [
+   {
+    "good": "ceramic",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "glass",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "carpets",
+    "quantities": [
+     400,
+     450,
+     500
+    ]
+   },
+   {
+    "good": "wool",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "wine",
+    "quantities": [
+     300,
+     350,
+     400
+    ]
+   },
+   {
+    "good": "ivory",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "gunpowder",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "cheese",
+    "quantities": [
+     150,
+     200,
+     250
+    ]
+   },
+   {
+    "good": "fish",
+    "quantities": [
+     200,
+     250,
+     300
+    ]
+   },
+   {
+    "good": "paintings",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "sword",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "armor",
+    "quantities": [
+     400,
+     450,
+     500
+    ]
+   },
+   {
+    "good": "gun",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "pelt",
+    "quantities": [
+     150,
+     180,
+     200
+    ]
+   },
+   {
+    "good": "honey",
+    "quantities": [
+     150,
+     180,
+     200
+    ]
+   },
+   {
+    "good": "flour",
+    "quantities": [
+     200,
+     250,
+     300
+    ]
+   },
+   {
+    "good": "salt",
+    "quantities": [
+     150,
+     200,
+     250
+    ]
+   },
+   {
+    "good": "brimstone",
+    "quantities": [
+     150,
+     180,
+     200
+    ]
+   },
+   {
+    "good": "pepper",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "ginseng",
+    "quantities": [
+     150,
+     180,
+     200
+    ]
+   },
+   {
+    "good": "lacquer",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "tobacco",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "silk",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "sugar",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "jade",
+    "quantities": [
+     100,
+     130,
+     150
+    ]
+   },
+   {
+    "good": "clothArmor",
+    "quantities": [
+     200,
+     250,
+     300
+    ]
+   },
+   {
+    "good": "chainmail",
+    "quantities": [
+     300,
+     350,
+     400
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mg-944609",
+  "mapgenieId": 944609,
+  "storeId": "1",
+  "title": "Trading Stall",
+  "place": "Anvil Hill Bandit Camp",
+  "region": "Hernand",
+  "kind": "stall",
+  "position": [
+   897.7,
+   1512.9
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "honey",
+    "min": 164,
+    "max": 271,
+    "quantity": 36
+   },
+   {
+    "good": "salt",
+    "min": 259,
+    "max": 382,
+    "quantity": 49
+   }
+  ],
+  "buys": [
+   {
+    "good": "brimstone",
+    "min": 297,
+    "max": 558,
+    "quantity": 160
+   },
+   {
+    "good": "cannonPowder",
+    "min": 954,
+    "max": 1692,
+    "quantity": 60
+   },
+   {
+    "good": "chainmail",
+    "min": 680,
+    "max": 1231,
+    "quantity": 50
+   },
+   {
+    "good": "clothArmor",
+    "min": 399,
+    "max": 722,
+    "quantity": 150
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-940381",
+  "mapgenieId": 940381,
+  "storeId": "4",
+  "title": "Trading Stall",
+  "place": "Arboria Craftshop",
+  "region": "Hernand",
+  "kind": "stall",
+  "position": [
+   853.1,
+   1365.1
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "fish",
+    "min": 172,
+    "max": 284,
+    "quantity": 39
+   },
+   {
+    "good": "horseshoe",
+    "min": 282,
+    "max": 465,
+    "quantity": 60
+   },
+   {
+    "good": "nutritiousJerky",
+    "min": 245,
+    "max": 388,
+    "quantity": 40
+   },
+   {
+    "good": "silk",
+    "min": 348,
+    "max": 574,
+    "quantity": 65
+   }
+  ],
+  "buys": [
+   {
+    "good": "carpets",
+    "min": 832,
+    "max": 1505,
+    "quantity": 20
+   },
+   {
+    "good": "ceramic",
+    "min": 386,
+    "max": 699,
+    "quantity": 150
+   },
+   {
+    "good": "glass",
+    "min": 529,
+    "max": 958,
+    "quantity": 50
+   },
+   {
+    "good": "premiumLubricant",
+    "min": 44880,
+    "max": 71280,
+    "quantity": 1
+   },
+   {
+    "good": "tobacco",
+    "min": 965,
+    "max": 1670,
+    "quantity": 30
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943129",
+  "mapgenieId": 943129,
+  "storeId": "103",
+  "title": "Goldleaf Merchant Guild Trading Stall",
+  "place": "Argent Peaks Bandit Camp",
+  "region": "Hernand",
+  "kind": "stall",
+  "position": [
+   368.9,
+   1540.7
+  ],
+  "unlock": "Available after completing the [Sanctum of Benediction](https://mapgenie.io/crimson-desert/maps/pywel?locationIds=545983)",
+  "faction": null,
+  "sells": [
+   {
+    "good": "eversnowRoot",
+    "min": 76800,
+    "max": 115200,
+    "quantity": 1
+   }
+  ],
+  "buys": [
+   {
+    "good": "carpets",
+    "min": 1168,
+    "max": 1940,
+    "quantity": 20
+   },
+   {
+    "good": "pelt",
+    "min": 349,
+    "max": 660,
+    "quantity": 150
+   },
+   {
+    "good": "tobacco",
+    "min": 1310,
+    "max": 2059,
+    "quantity": 30
+   },
+   {
+    "good": "wool",
+    "min": 281,
+    "max": 530,
+    "quantity": 200
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943130",
+  "mapgenieId": 943130,
+  "storeId": "108",
+  "title": "Free Trading Trading Stall",
+  "place": "Argent Peaks Sentry Camp",
+  "region": "Hernand",
+  "kind": "stall",
+  "position": [
+   380.0,
+   1429.7
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "whiteDeerHide",
+    "min": 57600,
+    "max": 86400,
+    "quantity": 1
+   }
+  ],
+  "buys": [
+   {
+    "good": "flintKit",
+    "min": 598,
+    "max": 1066,
+    "quantity": 50
+   },
+   {
+    "good": "honey",
+    "min": 295,
+    "max": 558,
+    "quantity": 150
+   },
+   {
+    "good": "sugar",
+    "min": 524,
+    "max": 935,
+    "quantity": 150
+   },
+   {
+    "good": "wool",
+    "min": 281,
+    "max": 530,
+    "quantity": 200
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-947249",
+  "mapgenieId": 947249,
+  "storeId": "109",
+  "title": "Trading Stall",
+  "place": "Arroweye Posthouse",
+  "region": "Hernand",
+  "kind": "stall",
+  "position": [
+   649.2,
+   1300.8
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "fish",
+    "min": 146,
+    "max": 249,
+    "quantity": 36
+   },
+   {
+    "good": "honey",
+    "min": 164,
+    "max": 271,
+    "quantity": 37
+   }
+  ],
+  "buys": [
+   {
+    "good": "ivory",
+    "min": 1992,
+    "max": 3312,
+    "quantity": 20
+   },
+   {
+    "good": "paintings",
+    "min": 260,
+    "max": 500,
+    "quantity": 150
+   },
+   {
+    "good": "silk",
+    "min": 452,
+    "max": 870,
+    "quantity": 30
+   },
+   {
+    "good": "tobacco",
+    "min": 965,
+    "max": 1670,
+    "quantity": 30
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-1054040",
+  "mapgenieId": 1054040,
+  "storeId": "42",
+  "title": "Trading Stall",
+  "place": "Calphade Logging Camp",
+  "region": "Hernand",
+  "kind": "stall",
+  "position": [
+   492.1,
+   1240.3
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "flintKit",
+    "min": 208,
+    "max": 377,
+    "quantity": 15
+   },
+   {
+    "good": "gun",
+    "min": 530,
+    "max": 857,
+    "quantity": 25
+   }
+  ],
+  "buys": [
+   {
+    "good": "ginseng",
+    "min": 437,
+    "max": 811,
+    "quantity": 30
+   },
+   {
+    "good": "pepper",
+    "min": 778,
+    "max": 1318,
+    "quantity": 150
+   },
+   {
+    "good": "salt",
+    "min": 324,
+    "max": 576,
+    "quantity": 200
+   },
+   {
+    "good": "wine",
+    "min": 594,
+    "max": 1056,
+    "quantity": 50
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-941419",
+  "mapgenieId": 941419,
+  "storeId": "112",
+  "title": "Trading Stall",
+  "place": "Calphade Northern Depot",
+  "region": "Hernand",
+  "kind": "stall",
+  "position": [
+   527.5,
+   1205.5
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "chainmail",
+    "min": 324,
+    "max": 535,
+    "quantity": 29
+   },
+   {
+    "good": "clothArmor",
+    "min": 190,
+    "max": 314,
+    "quantity": 70
+   }
+  ],
+  "buys": [
+   {
+    "good": "carpets",
+    "min": 832,
+    "max": 1505,
+    "quantity": 20
+   },
+   {
+    "good": "ceramic",
+    "min": 386,
+    "max": 699,
+    "quantity": 150
+   },
+   {
+    "good": "glass",
+    "min": 529,
+    "max": 958,
+    "quantity": 50
+   },
+   {
+    "good": "tobacco",
+    "min": 965,
+    "max": 1670,
+    "quantity": 30
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-1053050",
+  "mapgenieId": 1053050,
+  "storeId": "6",
+  "title": "Trading Stall",
+  "place": "Calphade Outpost",
+  "region": "Hernand",
+  "kind": "stall",
+  "position": [
+   579.0,
+   1371.4
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "flintKit",
+    "min": 208,
+    "max": 377,
+    "quantity": 15
+   },
+   {
+    "good": "gunpowder",
+    "min": 218,
+    "max": 420,
+    "quantity": 16
+   }
+  ],
+  "buys": [
+   {
+    "good": "ginseng",
+    "min": 437,
+    "max": 811,
+    "quantity": 200
+   },
+   {
+    "good": "glowingMushroom",
+    "min": 7680,
+    "max": 10880,
+    "quantity": 3
+   },
+   {
+    "good": "salt",
+    "min": 324,
+    "max": 576,
+    "quantity": 200
+   },
+   {
+    "good": "silk",
+    "min": 487,
+    "max": 905,
+    "quantity": 30
+   },
+   {
+    "good": "wool",
+    "min": 218,
+    "max": 406,
+    "quantity": 200
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "cd-111",
+  "mapgenieId": null,
+  "storeId": "111",
+  "title": "Trading Stall",
+  "place": "Calphade Training Field",
+  "region": "Hernand",
+  "kind": "stall",
+  "position": [
+   425.9,
+   1155.6
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "cannonPowder",
+    "min": 198,
+    "max": 378,
+    "quantity": 20
+   },
+   {
+    "good": "gun",
+    "min": 408,
+    "max": 694,
+    "quantity": 19
+   }
+  ],
+  "buys": [
+   {
+    "good": "brimstone",
+    "min": 414,
+    "max": 738,
+    "quantity": 50
+   },
+   {
+    "good": "clothArmor",
+    "min": 247,
+    "max": 475,
+    "quantity": 150
+   },
+   {
+    "good": "fish",
+    "min": 224,
+    "max": 430,
+    "quantity": 150
+   },
+   {
+    "good": "wine",
+    "min": 779,
+    "max": 1294,
+    "quantity": 50
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-941407",
+  "mapgenieId": 941407,
+  "storeId": "18",
+  "title": "Trading Stall",
+  "place": "Church of Vellua",
+  "region": "Hernand",
+  "kind": "stall",
+  "position": [
+   687.4,
+   1995.2
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "fish",
+    "min": 86,
+    "max": 172,
+    "quantity": 80
+   },
+   {
+    "good": "tobacco",
+    "min": 446,
+    "max": 706,
+    "quantity": 28
+   }
+  ],
+  "buys": [
+   {
+    "good": "clothArmor",
+    "min": 342,
+    "max": 646,
+    "quantity": 150
+   },
+   {
+    "good": "lacquer",
+    "min": 1097,
+    "max": 1823,
+    "quantity": 20
+   },
+   {
+    "good": "paintings",
+    "min": 460,
+    "max": 820,
+    "quantity": 150
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "cd-114",
+  "mapgenieId": null,
+  "storeId": "114",
+  "title": "Trading Stall",
+  "place": "Deepwoods Beacon",
+  "region": "Hernand",
+  "kind": "stall",
+  "position": [
+   925.5,
+   1973.6
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "gun",
+    "min": 388,
+    "max": 673,
+    "quantity": 20
+   },
+   {
+    "good": "gunpowder",
+    "min": 202,
+    "max": 403,
+    "quantity": 29
+   }
+  ],
+  "buys": [
+   {
+    "good": "armor",
+    "min": 994,
+    "max": 1771,
+    "quantity": 20
+   },
+   {
+    "good": "cheese",
+    "min": 234,
+    "max": 442,
+    "quantity": 200
+   },
+   {
+    "good": "freezingStone",
+    "min": 126720,
+    "max": 213120,
+    "quantity": 1
+   },
+   {
+    "good": "pepper",
+    "min": 637,
+    "max": 1058,
+    "quantity": 150
+   },
+   {
+    "good": "sword",
+    "min": 883,
+    "max": 1574,
+    "quantity": 20
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943135",
+  "mapgenieId": 943135,
+  "storeId": "17",
+  "title": "Trading Stall",
+  "place": "Emberwind Workshop",
+  "region": "Hernand",
+  "kind": "stall",
+  "position": [
+   708.4,
+   1829.0
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "ceramic",
+    "min": 147,
+    "max": 267,
+    "quantity": 40
+   },
+   {
+    "good": "flour",
+    "min": 78,
+    "max": 150,
+    "quantity": 50
+   }
+  ],
+  "buys": [
+   {
+    "good": "brimstoneCrystal",
+    "min": 51840,
+    "max": 73440,
+    "quantity": 1
+   },
+   {
+    "good": "fish",
+    "min": 241,
+    "max": 447,
+    "quantity": 150
+   },
+   {
+    "good": "pepper",
+    "min": 778,
+    "max": 1318,
+    "quantity": 150
+   },
+   {
+    "good": "premiumToolBundle",
+    "min": 35904,
+    "max": 57024,
+    "quantity": 1
+   },
+   {
+    "good": "tobacco",
+    "min": 1037,
+    "max": 1757,
+    "quantity": 30
+   },
+   {
+    "good": "wine",
+    "min": 370,
+    "max": 686,
+    "quantity": 50
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943112",
+  "mapgenieId": 943112,
+  "storeId": "10",
+  "title": "Trading Stall",
+  "place": "Fort Perwin",
+  "region": "Hernand",
+  "kind": "stall",
+  "position": [
+   504.2,
+   1846.1
+  ],
+  "unlock": "Appears after completing [The Crimson Nightmare](https://mapgenie.io/crimson-desert/maps/pywel?locationIds=547540) & [Veil of the Red Smoke](https://mapgenie.io/crimson-desert/maps/pywel?locationIds=547542)",
+  "faction": null,
+  "sells": [
+   {
+    "good": "chainmail",
+    "min": 211,
+    "max": 405,
+    "quantity": 28
+   },
+   {
+    "good": "clothArmor",
+    "min": 124,
+    "max": 238,
+    "quantity": 36
+   }
+  ],
+  "buys": [
+   {
+    "good": "ceramic",
+    "min": 414,
+    "max": 736,
+    "quantity": 150
+   },
+   {
+    "good": "eversnowRoot",
+    "min": 115200,
+    "max": 163200,
+    "quantity": 1
+   },
+   {
+    "good": "gunpowder",
+    "min": 470,
+    "max": 874,
+    "quantity": 60
+   },
+   {
+    "good": "paintings",
+    "min": 350,
+    "max": 640,
+    "quantity": 150
+   },
+   {
+    "good": "tobacco",
+    "min": 1037,
+    "max": 1757,
+    "quantity": 30
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-1044519",
+  "mapgenieId": 1044519,
+  "storeId": "12",
+  "title": "Trading Stall",
+  "place": "Goldenfist Arena",
+  "region": "Hernand",
+  "kind": "stall",
+  "position": [
+   646.2,
+   1662.9
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "armor",
+    "min": 346,
+    "max": 626,
+    "quantity": 20
+   },
+   {
+    "good": "tobacco",
+    "min": 490,
+    "max": 749,
+    "quantity": 27
+   }
+  ],
+  "buys": [
+   {
+    "good": "glass",
+    "min": 567,
+    "max": 1008,
+    "quantity": 50
+   },
+   {
+    "good": "pelt",
+    "min": 272,
+    "max": 504,
+    "quantity": 150
+   },
+   {
+    "good": "silk",
+    "min": 487,
+    "max": 905,
+    "quantity": 30
+   },
+   {
+    "good": "wool",
+    "min": 218,
+    "max": 406,
+    "quantity": 200
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-940999",
+  "mapgenieId": 940999,
+  "storeId": "105",
+  "title": "Trading Stall",
+  "place": "Greenfield Highlands Camp",
+  "region": "Hernand",
+  "kind": "stall",
+  "position": [
+   899.5,
+   1823.7
+  ],
+  "unlock": "Available after cleansing the [Sanctum of Penitence](https://mapgenie.io/crimson-desert/maps/pywel?locationIds=547524)",
+  "faction": null,
+  "sells": [
+   {
+    "good": "divineMushrooms",
+    "min": 23040,
+    "max": 34560,
+    "quantity": 3
+   }
+  ],
+  "buys": [
+   {
+    "good": "flour",
+    "min": 168,
+    "max": 312,
+    "quantity": 200
+   },
+   {
+    "good": "gun",
+    "min": 918,
+    "max": 1632,
+    "quantity": 30
+   },
+   {
+    "good": "gunpowder",
+    "min": 470,
+    "max": 874,
+    "quantity": 60
+   },
+   {
+    "good": "sword",
+    "min": 672,
+    "max": 1229,
+    "quantity": 20
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-1044523",
+  "mapgenieId": 1044523,
+  "storeId": "26",
+  "title": "Trading Stall",
+  "place": "Halssius Apothecary",
+  "region": "Hernand",
+  "kind": "stall",
+  "position": [
+   838.2,
+   1644.3
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "ceramic",
+    "min": 221,
+    "max": 350,
+    "quantity": 37
+   },
+   {
+    "good": "ginseng",
+    "min": 312,
+    "max": 515,
+    "quantity": 50
+   },
+   {
+    "good": "glass",
+    "min": 365,
+    "max": 554,
+    "quantity": 26
+   }
+  ],
+  "buys": [
+   {
+    "good": "brimstone",
+    "min": 234,
+    "max": 450,
+    "quantity": 160
+   },
+   {
+    "good": "divineMushrooms",
+    "min": 34560,
+    "max": 48960,
+    "quantity": 1
+   },
+   {
+    "good": "honey",
+    "min": 213,
+    "max": 410,
+    "quantity": 150
+   },
+   {
+    "good": "nutritiousJerky",
+    "min": 337,
+    "max": 632,
+    "quantity": 150
+   },
+   {
+    "good": "sugar",
+    "min": 376,
+    "max": 707,
+    "quantity": 150
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-941019",
+  "mapgenieId": 941019,
+  "storeId": "107",
+  "title": "Trading Stall",
+  "place": "Hernand North Gate",
+  "region": "Hernand",
+  "kind": "stall",
+  "position": [
+   828.3,
+   1254.8
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "fish",
+    "min": 172,
+    "max": 284,
+    "quantity": 37
+   },
+   {
+    "good": "nutritiousJerky",
+    "min": 245,
+    "max": 388,
+    "quantity": 35
+   }
+  ],
+  "buys": [
+   {
+    "good": "armor",
+    "min": 713,
+    "max": 1339,
+    "quantity": 20
+   },
+   {
+    "good": "ceramic",
+    "min": 386,
+    "max": 699,
+    "quantity": 150
+   },
+   {
+    "good": "glass",
+    "min": 529,
+    "max": 958,
+    "quantity": 50
+   },
+   {
+    "good": "sword",
+    "min": 634,
+    "max": 1190,
+    "quantity": 20
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-942707",
+  "mapgenieId": 942707,
+  "storeId": "104",
+  "title": "Trading Stall",
+  "place": "Hernandian Ruins",
+  "region": "Hernand",
+  "kind": "stall",
+  "position": [
+   406.3,
+   1845.6
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "queenBeeHoneyExtract",
+    "min": 38400,
+    "max": 57600,
+    "quantity": 2
+   }
+  ],
+  "buys": [
+   {
+    "good": "fish",
+    "min": 310,
+    "max": 585,
+    "quantity": 150
+   },
+   {
+    "good": "flour",
+    "min": 216,
+    "max": 408,
+    "quantity": 200
+   },
+   {
+    "good": "ivory",
+    "min": 2400,
+    "max": 3840,
+    "quantity": 20
+   },
+   {
+    "good": "wine",
+    "min": 475,
+    "max": 898,
+    "quantity": 50
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943127",
+  "mapgenieId": 943127,
+  "storeId": "11",
+  "title": "Silvermoon Trade Group Trading Stall",
+  "place": "Inksworth Bindery",
+  "region": "Hernand",
+  "kind": "stall",
+  "position": [
+   591.1,
+   1713.1
+  ],
+  "unlock": "Available after allying with the [Silvermoon Trading Group](https://mapgenie.io/crimson-desert/maps/pywel?locationIds=547362).",
+  "faction": null,
+  "sells": [
+   {
+    "good": "lacquer",
+    "min": 298,
+    "max": 539,
+    "quantity": 37
+   },
+   {
+    "good": "paintings",
+    "min": 110,
+    "max": 210,
+    "quantity": 80
+   }
+  ],
+  "buys": [
+   {
+    "good": "carpets",
+    "min": 891,
+    "max": 1584,
+    "quantity": 20
+   },
+   {
+    "good": "honey",
+    "min": 230,
+    "max": 426,
+    "quantity": 150
+   },
+   {
+    "good": "pepper",
+    "min": 778,
+    "max": 1318,
+    "quantity": 150
+   },
+   {
+    "good": "sugar",
+    "min": 399,
+    "max": 730,
+    "quantity": 150
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943133",
+  "mapgenieId": 943133,
+  "storeId": "41",
+  "title": "Silvermoon Trade Group Trading Stall",
+  "place": "Karin Quarry",
+  "region": "Hernand",
+  "kind": "stall",
+  "position": [
+   765.2,
+   1469.9
+  ],
+  "unlock": "Available after allying with the [Silvermoon Trading Group](https://mapgenie.io/crimson-desert/maps/pywel?locationIds=547362).",
+  "faction": null,
+  "sells": [
+   {
+    "good": "flintKit",
+    "min": 143,
+    "max": 273,
+    "quantity": 60
+   },
+   {
+    "good": "glass",
+    "min": 252,
+    "max": 428,
+    "quantity": 27
+   },
+   {
+    "good": "pelt",
+    "min": 126,
+    "max": 242,
+    "quantity": 36
+   }
+  ],
+  "buys": [
+   {
+    "good": "cheese",
+    "min": 182,
+    "max": 338,
+    "quantity": 200
+   },
+   {
+    "good": "fish",
+    "min": 241,
+    "max": 447,
+    "quantity": 150
+   },
+   {
+    "good": "nutritiousJerky",
+    "min": 357,
+    "max": 653,
+    "quantity": 150
+   },
+   {
+    "good": "pricklyPearChocolate",
+    "min": 36550,
+    "max": 58050,
+    "quantity": 1
+   },
+   {
+    "good": "wine",
+    "min": 370,
+    "max": 686,
+    "quantity": 50
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-947481",
+  "mapgenieId": 947481,
+  "storeId": "9",
+  "title": "Trading Stall",
+  "place": "Mistwind Bandit Camp",
+  "region": "Hernand",
+  "kind": "stall",
+  "position": [
+   554.0,
+   1783.1
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "cannonPowder",
+    "min": 234,
+    "max": 450,
+    "quantity": 30
+   },
+   {
+    "good": "flintKit",
+    "min": 169,
+    "max": 325,
+    "quantity": 65
+   },
+   {
+    "good": "jade",
+    "min": 365,
+    "max": 661,
+    "quantity": 17
+   }
+  ],
+  "buys": [
+   {
+    "good": "ceramic",
+    "min": 414,
+    "max": 736,
+    "quantity": 150
+   },
+   {
+    "good": "fish",
+    "min": 241,
+    "max": 447,
+    "quantity": 150
+   },
+   {
+    "good": "pricklyPearChocolate",
+    "min": 47300,
+    "max": 79550,
+    "quantity": 1
+   },
+   {
+    "good": "tobacco",
+    "min": 1037,
+    "max": 1757,
+    "quantity": 30
+   },
+   {
+    "good": "wine",
+    "min": 370,
+    "max": 686,
+    "quantity": 50
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943131",
+  "mapgenieId": 943131,
+  "storeId": "7",
+  "title": "Goldleaf Merchant Guild Trading Stall",
+  "place": "North Hernand Fishing Dock",
+  "region": "Hernand",
+  "kind": "stall",
+  "position": [
+   526.4,
+   1454.6
+  ],
+  "unlock": "Available after allying with the Goldleaf Merchant Guild",
+  "faction": null,
+  "sells": [
+   {
+    "good": "cheese",
+    "min": 84,
+    "max": 162,
+    "quantity": 49
+   },
+   {
+    "good": "fish",
+    "min": 112,
+    "max": 215,
+    "quantity": 80
+   },
+   {
+    "good": "flour",
+    "min": 78,
+    "max": 150,
+    "quantity": 45
+   }
+  ],
+  "buys": [
+   {
+    "good": "clothArmor",
+    "min": 266,
+    "max": 494,
+    "quantity": 150
+   },
+   {
+    "good": "ivory",
+    "min": 2112,
+    "max": 3456,
+    "quantity": 20
+   },
+   {
+    "good": "jade",
+    "min": 798,
+    "max": 1459,
+    "quantity": 20
+   },
+   {
+    "good": "pelt",
+    "min": 272,
+    "max": 504,
+    "quantity": 150
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943136",
+  "mapgenieId": 943136,
+  "storeId": "14",
+  "title": "Trading Stall",
+  "place": "Pollengarth Apiary",
+  "region": "Hernand",
+  "kind": "stall",
+  "position": [
+   624.9,
+   1820.6
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "honey",
+    "min": 90,
+    "max": 172,
+    "quantity": 75
+   },
+   {
+    "good": "lacquer",
+    "min": 298,
+    "max": 539,
+    "quantity": 19
+   }
+  ],
+  "buys": [
+   {
+    "good": "fish",
+    "min": 241,
+    "max": 447,
+    "quantity": 150
+   },
+   {
+    "good": "flour",
+    "min": 168,
+    "max": 312,
+    "quantity": 200
+   },
+   {
+    "good": "pelt",
+    "min": 272,
+    "max": 504,
+    "quantity": 150
+   },
+   {
+    "good": "queenBeeHoneyExtract",
+    "min": 57600,
+    "max": 81600,
+    "quantity": 1
+   },
+   {
+    "good": "silk",
+    "min": 487,
+    "max": 905,
+    "quantity": 200
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943132",
+  "mapgenieId": 943132,
+  "storeId": "5",
+  "title": "Silvermoon Trading Group Trading Stall",
+  "place": "Riverward Outpost",
+  "region": "Hernand",
+  "kind": "stall",
+  "position": [
+   705.4,
+   1394.6
+  ],
+  "unlock": "Available after allying with the [Silvermoon Trading Group](https://mapgenie.io/crimson-desert/maps/pywel?locationIds=547362).",
+  "faction": null,
+  "sells": [
+   {
+    "good": "ceramic",
+    "min": 147,
+    "max": 267,
+    "quantity": 35
+   },
+   {
+    "good": "lacquer",
+    "min": 242,
+    "max": 465,
+    "quantity": 36
+   }
+  ],
+  "buys": [
+   {
+    "good": "gun",
+    "min": 938,
+    "max": 1673,
+    "quantity": 150
+   },
+   {
+    "good": "ivory",
+    "min": 2112,
+    "max": 3456,
+    "quantity": 20
+   },
+   {
+    "good": "jade",
+    "min": 798,
+    "max": 1459,
+    "quantity": 20
+   },
+   {
+    "good": "sugar",
+    "min": 399,
+    "max": 730,
+    "quantity": 150
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943126",
+  "mapgenieId": 943126,
+  "storeId": "8",
+  "title": "Silvermoon Trade Group Trading Stall",
+  "place": "Rodbel Fishing Dock",
+  "region": "Hernand",
+  "kind": "stall",
+  "position": [
+   750.7,
+   1607.5
+  ],
+  "unlock": "Available after allying with the [Silvermoon Trading Group](https://mapgenie.io/crimson-desert/maps/pywel?locationIds=547362).",
+  "faction": null,
+  "sells": [
+   {
+    "good": "fish",
+    "min": 172,
+    "max": 284,
+    "quantity": 80
+   },
+   {
+    "good": "paintings",
+    "min": 200,
+    "max": 330,
+    "quantity": 40
+   },
+   {
+    "good": "silk",
+    "min": 348,
+    "max": 574,
+    "quantity": 29
+   }
+  ],
+  "buys": [
+   {
+    "good": "bottledShip",
+    "min": 73920,
+    "max": 124320,
+    "quantity": 1
+   },
+   {
+    "good": "flintKit",
+    "min": 429,
+    "max": 806,
+    "quantity": 50
+   },
+   {
+    "good": "gun",
+    "min": 857,
+    "max": 1550,
+    "quantity": 30
+   },
+   {
+    "good": "jade",
+    "min": 752,
+    "max": 1414,
+    "quantity": 20
+   },
+   {
+    "good": "sugar",
+    "min": 376,
+    "max": 707,
+    "quantity": 150
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "cd-106",
+  "mapgenieId": null,
+  "storeId": "106",
+  "title": "Trading Stall",
+  "place": "Ruined Chapel Shelter",
+  "region": "Hernand",
+  "kind": "stall",
+  "position": [
+   819.4,
+   1942.1
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "codeOfSolumen",
+    "min": 69120,
+    "max": 103680,
+    "quantity": 1
+   }
+  ],
+  "buys": [
+   {
+    "good": "ivory",
+    "min": 2400,
+    "max": 3840,
+    "quantity": 20
+   },
+   {
+    "good": "jade",
+    "min": 1049,
+    "max": 1870,
+    "quantity": 20
+   },
+   {
+    "good": "lacquer",
+    "min": 1097,
+    "max": 1823,
+    "quantity": 20
+   },
+   {
+    "good": "wine",
+    "min": 475,
+    "max": 898,
+    "quantity": 50
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-940335",
+  "mapgenieId": 940335,
+  "storeId": "13",
+  "title": "Trading Stall",
+  "place": "Sunrise Plains Bandit Camp",
+  "region": "Hernand",
+  "kind": "stall",
+  "position": [
+   679.9,
+   1789.9
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "ginseng",
+    "min": 187,
+    "max": 374,
+    "quantity": 35
+   },
+   {
+    "good": "salt",
+    "min": 137,
+    "max": 238,
+    "quantity": 70
+   }
+  ],
+  "buys": [
+   {
+    "good": "brimstone",
+    "min": 324,
+    "max": 612,
+    "quantity": 190
+   },
+   {
+    "good": "ivory",
+    "min": 2400,
+    "max": 3840,
+    "quantity": 30
+   },
+   {
+    "good": "paintings",
+    "min": 460,
+    "max": 820,
+    "quantity": 180
+   },
+   {
+    "good": "silk",
+    "min": 626,
+    "max": 1183,
+    "quantity": 40
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943128",
+  "mapgenieId": 943128,
+  "storeId": "15",
+  "title": "Trading Stall",
+  "place": "Warspike North Gate",
+  "region": "Hernand",
+  "kind": "stall",
+  "position": [
+   498.8,
+   1616.1
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "telescope",
+    "min": 15360,
+    "max": 23040,
+    "quantity": 3
+   }
+  ],
+  "buys": [
+   {
+    "good": "brimstone",
+    "min": 252,
+    "max": 468,
+    "quantity": 160
+   },
+   {
+    "good": "carpets",
+    "min": 891,
+    "max": 1584,
+    "quantity": 20
+   },
+   {
+    "good": "ceramic",
+    "min": 414,
+    "max": 736,
+    "quantity": 150
+   },
+   {
+    "good": "sugar",
+    "min": 399,
+    "max": 730,
+    "quantity": 150
+   },
+   {
+    "good": "varnianWater",
+    "min": 78336,
+    "max": 124416,
+    "quantity": 1
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-1062842",
+  "mapgenieId": 1062842,
+  "storeId": null,
+  "title": "Island Trading Post",
+  "place": "Samora",
+  "region": "Islands",
+  "kind": "island",
+  "position": [
+   3236.7,
+   2001.6
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "blueCoralLamp",
+    "min": 18386,
+    "max": 18386,
+    "quantity": 11,
+    "observed": true
+   },
+   {
+    "good": "octopusleggedCandlestick",
+    "min": 12606,
+    "max": 12606,
+    "quantity": 17,
+    "observed": true
+   },
+   {
+    "good": "pearlRemembranceLamp",
+    "min": 41190,
+    "max": 41190,
+    "quantity": 8,
+    "observed": true
+   }
+  ],
+  "buys": [
+   {
+    "good": "flintKit",
+    "min": 4349,
+    "max": 4555,
+    "quantity": 250,
+    "observed": true
+   },
+   {
+    "good": "flour",
+    "min": 1542,
+    "max": 1822,
+    "quantity": 400,
+    "observed": true
+   },
+   {
+    "good": "premiumToolBundle",
+    "min": 255721,
+    "max": 255721,
+    "quantity": 2,
+    "observed": true
+   },
+   {
+    "good": "rockSalt",
+    "min": 81286,
+    "max": 85156,
+    "quantity": 3,
+    "observed": true
+   },
+   {
+    "good": "silk",
+    "min": 7170,
+    "max": 7537,
+    "quantity": 300,
+    "observed": true
+   }
+  ],
+  "royalRequests": [],
+  "npc": "Harris"
+ },
+ {
+  "id": "mg-1061564",
+  "mapgenieId": 1061564,
+  "storeId": null,
+  "title": "Island Trading Post",
+  "place": "Satyros Waterfall Village",
+  "region": "Islands",
+  "kind": "island",
+  "position": [
+   503.4,
+   3724.7
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "premiumMussels",
+    "min": 1866,
+    "max": 1866,
+    "quantity": 70,
+    "observed": true
+   },
+   {
+    "good": "premiumScallops",
+    "min": 2352,
+    "max": 2352,
+    "quantity": 160,
+    "observed": true
+   },
+   {
+    "good": "premiumSeaPineapples",
+    "min": 2033,
+    "max": 2033,
+    "quantity": 130,
+    "observed": true
+   }
+  ],
+  "buys": [
+   {
+    "good": "cheese",
+    "min": 1768,
+    "max": 1768,
+    "quantity": 400,
+    "observed": true
+   },
+   {
+    "good": "honey",
+    "min": 1523,
+    "max": 1523,
+    "quantity": 200,
+    "observed": true
+   },
+   {
+    "good": "pelt",
+    "min": 3536,
+    "max": 3536,
+    "quantity": 300,
+    "observed": true
+   },
+   {
+    "good": "wool",
+    "min": 1788,
+    "max": 1788,
+    "quantity": 200,
+    "observed": true
+   }
+  ],
+  "royalRequests": [],
+  "npc": "Killian"
+ },
+ {
+  "id": "cd-Shop_Trader_Xamaca",
+  "storeId": "Shop_Trader_Xamaca",
+  "mapgenieId": null,
+  "title": "Island Trading Post",
+  "place": "Xamaca Island",
+  "region": "Islands",
+  "kind": "island",
+  "position": [
+   1094.8,
+   3710.5
+  ],
+  "unlock": null,
+  "faction": "Free Trading",
+  "sells": [
+   {
+    "good": "kelpBundle",
+    "min": 2186,
+    "max": 2186,
+    "quantity": 160,
+    "observed": true
+   },
+   {
+    "good": "redSeaweedBundle",
+    "min": 1514,
+    "max": 1514,
+    "quantity": 160,
+    "observed": true
+   },
+   {
+    "good": "specialAbalone",
+    "min": 3398,
+    "max": 3398,
+    "quantity": 40,
+    "observed": true
+   }
+  ],
+  "buys": [
+   {
+    "good": "flintKit",
+    "min": 1954,
+    "max": 1954,
+    "quantity": 250,
+    "observed": true
+   },
+   {
+    "good": "flour",
+    "min": 1654,
+    "max": 1654,
+    "quantity": 200,
+    "observed": true
+   },
+   {
+    "good": "nutritiousJerky",
+    "min": 4171,
+    "max": 4171,
+    "quantity": 200,
+    "observed": true
+   },
+   {
+    "good": "pepper",
+    "min": 2880,
+    "max": 2880,
+    "quantity": 500,
+    "observed": true
+   },
+   {
+    "good": "premiumToolBundle",
+    "min": 80848,
+    "max": 80848,
+    "quantity": 3,
+    "observed": true
+   },
+   {
+    "good": "resin",
+    "min": 474822,
+    "max": 474822,
+    "quantity": 2,
+    "observed": true
+   },
+   {
+    "good": "sugar",
+    "min": 2238,
+    "max": 2238,
+    "quantity": 500,
+    "observed": true
+   }
+  ],
+  "royalRequests": [],
+  "npc": "Ludic"
+ },
+ {
+  "id": "mg-943333",
+  "mapgenieId": 943333,
+  "storeId": "53",
+  "title": "Pailune Trading Post",
+  "place": "Pailune Castle Rest Area",
+  "region": "Pailune",
+  "kind": "center",
+  "position": [
+   833.6,
+   879.4
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "brimstone",
+    "min": 144,
+    "max": 261,
+    "quantity": 100
+   },
+   {
+    "good": "carpets",
+    "min": 317,
+    "max": 574,
+    "quantity": 75
+   },
+   {
+    "good": "fish",
+    "min": 112,
+    "max": 215,
+    "quantity": 100
+   },
+   {
+    "good": "lacquer",
+    "min": 242,
+    "max": 465,
+    "quantity": 50
+   },
+   {
+    "good": "silk",
+    "min": 626,
+    "max": 922,
+    "quantity": 100
+   },
+   {
+    "good": "wool",
+    "min": 125,
+    "max": 226,
+    "quantity": 150
+   }
+  ],
+  "buys": [
+   {
+    "good": "cannonPowder",
+    "min": 630,
+    "max": 1152,
+    "quantity": 300
+   },
+   {
+    "good": "ceremonialBowl",
+    "min": 62016,
+    "max": 98496,
+    "quantity": 3
+   },
+   {
+    "good": "chainmail",
+    "min": 454,
+    "max": 842,
+    "quantity": 250
+   },
+   {
+    "good": "clothArmor",
+    "min": 266,
+    "max": 494,
+    "quantity": 750
+   },
+   {
+    "good": "flintKit",
+    "min": 364,
+    "max": 676,
+    "quantity": 250
+   },
+   {
+    "good": "ginseng",
+    "min": 702,
+    "max": 1248,
+    "quantity": 150
+   },
+   {
+    "good": "gunpowder",
+    "min": 588,
+    "max": 1075,
+    "quantity": 300
+   },
+   {
+    "good": "horseshoe",
+    "min": 395,
+    "max": 733,
+    "quantity": 250
+   },
+   {
+    "good": "jade",
+    "min": 1026,
+    "max": 1824,
+    "quantity": 100
+   },
+   {
+    "good": "premiumToolBundle",
+    "min": 46464,
+    "max": 78144,
+    "quantity": 3
+   },
+   {
+    "good": "rockSalt",
+    "min": 39168,
+    "max": 62208,
+    "quantity": 3
+   },
+   {
+    "good": "sugar",
+    "min": 513,
+    "max": 912,
+    "quantity": 750
+   },
+   {
+    "good": "tobacco",
+    "min": 821,
+    "max": 1411,
+    "quantity": 150
+   },
+   {
+    "good": "whiteDeerHide",
+    "min": 86400,
+    "max": 122400,
+    "quantity": 3
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-1055026",
+  "mapgenieId": 1055026,
+  "storeId": "51",
+  "title": "Trading Center",
+  "place": "Tangled Root Hideout",
+  "region": "Pailune",
+  "kind": "center",
+  "position": [
+   820.2,
+   739.0
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "carpets",
+    "min": 317,
+    "max": 574,
+    "quantity": 15
+   },
+   {
+    "good": "nutritiousJerky",
+    "min": 133,
+    "max": 255,
+    "quantity": 35
+   },
+   {
+    "good": "pelt",
+    "min": 126,
+    "max": 242,
+    "quantity": 75
+   }
+  ],
+  "buys": [
+   {
+    "good": "ginseng",
+    "min": 702,
+    "max": 1248,
+    "quantity": 30
+   },
+   {
+    "good": "glass",
+    "min": 907,
+    "max": 1537,
+    "quantity": 20
+   },
+   {
+    "good": "horseshoe",
+    "min": 395,
+    "max": 733,
+    "quantity": 50
+   },
+   {
+    "good": "pepper",
+    "min": 616,
+    "max": 1058,
+    "quantity": 150
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-938344",
+  "mapgenieId": 938344,
+  "storeId": "39",
+  "title": "Trading Center",
+  "place": "Twinpath Western Hearth",
+  "region": "Pailune",
+  "kind": "center",
+  "position": [
+   802.0,
+   1122.2
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "gunpowder",
+    "min": 269,
+    "max": 487,
+    "quantity": 27
+   },
+   {
+    "good": "ivory",
+    "min": 1008,
+    "max": 1440,
+    "quantity": 20
+   }
+  ],
+  "buys": [
+   {
+    "good": "horseshoe",
+    "min": 367,
+    "max": 705,
+    "quantity": 50
+   },
+   {
+    "good": "paintings",
+    "min": 420,
+    "max": 760,
+    "quantity": 150
+   },
+   {
+    "good": "pepper",
+    "min": 572,
+    "max": 1015,
+    "quantity": 150
+   },
+   {
+    "good": "salt",
+    "min": 382,
+    "max": 677,
+    "quantity": 200
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "cd-50",
+  "mapgenieId": null,
+  "storeId": "50",
+  "title": "Trading Stall",
+  "place": "Beast Hunter's Camp",
+  "region": "Pailune",
+  "kind": "stall",
+  "position": [
+   702.9,
+   710.2
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "ceramic",
+    "min": 120,
+    "max": 230,
+    "quantity": 38
+   },
+   {
+    "good": "paintings",
+    "min": 160,
+    "max": 290,
+    "quantity": 28
+   }
+  ],
+  "buys": [
+   {
+    "good": "brimstone",
+    "min": 315,
+    "max": 576,
+    "quantity": 160
+   },
+   {
+    "good": "flintKit",
+    "min": 364,
+    "max": 676,
+    "quantity": 50
+   },
+   {
+    "good": "ginseng",
+    "min": 702,
+    "max": 1248,
+    "quantity": 30
+   },
+   {
+    "good": "wine",
+    "min": 752,
+    "max": 1294,
+    "quantity": 50
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "cd-35",
+  "mapgenieId": null,
+  "storeId": "35",
+  "title": "Trading Stall",
+  "place": "Beighen Candlery",
+  "region": "Pailune",
+  "kind": "stall",
+  "position": [
+   914.4,
+   1062.9
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "lacquer",
+    "min": 372,
+    "max": 614,
+    "quantity": 18
+   },
+   {
+    "good": "silk",
+    "min": 418,
+    "max": 661,
+    "quantity": 28
+   }
+  ],
+  "buys": [
+   {
+    "good": "flintKit",
+    "min": 338,
+    "max": 650,
+    "quantity": 50
+   },
+   {
+    "good": "ginseng",
+    "min": 655,
+    "max": 1186,
+    "quantity": 30
+   },
+   {
+    "good": "tobacco",
+    "min": 763,
+    "max": 1354,
+    "quantity": 30
+   },
+   {
+    "good": "wine",
+    "min": 343,
+    "max": 660,
+    "quantity": 50
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-947477",
+  "mapgenieId": 947477,
+  "storeId": "44",
+  "title": "Trading Stall",
+  "place": "Calphade North Gate",
+  "region": "Pailune",
+  "kind": "stall",
+  "position": [
+   467.1,
+   1120.5
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "horseshoe",
+    "min": 282,
+    "max": 465,
+    "quantity": 35
+   },
+   {
+    "good": "pelt",
+    "min": 194,
+    "max": 320,
+    "quantity": 29
+   }
+  ],
+  "buys": [
+   {
+    "good": "armor",
+    "min": 713,
+    "max": 1339,
+    "quantity": 20
+   },
+   {
+    "good": "fish",
+    "min": 224,
+    "max": 430,
+    "quantity": 150
+   },
+   {
+    "good": "nutritiousJerky",
+    "min": 265,
+    "max": 510,
+    "quantity": 150
+   },
+   {
+    "good": "pearl",
+    "min": 52800,
+    "max": 88800,
+    "quantity": 1
+   },
+   {
+    "good": "sword",
+    "min": 634,
+    "max": 1190,
+    "quantity": 20
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "cd-118",
+  "mapgenieId": null,
+  "storeId": "118",
+  "title": "Trading Stall",
+  "place": "Dangsan Tree",
+  "region": "Pailune",
+  "kind": "stall",
+  "position": [
+   929.9,
+   761.7
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "lightningstruckJujubeTree",
+    "min": 53760,
+    "max": 80640,
+    "quantity": 1
+   }
+  ],
+  "buys": [
+   {
+    "good": "brimstone",
+    "min": 324,
+    "max": 612,
+    "quantity": 160
+   },
+   {
+    "good": "flintKit",
+    "min": 468,
+    "max": 884,
+    "quantity": 50
+   },
+   {
+    "good": "horseshoe",
+    "min": 508,
+    "max": 959,
+    "quantity": 50
+   },
+   {
+    "good": "pelt",
+    "min": 349,
+    "max": 660,
+    "quantity": 150
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-947370",
+  "mapgenieId": 947370,
+  "storeId": "37",
+  "title": "Trading Stall",
+  "place": "Denn River Bandit Camp",
+  "region": "Pailune",
+  "kind": "stall",
+  "position": [
+   889.9,
+   1066.0
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "honey",
+    "min": 197,
+    "max": 312,
+    "quantity": 48
+   },
+   {
+    "good": "nutritiousJerky",
+    "min": 204,
+    "max": 337,
+    "quantity": 35
+   }
+  ],
+  "buys": [
+   {
+    "good": "cannonPowder",
+    "min": 594,
+    "max": 1116,
+    "quantity": 60
+   },
+   {
+    "good": "gun",
+    "min": 857,
+    "max": 1550,
+    "quantity": 30
+   },
+   {
+    "good": "jade",
+    "min": 1528,
+    "max": 2645,
+    "quantity": 20
+   },
+   {
+    "good": "pelt",
+    "min": 320,
+    "max": 601,
+    "quantity": 30
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943294",
+  "mapgenieId": 943294,
+  "storeId": "38",
+  "title": "Trading Stall",
+  "place": "Forest Altar",
+  "region": "Pailune",
+  "kind": "stall",
+  "position": [
+   843.8,
+   994.1
+  ],
+  "unlock": "Available after Pailune is liberated",
+  "faction": null,
+  "sells": [
+   {
+    "good": "carpets",
+    "min": 317,
+    "max": 574,
+    "quantity": 20
+   },
+   {
+    "good": "sword",
+    "min": 307,
+    "max": 557,
+    "quantity": 18
+   }
+  ],
+  "buys": [
+   {
+    "good": "cannonPowder",
+    "min": 630,
+    "max": 1152,
+    "quantity": 60
+   },
+   {
+    "good": "codeOfSolumen",
+    "min": 146880,
+    "max": 233280,
+    "quantity": 1
+   },
+   {
+    "good": "gun",
+    "min": 918,
+    "max": 1632,
+    "quantity": 30
+   },
+   {
+    "good": "horseshoe",
+    "min": 395,
+    "max": 733,
+    "quantity": 50
+   },
+   {
+    "good": "paintings",
+    "min": 450,
+    "max": 800,
+    "quantity": 150
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-943223",
+  "mapgenieId": 943223,
+  "storeId": "47",
+  "title": "Trading Stall",
+  "place": "Fort Askelund Gate",
+  "region": "Pailune",
+  "kind": "stall",
+  "position": [
+   569.4,
+   872.8
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "glowingMushroom",
+    "min": 5120,
+    "max": 7680,
+    "quantity": 3
+   }
+  ],
+  "buys": [
+   {
+    "good": "honey",
+    "min": 287,
+    "max": 525,
+    "quantity": 150
+   },
+   {
+    "good": "ivory",
+    "min": 1728,
+    "max": 2928,
+    "quantity": 20
+   },
+   {
+    "good": "jade",
+    "min": 1026,
+    "max": 1824,
+    "quantity": 20
+   },
+   {
+    "good": "sugar",
+    "min": 513,
+    "max": 912,
+    "quantity": 150
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-955997",
+  "mapgenieId": 955997,
+  "storeId": "116",
+  "title": "Trading Stall",
+  "place": "Frost Camp",
+  "region": "Pailune",
+  "kind": "stall",
+  "position": [
+   662.1,
+   971.4
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "frostGhostsTear",
+    "min": 65280,
+    "max": 97920,
+    "quantity": 1
+   }
+  ],
+  "buys": [
+   {
+    "good": "cannonPowder",
+    "min": 828,
+    "max": 1476,
+    "quantity": 60
+   },
+   {
+    "good": "cheese",
+    "min": 488,
+    "max": 780,
+    "quantity": 200
+   },
+   {
+    "good": "gun",
+    "min": 1204,
+    "max": 1999,
+    "quantity": 30
+   },
+   {
+    "good": "pepper",
+    "min": 810,
+    "max": 1296,
+    "quantity": 150
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-941401",
+  "mapgenieId": 941401,
+  "storeId": "119",
+  "title": "Trading Stall",
+  "place": "Halbert Harpoonery",
+  "region": "Pailune",
+  "kind": "stall",
+  "position": [
+   802.8,
+   686.2
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "resin",
+    "min": 23072,
+    "max": 34608,
+    "quantity": 3
+   }
+  ],
+  "buys": [
+   {
+    "good": "brimstone",
+    "min": 414,
+    "max": 738,
+    "quantity": 160
+   },
+   {
+    "good": "flintKit",
+    "min": 468,
+    "max": 884,
+    "quantity": 50
+   },
+   {
+    "good": "ginseng",
+    "min": 920,
+    "max": 1529,
+    "quantity": 30
+   },
+   {
+    "good": "pepper",
+    "min": 810,
+    "max": 1296,
+    "quantity": 150
+   },
+   {
+    "good": "windupTableClock",
+    "min": 168960,
+    "max": 284160,
+    "quantity": 1
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-955705",
+  "mapgenieId": 955705,
+  "storeId": "48",
+  "title": "Trading Stall",
+  "place": "Moss Hollow Cabin",
+  "region": "Pailune",
+  "kind": "stall",
+  "position": [
+   541.0,
+   775.7
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "glowingMushroom",
+    "min": 5120,
+    "max": 7680,
+    "quantity": 3
+   }
+  ],
+  "buys": [
+   {
+    "good": "cheese",
+    "min": 299,
+    "max": 533,
+    "quantity": 200
+   },
+   {
+    "good": "flour",
+    "min": 276,
+    "max": 492,
+    "quantity": 200
+   },
+   {
+    "good": "silk",
+    "min": 800,
+    "max": 1427,
+    "quantity": 30
+   },
+   {
+    "good": "wool",
+    "min": 359,
+    "max": 640,
+    "quantity": 200
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-955715",
+  "mapgenieId": 955715,
+  "storeId": "52",
+  "title": "Trading Stall",
+  "place": "Odeck Floodgate",
+  "region": "Pailune",
+  "kind": "stall",
+  "position": [
+   649.6,
+   688.9
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "fish",
+    "min": 172,
+    "max": 284,
+    "quantity": 60
+   },
+   {
+    "good": "pelt",
+    "min": 281,
+    "max": 427,
+    "quantity": 25
+   },
+   {
+    "good": "tobacco",
+    "min": 288,
+    "max": 475,
+    "quantity": 27
+   }
+  ],
+  "buys": [
+   {
+    "good": "ceremonialBowl",
+    "min": 80256,
+    "max": 134976,
+    "quantity": 1
+   },
+   {
+    "good": "chainmail",
+    "min": 421,
+    "max": 810,
+    "quantity": 150
+   },
+   {
+    "good": "clothArmor",
+    "min": 247,
+    "max": 475,
+    "quantity": 150
+   },
+   {
+    "good": "horseshoe",
+    "min": 367,
+    "max": 705,
+    "quantity": 50
+   },
+   {
+    "good": "ivory",
+    "min": 1608,
+    "max": 2784,
+    "quantity": 20
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "cd-46",
+  "mapgenieId": null,
+  "storeId": "46",
+  "title": "Trading Stall",
+  "place": "Ridgehunter Tannery",
+  "region": "Pailune",
+  "kind": "stall",
+  "position": [
+   526.9,
+   942.2
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "glowingMushroom",
+    "min": 5120,
+    "max": 7680,
+    "quantity": 3
+   }
+  ],
+  "buys": [
+   {
+    "good": "ivory",
+    "min": 1728,
+    "max": 2928,
+    "quantity": 20
+   },
+   {
+    "good": "jade",
+    "min": 1026,
+    "max": 1824,
+    "quantity": 20
+   },
+   {
+    "good": "silk",
+    "min": 609,
+    "max": 1114,
+    "quantity": 30
+   },
+   {
+    "good": "wool",
+    "min": 273,
+    "max": 499,
+    "quantity": 200
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-1053044",
+  "mapgenieId": 1053044,
+  "storeId": "117",
+  "title": "Trading Stall",
+  "place": "Skoghorn Dock",
+  "region": "Pailune",
+  "kind": "stall",
+  "position": [
+   317.0,
+   944.7
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "brimstoneCrystal",
+    "min": 34560,
+    "max": 51840,
+    "quantity": 2
+   }
+  ],
+  "buys": [
+   {
+    "good": "nutritiousJerky",
+    "min": 367,
+    "max": 694,
+    "quantity": 150
+   },
+   {
+    "good": "pelt",
+    "min": 349,
+    "max": 660,
+    "quantity": 150
+   },
+   {
+    "good": "tobacco",
+    "min": 1080,
+    "max": 1728,
+    "quantity": 30
+   },
+   {
+    "good": "wool",
+    "min": 359,
+    "max": 640,
+    "quantity": 200
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-947480",
+  "mapgenieId": 947480,
+  "storeId": "45",
+  "title": "Trading Stall",
+  "place": "Snowy Plains Hearth",
+  "region": "Pailune",
+  "kind": "stall",
+  "position": [
+   399.4,
+   1058.9
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "carpets",
+    "min": 396,
+    "max": 673,
+    "quantity": 17
+   },
+   {
+    "good": "ivory",
+    "min": 912,
+    "max": 1368,
+    "quantity": 19
+   }
+  ],
+  "buys": [
+   {
+    "good": "ceramic",
+    "min": 304,
+    "max": 570,
+    "quantity": 150
+   },
+   {
+    "good": "glass",
+    "min": 529,
+    "max": 958,
+    "quantity": 50
+   },
+   {
+    "good": "honey",
+    "min": 271,
+    "max": 508,
+    "quantity": 150
+   },
+   {
+    "good": "rockSalt",
+    "min": 50688,
+    "max": 85248,
+    "quantity": 1
+   },
+   {
+    "good": "sugar",
+    "min": 479,
+    "max": 866,
+    "quantity": 150
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-995765",
+  "mapgenieId": 995765,
+  "storeId": "40",
+  "title": "Trading Stall",
+  "place": "Trovak Camp",
+  "region": "Pailune",
+  "kind": "stall",
+  "position": [
+   596.2,
+   1225.7
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "cheese",
+    "min": 130,
+    "max": 214,
+    "quantity": 46
+   },
+   {
+    "good": "sugar",
+    "min": 479,
+    "max": 684,
+    "quantity": 35
+   }
+  ],
+  "buys": [
+   {
+    "good": "ivory",
+    "min": 1992,
+    "max": 3312,
+    "quantity": 20
+   },
+   {
+    "good": "jade",
+    "min": 752,
+    "max": 1414,
+    "quantity": 20
+   },
+   {
+    "good": "silk",
+    "min": 452,
+    "max": 870,
+    "quantity": 30
+   },
+   {
+    "good": "wool",
+    "min": 203,
+    "max": 390,
+    "quantity": 200
+   }
+  ],
+  "royalRequests": []
+ },
+ {
+  "id": "mg-960073",
+  "mapgenieId": 960073,
+  "storeId": "49",
+  "title": "Trading Stall",
+  "place": "Wolfsnare Trapsmith",
+  "region": "Pailune",
+  "kind": "stall",
+  "position": [
+   776.2,
+   774.9
+  ],
+  "unlock": null,
+  "faction": null,
+  "sells": [
+   {
+    "good": "cheese",
+    "min": 104,
+    "max": 188,
+    "quantity": 49
+   },
+   {
+    "good": "flour",
+    "min": 96,
+    "max": 174,
+    "quantity": 49
+   },
+   {
+    "good": "nutritiousJerky",
+    "min": 112,
+    "max": 214,
+    "quantity": 95
+   }
+  ],
+  "buys": [
+   {
+    "good": "clothArmor",
+    "min": 266,
+    "max": 494,
+    "quantity": 150
+   },
+   {
+    "good": "flintKit",
+    "min": 364,
+    "max": 676,
+    "quantity": 50
+   },
+   {
+    "good": "horseshoe",
+    "min": 395,
+    "max": 733,
+    "quantity": 50
+   },
+   {
+    "good": "ivory",
+    "min": 1728,
+    "max": 2928,
+    "quantity": 20
+   },
+   {
+    "good": "scorpionInAmber",
+    "min": 103488,
+    "max": 174048,
+    "quantity": 1
+   }
+  ],
+  "royalRequests": []
+ }
+]

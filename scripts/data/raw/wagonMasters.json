@@ -1,0 +1,112 @@
+[
+  {
+    "id": "her",
+    "place": "Hernand",
+    "npc": "Roger",
+    "world": [
+      -10713.571,
+      -3679.8027
+    ],
+    "region": "Hernand"
+  },
+  {
+    "id": "velluaport",
+    "place": "Vellua Dock",
+    "npc": "Jurian",
+    "world": [
+      -10498.547,
+      -6140.465
+    ],
+    "region": "Hernand"
+  },
+  {
+    "id": "dem",
+    "place": "Demeniss",
+    "npc": "Stephen",
+    "world": [
+      -7754.82,
+      -3287.6853
+    ],
+    "region": "Demeniss"
+  },
+  {
+    "id": "demport",
+    "place": "Demeniss Port",
+    "npc": "Holden",
+    "world": [
+      -7078.915,
+      -3945.338
+    ],
+    "region": "Demeniss"
+  },
+  {
+    "id": "del",
+    "place": "Delesyia",
+    "npc": "Devella",
+    "world": [
+      -4490.062,
+      -4108.4014
+    ],
+    "region": "Delesyia"
+  },
+  {
+    "id": "stonewarport",
+    "place": "Stoneward Harbor",
+    "npc": "Camillo",
+    "world": [
+      -5194.3,
+      -5340.453
+    ],
+    "region": "Delesyia"
+  },
+  {
+    "id": "kwe",
+    "place": "Pailune",
+    "npc": "Vancel",
+    "world": [
+      -9792.403,
+      243.67024
+    ],
+    "region": "Pailune"
+  },
+  {
+    "id": "tom",
+    "place": "Tommaso",
+    "npc": "Murray",
+    "world": [
+      -6171.4697,
+      -966.6452
+    ],
+    "region": "Crimson Desert"
+  },
+  {
+    "id": "des",
+    "place": "Urdavah",
+    "npc": "Barton",
+    "world": [
+      -6594.236,
+      246.51015
+    ],
+    "region": "Crimson Desert"
+  },
+  {
+    "id": "var",
+    "place": "Varnia",
+    "npc": "Nasr",
+    "world": [
+      -3616.2878,
+      3590.4578
+    ],
+    "region": "Crimson Desert"
+  },
+  {
+    "id": "camp",
+    "place": "Greymane Camp",
+    "npc": "Brice",
+    "region": "Hernand",
+    "latLng": [
+      0.7899176011,
+      -0.6882968045
+    ]
+  }
+]

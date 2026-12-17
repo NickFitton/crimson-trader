@@ -1,0 +1,123 @@
+[
+  {
+    "id": "wagon-her",
+    "kind": "wagon",
+    "npc": "Roger",
+    "place": "Hernand",
+    "region": "Hernand",
+    "position": [
+      669.8,
+      1560.1
+    ]
+  },
+  {
+    "id": "wagon-velluaport",
+    "kind": "wagon",
+    "npc": "Jurian",
+    "place": "Vellua Dock",
+    "region": "Hernand",
+    "position": [
+      710.3,
+      2007.4
+    ]
+  },
+  {
+    "id": "wagon-dem",
+    "kind": "wagon",
+    "npc": "Stephen",
+    "place": "Demeniss",
+    "region": "Demeniss",
+    "position": [
+      1208.2,
+      1493.1
+    ]
+  },
+  {
+    "id": "wagon-demport",
+    "kind": "wagon",
+    "npc": "Holden",
+    "place": "Demeniss Port",
+    "region": "Demeniss",
+    "position": [
+      1331.6,
+      1613.5
+    ]
+  },
+  {
+    "id": "wagon-del",
+    "kind": "wagon",
+    "npc": "Devella",
+    "place": "Delesyia",
+    "region": "Delesyia",
+    "position": [
+      1803.0,
+      1646.9
+    ]
+  },
+  {
+    "id": "wagon-stonewarport",
+    "kind": "wagon",
+    "npc": "Camillo",
+    "place": "Stoneward Harbor",
+    "region": "Delesyia",
+    "position": [
+      1675.5,
+      1869.7
+    ]
+  },
+  {
+    "id": "wagon-kwe",
+    "kind": "wagon",
+    "npc": "Vancel",
+    "place": "Pailune",
+    "region": "Pailune",
+    "position": [
+      835.2,
+      848.8
+    ]
+  },
+  {
+    "id": "wagon-tom",
+    "kind": "wagon",
+    "npc": "Murray",
+    "place": "Tommaso",
+    "region": "Crimson Desert",
+    "position": [
+      1495.1,
+      1073.8
+    ]
+  },
+  {
+    "id": "wagon-des",
+    "kind": "wagon",
+    "npc": "Barton",
+    "place": "Urdavah",
+    "region": "Crimson Desert",
+    "position": [
+      1417.4,
+      852.8
+    ]
+  },
+  {
+    "id": "wagon-var",
+    "kind": "wagon",
+    "npc": "Nasr",
+    "place": "Varnia",
+    "region": "Crimson Desert",
+    "position": [
+      1957.7,
+      249.6
+    ]
+  },
+  {
+    "id": "wagon-camp",
+    "kind": "wagon",
+    "npc": "Brice",
+    "place": "Greymane Camp",
+    "region": "Hernand",
+    "position": [
+      711.4,
+      1691.2
+    ]
+  }
+]
