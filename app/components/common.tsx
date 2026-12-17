@@ -1,0 +1,151 @@
+"use client";
+
+import {
+  Select,
+  SelectContent,
+  SelectGroup,
+  SelectItem,
+  SelectLabel,
+  SelectTrigger,
+  SelectValue,
+} from "@/components/ui/select";
+import { cn } from "@/lib/utils";
+
+import { goodsByKey, priceBand } from "../data/goods";
+import {
+  kindColors,
+  kindLabels,
+  type Region,
+  type Trader,
+  traderLabel,
+  traders,
+} from "../data/traders";
+
+const REGION_ORDER: Region[] = [
+  "Hernand",
+  "Demeniss",
+  "Delesyia",
+  "Pailune",
+  "Crimson Desert",
+  "Islands",
+];
+
+/** Metres per pixel of the 2500 px map, from the fit between game world coordinates and the map. */
+export const METRES_PER_MAP_PIXEL = 5.5;
+
+export const formatDistance = (distance: number) => {
+  if (!Number.isFinite(distance)) {
+    return "no road";
+  }
+  const km = (distance * METRES_PER_MAP_PIXEL) / 1000;
+  return `${km < 10 ? km.toFixed(1) : Math.round(km)} km`;
+};
+
+export const formatSilver = (value: number) => Math.round(value).toLocaleString();
+
+export const formatRange = (key: string) => {
+  const info = goodsByKey.get(key);
+  if (!info || (info.minPrice === null && info.maxPrice === null)) {
+    return null;
+  }
+  return `${info.minPrice?.toLocaleString() ?? "?"}–${info.maxPrice?.toLocaleString() ?? "?"}`;
+};
+
+export const KindDot = ({
+  trader,
+  className,
+}: {
+  trader: Pick<Trader, "kind">;
+  className?: string;
+}) => (
+  <span
+    className={cn(
+      "inline-block size-2.5 shrink-0 rounded-full border border-white shadow",
+      className,
+    )}
+    style={{ background: kindColors[trader.kind] }}
+    title={kindLabels[trader.kind]}
+  />
+);
+
+export const TraderSelect = ({
+  value,
+  onChange,
+  placeholder = "Choose a trader",
+  includeStalls = true,
+  className,
+}: {
+  value: string | null;
+  onChange: (traderId: string) => void;
+  placeholder?: string;
+  includeStalls?: boolean;
+  className?: string;
+}) => (
+  <Select value={value ?? undefined} onValueChange={onChange}>
+    <SelectTrigger className={cn("w-full", className)}>
+      <SelectValue placeholder={placeholder} />
+    </SelectTrigger>
+    <SelectContent position="popper" className="max-h-80">
+      {REGION_ORDER.map((region) => {
+        const options = traders
+          .filter(
+            (trader) => trader.region === region && (includeStalls || trader.kind !== "stall"),
+          )
+          .sort(
+            (left, right) =>
+              kindRank(left) - kindRank(right) ||
+              traderLabel(left).localeCompare(traderLabel(right)),
+          );
+        if (options.length === 0) {
+          return null;
+        }
+        return (
+          <SelectGroup key={region}>
+            <SelectLabel>{region}</SelectLabel>
+            {options.map((trader) => (
+              <SelectItem key={trader.id} value={trader.id}>
+                <KindDot trader={trader} />
+                {traderLabel(trader)}
+              </SelectItem>
+            ))}
+          </SelectGroup>
+        );
+      })}
+    </SelectContent>
+  </Select>
+);
+
+const kindRank = (trader: Trader) =>
+  ({ royal: 0, center: 1, specialist: 2, manager: 3, island: 4, stall: 5 })[trader.kind];
+
+export const PriceHint = ({ good, price }: { good: string; price: number | null }) => {
+  const range = formatRange(good);
+  const band = priceBand(good, price);
+  if (!range) {
+    return null;
+  }
+  return (
+    <span
+      className={cn(
+        "text-[10px] leading-tight text-muted-foreground",
+        band === "outside" && "font-medium text-destructive",
+        band === "low" && "text-emerald-700",
+        band === "high" && "text-amber-700",
+      )}
+      title={
+        band === "outside"
+          ? "Outside the documented price range — double-check this entry"
+          : "Documented price range"
+      }
+    >
+      {range}
+      {band === "outside"
+        ? " · check"
+        : band === "low"
+          ? " · cheap"
+          : band === "high"
+            ? " · dear"
+            : ""}
+    </span>
+  );
+};

@@ -1,0 +1,2993 @@
+[
+  {
+    "name": "Flour",
+    "packagedName": "Packaged Flour",
+    "tier": "regular",
+    "addedIn": "launch",
+    "basePrice": 120,
+    "minPrice": 66,
+    "maxPrice": 696,
+    "royalPriceNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~960 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 200-300; Demeniss 200-300; Varnia 200-300; Delesyia 200-300. Since 2.07.02 royal trading opens every 3 days (was 7).",
+    "stackSize": 100,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 66-252 across 12 post(s) (per-post range = base x post min/max multiplier; stock 45-150 per 7-day refresh). Trading posts BUY it from you at 168-696 across 16 post(s) (purchase cap 60-1000 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117",
+      "https://thegameswiki.com/crimson-desert/wiki/food-ingredients",
+      "https://www.gamerguides.com/crimson-desert/database/trade-goods/packaged",
+      "https://thegameswiki.com/crimson-desert/wiki/trade-managers"
+    ],
+    "confidence": "high",
+    "internalKey": "Flour",
+    "buyFromPost": {
+      "min": 66,
+      "max": 252,
+      "posts": 12,
+      "qtyPerRefresh": [
+        45,
+        150
+      ]
+    },
+    "sellToPost": {
+      "min": 168,
+      "max": 696,
+      "posts": 16,
+      "qtyPerRefresh": [
+        60,
+        1000
+      ]
+    },
+    "royalDeliveryLimits": {
+      "Hernand": [
+        200,
+        300
+      ],
+      "Demeniss": [
+        200,
+        300
+      ],
+      "Varnia": [
+        200,
+        300
+      ],
+      "Delesyia": [
+        200,
+        300
+      ]
+    }
+  },
+  {
+    "name": "Cheese",
+    "packagedName": "Packaged Cheese",
+    "tier": "regular",
+    "addedIn": "launch",
+    "basePrice": 130,
+    "minPrice": 78,
+    "maxPrice": 780,
+    "royalPriceNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~1040 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 150-250; Demeniss 150-200; Varnia 150-250; Delesyia 150-250. Since 2.07.02 royal trading opens every 3 days (was 7).",
+    "stackSize": 100,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 78-338 across 12 post(s) (per-post range = base x post min/max multiplier; stock 29-150 per 7-day refresh). Trading posts BUY it from you at 130-780 across 22 post(s) (purchase cap 200-1000 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations). Unpackaged item name: Well-Aged Cheese. Observed (whisperofthehouse): bought 150 at 118 (fits Goldleaf Guildhouse 84-162, stock 150); Varnia royal post showed 1,000.",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117",
+      "https://thegameswiki.com/crimson-desert/wiki/food-ingredients",
+      "https://www.gamerguides.com/crimson-desert/database/trade-goods/packaged",
+      "https://whisperofthehouse.com/crimson-desert/trading-guide",
+      "https://thegameswiki.com/crimson-desert/wiki/trade-managers"
+    ],
+    "confidence": "high",
+    "internalKey": "Cheese",
+    "buyFromPost": {
+      "min": 78,
+      "max": 338,
+      "posts": 12,
+      "qtyPerRefresh": [
+        29,
+        150
+      ]
+    },
+    "sellToPost": {
+      "min": 130,
+      "max": 780,
+      "posts": 22,
+      "qtyPerRefresh": [
+        200,
+        1000
+      ]
+    },
+    "royalDeliveryLimits": {
+      "Hernand": [
+        150,
+        250
+      ],
+      "Demeniss": [
+        150,
+        200
+      ],
+      "Varnia": [
+        150,
+        250
+      ],
+      "Delesyia": [
+        150,
+        250
+      ]
+    }
+  },
+  {
+    "name": "Salt",
+    "packagedName": "Packaged Salt",
+    "tier": "regular",
+    "addedIn": "launch",
+    "basePrice": 144,
+    "minPrice": 79,
+    "maxPrice": 677,
+    "royalPriceNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~1152 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 150-250; Demeniss 150-250; Varnia 150-250; Delesyia 150-250. Since 2.07.02 royal trading opens every 3 days (was 7).",
+    "stackSize": 100,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 79-382 across 12 post(s) (per-post range = base x post min/max multiplier; stock 15-150 per 7-day refresh). Trading posts BUY it from you at 202-677 across 16 post(s) (purchase cap 200-250 before refresh). 6 additional post(s) buy it below base (43-72); excluded from maxPrice/sell range. minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations). Unpackaged item name: Finely Ground Salt. Observed (whisperofthehouse, Aug 2026): bought 151 at a Trading Center = 22% below reference (fits Goldleaf Guildhouse 144-245, mid 194.5); sold 150 at 563 = ~25% above reference (fits Calphade posts 324-576, mid 450).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117",
+      "https://thegameswiki.com/crimson-desert/wiki/food-ingredients",
+      "https://www.gamerguides.com/crimson-desert/database/trade-goods/packaged",
+      "https://whisperofthehouse.com/crimson-desert/trading-guide"
+    ],
+    "confidence": "high",
+    "internalKey": "Salt",
+    "buyFromPost": {
+      "min": 79,
+      "max": 382,
+      "posts": 12,
+      "qtyPerRefresh": [
+        15,
+        150
+      ]
+    },
+    "sellToPost": {
+      "min": 202,
+      "max": 677,
+      "posts": 16,
+      "qtyPerRefresh": [
+        200,
+        250
+      ]
+    },
+    "royalDeliveryLimits": {
+      "Hernand": [
+        150,
+        250
+      ],
+      "Demeniss": [
+        150,
+        250
+      ],
+      "Varnia": [
+        150,
+        250
+      ],
+      "Delesyia": [
+        150,
+        250
+      ]
+    }
+  },
+  {
+    "name": "Wool",
+    "packagedName": "Packaged Wool",
+    "tier": "regular",
+    "addedIn": "launch",
+    "basePrice": 156,
+    "minPrice": 94,
+    "maxPrice": 764,
+    "royalPriceNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~1248 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 100-150; Demeniss 100-150; Varnia 100-150; Delesyia 200-300. Since 2.07.02 royal trading opens every 3 days (was 7).",
+    "stackSize": 100,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 94-296 across 6 post(s) (per-post range = base x post min/max multiplier; stock 38-150 per 7-day refresh). Trading posts BUY it from you at 203-764 across 25 post(s) (purchase cap 50-1000 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117",
+      "https://thegameswiki.com/crimson-desert/wiki/food-ingredients",
+      "https://www.gamerguides.com/crimson-desert/database/trade-goods/packaged"
+    ],
+    "confidence": "high",
+    "internalKey": "Wool",
+    "buyFromPost": {
+      "min": 94,
+      "max": 296,
+      "posts": 6,
+      "qtyPerRefresh": [
+        38,
+        150
+      ]
+    },
+    "sellToPost": {
+      "min": 203,
+      "max": 764,
+      "posts": 25,
+      "qtyPerRefresh": [
+        50,
+        1000
+      ]
+    },
+    "royalDeliveryLimits": {
+      "Hernand": [
+        100,
+        150
+      ],
+      "Demeniss": [
+        100,
+        150
+      ],
+      "Varnia": [
+        100,
+        150
+      ],
+      "Delesyia": [
+        200,
+        300
+      ]
+    }
+  },
+  {
+    "name": "Honey",
+    "packagedName": "Packaged Honey",
+    "tier": "regular",
+    "addedIn": "launch",
+    "basePrice": 164,
+    "minPrice": 90,
+    "maxPrice": 672,
+    "royalPriceNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~1312 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 150-200; Demeniss 150-200; Varnia 200-300; Delesyia 100-150. Since 2.07.02 royal trading opens every 3 days (was 7).",
+    "stackSize": 100,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 90-344 across 11 post(s) (per-post range = base x post min/max multiplier; stock 35-100 per 7-day refresh). Trading posts BUY it from you at 213-672 across 22 post(s) (purchase cap 150-750 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117",
+      "https://thegameswiki.com/crimson-desert/wiki/food-ingredients",
+      "https://www.gamerguides.com/crimson-desert/database/trade-goods/packaged",
+      "https://thegameswiki.com/crimson-desert/wiki/trade-managers"
+    ],
+    "confidence": "high",
+    "internalKey": "Honey",
+    "buyFromPost": {
+      "min": 90,
+      "max": 344,
+      "posts": 11,
+      "qtyPerRefresh": [
+        35,
+        100
+      ]
+    },
+    "sellToPost": {
+      "min": 213,
+      "max": 672,
+      "posts": 22,
+      "qtyPerRefresh": [
+        150,
+        750
+      ]
+    },
+    "royalDeliveryLimits": {
+      "Hernand": [
+        150,
+        200
+      ],
+      "Demeniss": [
+        150,
+        200
+      ],
+      "Varnia": [
+        200,
+        300
+      ],
+      "Delesyia": [
+        100,
+        150
+      ]
+    }
+  },
+  {
+    "name": "Fish Meat",
+    "packagedName": "Packaged Fish Meat",
+    "tier": "regular",
+    "addedIn": "launch",
+    "basePrice": 172,
+    "minPrice": 86,
+    "maxPrice": 1032,
+    "royalPriceNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~1376 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 200-300; Demeniss 100-150; Varnia 150-200; Delesyia 100-150. Since 2.07.02 royal trading opens every 3 days (was 7).",
+    "stackSize": 100,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 86-361 across 19 post(s) (per-post range = base x post min/max multiplier; stock 35-100 per 7-day refresh). Trading posts BUY it from you at 198-1032 across 20 post(s) (purchase cap 150-750 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117",
+      "https://thegameswiki.com/crimson-desert/wiki/food-ingredients",
+      "https://www.gamerguides.com/crimson-desert/database/trade-goods/packaged"
+    ],
+    "confidence": "high",
+    "internalKey": "FishMeat",
+    "buyFromPost": {
+      "min": 86,
+      "max": 361,
+      "posts": 19,
+      "qtyPerRefresh": [
+        35,
+        100
+      ]
+    },
+    "sellToPost": {
+      "min": 198,
+      "max": 1032,
+      "posts": 20,
+      "qtyPerRefresh": [
+        150,
+        750
+      ]
+    },
+    "royalDeliveryLimits": {
+      "Hernand": [
+        200,
+        300
+      ],
+      "Demeniss": [
+        100,
+        150
+      ],
+      "Varnia": [
+        150,
+        200
+      ],
+      "Delesyia": [
+        100,
+        150
+      ]
+    }
+  },
+  {
+    "name": "Brimstone",
+    "packagedName": "Packaged Brimstone",
+    "tier": "regular",
+    "addedIn": "launch",
+    "basePrice": 180,
+    "minPrice": 90,
+    "maxPrice": 882,
+    "royalPriceNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~1440 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 150-200; Demeniss 200-300; Varnia 150-200; Delesyia 100-150. Since 2.07.02 royal trading opens every 3 days (was 7).",
+    "stackSize": 100,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 90-477 across 8 post(s) (per-post range = base x post min/max multiplier; stock 18-100 per 7-day refresh). Trading posts BUY it from you at 234-882 across 18 post(s) (purchase cap 20-800 before refresh). 1 additional post(s) buy it below base (54-90); excluded from maxPrice/sell range. minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117",
+      "https://thegameswiki.com/crimson-desert/wiki/food-ingredients",
+      "https://www.gamerguides.com/crimson-desert/database/trade-goods/packaged"
+    ],
+    "confidence": "high",
+    "internalKey": "Sulfur",
+    "buyFromPost": {
+      "min": 90,
+      "max": 477,
+      "posts": 8,
+      "qtyPerRefresh": [
+        18,
+        100
+      ]
+    },
+    "sellToPost": {
+      "min": 234,
+      "max": 882,
+      "posts": 18,
+      "qtyPerRefresh": [
+        20,
+        800
+      ]
+    },
+    "royalDeliveryLimits": {
+      "Hernand": [
+        150,
+        200
+      ],
+      "Demeniss": [
+        200,
+        300
+      ],
+      "Varnia": [
+        150,
+        200
+      ],
+      "Delesyia": [
+        100,
+        150
+      ]
+    }
+  },
+  {
+    "name": "Ceramic",
+    "packagedName": "Packaged Ceramic",
+    "tier": "regular",
+    "addedIn": "launch",
+    "basePrice": 184,
+    "minPrice": 110,
+    "maxPrice": 1104,
+    "royalPriceNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~1472 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 100-150; Demeniss 100-150; Varnia 100-150; Delesyia 200-300. Since 2.07.02 royal trading opens every 3 days (was 7).",
+    "stackSize": 100,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 110-350 across 12 post(s) (per-post range = base x post min/max multiplier; stock 35-100 per 7-day refresh). Trading posts BUY it from you at 304-1104 across 20 post(s) (purchase cap 150-750 before refresh). 1 additional post(s) buy it below base (55-92); excluded from maxPrice/sell range. minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117",
+      "https://thegameswiki.com/crimson-desert/wiki/food-ingredients",
+      "https://www.gamerguides.com/crimson-desert/database/trade-goods/packaged",
+      "https://thegameswiki.com/crimson-desert/wiki/trade-managers"
+    ],
+    "confidence": "high",
+    "internalKey": "Ceramics",
+    "buyFromPost": {
+      "min": 110,
+      "max": 350,
+      "posts": 12,
+      "qtyPerRefresh": [
+        35,
+        100
+      ]
+    },
+    "sellToPost": {
+      "min": 304,
+      "max": 1104,
+      "posts": 20,
+      "qtyPerRefresh": [
+        150,
+        750
+      ]
+    },
+    "royalDeliveryLimits": {
+      "Hernand": [
+        100,
+        150
+      ],
+      "Demeniss": [
+        100,
+        150
+      ],
+      "Varnia": [
+        100,
+        150
+      ],
+      "Delesyia": [
+        200,
+        300
+      ]
+    }
+  },
+  {
+    "name": "Field Cloth Armor",
+    "packagedName": "Packaged Field Cloth Armor",
+    "tier": "regular",
+    "addedIn": "launch",
+    "basePrice": 190,
+    "minPrice": 124,
+    "maxPrice": 1358,
+    "royalPriceNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~1520 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 200-300; Demeniss 150-200; Varnia 150-200; Delesyia 150-200. Since 2.07.02 royal trading opens every 3 days (was 7).",
+    "stackSize": 100,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 124-314 across 10 post(s) (per-post range = base x post min/max multiplier; stock 35-100 per 7-day refresh). Trading posts BUY it from you at 247-1358 across 17 post(s) (purchase cap 20-750 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117",
+      "https://thegameswiki.com/crimson-desert/wiki/food-ingredients",
+      "https://www.gamerguides.com/crimson-desert/database/trade-goods/packaged"
+    ],
+    "confidence": "high",
+    "internalKey": "Armor_Wild_Fabric",
+    "buyFromPost": {
+      "min": 124,
+      "max": 314,
+      "posts": 10,
+      "qtyPerRefresh": [
+        35,
+        100
+      ]
+    },
+    "sellToPost": {
+      "min": 247,
+      "max": 1358,
+      "posts": 17,
+      "qtyPerRefresh": [
+        20,
+        750
+      ]
+    },
+    "royalDeliveryLimits": {
+      "Hernand": [
+        200,
+        300
+      ],
+      "Demeniss": [
+        150,
+        200
+      ],
+      "Varnia": [
+        150,
+        200
+      ],
+      "Delesyia": [
+        150,
+        200
+      ]
+    }
+  },
+  {
+    "name": "Pelt",
+    "packagedName": "Packaged Pelt",
+    "tier": "regular",
+    "addedIn": "launch",
+    "basePrice": 194,
+    "minPrice": 126,
+    "maxPrice": 1183,
+    "royalPriceNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~1552 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 150-200; Demeniss 150-200; Varnia 200-300; Delesyia 100-150. Since 2.07.02 royal trading opens every 3 days (was 7).",
+    "stackSize": 100,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 126-504 across 9 post(s) (per-post range = base x post min/max multiplier; stock 25-75 per 7-day refresh). Trading posts BUY it from you at 272-1183 across 24 post(s) (purchase cap 30-750 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117",
+      "https://thegameswiki.com/crimson-desert/wiki/food-ingredients",
+      "https://www.gamerguides.com/crimson-desert/database/trade-goods/packaged"
+    ],
+    "confidence": "high",
+    "internalKey": "Fur",
+    "buyFromPost": {
+      "min": 126,
+      "max": 504,
+      "posts": 9,
+      "qtyPerRefresh": [
+        25,
+        75
+      ]
+    },
+    "sellToPost": {
+      "min": 272,
+      "max": 1183,
+      "posts": 24,
+      "qtyPerRefresh": [
+        30,
+        750
+      ]
+    },
+    "royalDeliveryLimits": {
+      "Hernand": [
+        150,
+        200
+      ],
+      "Demeniss": [
+        150,
+        200
+      ],
+      "Varnia": [
+        200,
+        300
+      ],
+      "Delesyia": [
+        100,
+        150
+      ]
+    }
+  },
+  {
+    "name": "Calligraphic Paintings",
+    "packagedName": "Packaged Calligraphic Paintings",
+    "tier": "regular",
+    "addedIn": "launch",
+    "basePrice": 200,
+    "minPrice": 110,
+    "maxPrice": 980,
+    "royalPriceNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~1600 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 100-150; Demeniss 200-300; Varnia 100-150; Delesyia 100-150. Since 2.07.02 royal trading opens every 3 days (was 7).",
+    "stackSize": 100,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 110-330 across 10 post(s) (per-post range = base x post min/max multiplier; stock 18-100 per 7-day refresh). Trading posts BUY it from you at 260-980 across 17 post(s) (purchase cap 150-750 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117",
+      "https://thegameswiki.com/crimson-desert/wiki/food-ingredients",
+      "https://www.gamerguides.com/crimson-desert/database/trade-goods/packaged",
+      "https://thegameswiki.com/crimson-desert/wiki/trade-managers"
+    ],
+    "confidence": "high",
+    "internalKey": "Caligraphy",
+    "buyFromPost": {
+      "min": 110,
+      "max": 330,
+      "posts": 10,
+      "qtyPerRefresh": [
+        18,
+        100
+      ]
+    },
+    "sellToPost": {
+      "min": 260,
+      "max": 980,
+      "posts": 17,
+      "qtyPerRefresh": [
+        150,
+        750
+      ]
+    },
+    "royalDeliveryLimits": {
+      "Hernand": [
+        100,
+        150
+      ],
+      "Demeniss": [
+        200,
+        300
+      ],
+      "Varnia": [
+        100,
+        150
+      ],
+      "Delesyia": [
+        100,
+        150
+      ]
+    }
+  },
+  {
+    "name": "Black Pepper",
+    "packagedName": "Packaged Black Pepper",
+    "tier": "regular",
+    "addedIn": "launch",
+    "basePrice": 216,
+    "minPrice": 119,
+    "maxPrice": 1490,
+    "royalPriceNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~1728 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 100-150; Demeniss 100-150; Varnia 100-150; Delesyia 300-400. Since 2.07.02 royal trading opens every 3 days (was 7).",
+    "stackSize": 100,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 119-313 across 8 post(s) (per-post range = base x post min/max multiplier; stock 37-150 per 7-day refresh). Trading posts BUY it from you at 302-1490 across 21 post(s) (purchase cap 150-750 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations). Unpackaged item name: Pepper. Pre-1.16 anecdote (thegameswiki trading page, AI-assisted): bought 179 / sold 252.",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117",
+      "https://thegameswiki.com/crimson-desert/wiki/food-ingredients",
+      "https://www.gamerguides.com/crimson-desert/database/trade-goods/packaged"
+    ],
+    "confidence": "high",
+    "internalKey": "Pepper",
+    "buyFromPost": {
+      "min": 119,
+      "max": 313,
+      "posts": 8,
+      "qtyPerRefresh": [
+        37,
+        150
+      ]
+    },
+    "sellToPost": {
+      "min": 302,
+      "max": 1490,
+      "posts": 21,
+      "qtyPerRefresh": [
+        150,
+        750
+      ]
+    },
+    "royalDeliveryLimits": {
+      "Hernand": [
+        100,
+        150
+      ],
+      "Demeniss": [
+        100,
+        150
+      ],
+      "Varnia": [
+        100,
+        150
+      ],
+      "Delesyia": [
+        300,
+        400
+      ]
+    }
+  },
+  {
+    "name": "Sugar",
+    "packagedName": "Packaged Sugar",
+    "tier": "regular",
+    "addedIn": "launch",
+    "basePrice": 228,
+    "minPrice": 148,
+    "maxPrice": 1117,
+    "royalPriceNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~1824 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 100-150; Demeniss 150-200; Varnia 300-400; Delesyia 100-150. Since 2.07.02 royal trading opens every 3 days (was 7).",
+    "stackSize": 100,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 148-684 across 9 post(s) (per-post range = base x post min/max multiplier; stock 35-150 per 7-day refresh). Trading posts BUY it from you at 319-1117 across 25 post(s) (purchase cap 150-750 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations). Unpackaged item name: Richly Flavored Sugar.",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117",
+      "https://thegameswiki.com/crimson-desert/wiki/food-ingredients",
+      "https://www.gamerguides.com/crimson-desert/database/trade-goods/packaged"
+    ],
+    "confidence": "high",
+    "internalKey": "Sugar",
+    "buyFromPost": {
+      "min": 148,
+      "max": 684,
+      "posts": 9,
+      "qtyPerRefresh": [
+        35,
+        150
+      ]
+    },
+    "sellToPost": {
+      "min": 319,
+      "max": 1117,
+      "posts": 25,
+      "qtyPerRefresh": [
+        150,
+        750
+      ]
+    },
+    "royalDeliveryLimits": {
+      "Hernand": [
+        100,
+        150
+      ],
+      "Demeniss": [
+        150,
+        200
+      ],
+      "Varnia": [
+        300,
+        400
+      ],
+      "Delesyia": [
+        100,
+        150
+      ]
+    }
+  },
+  {
+    "name": "Glass",
+    "packagedName": "Packaged Glass",
+    "tier": "regular",
+    "addedIn": "launch",
+    "basePrice": 252,
+    "minPrice": 164,
+    "maxPrice": 1537,
+    "royalPriceNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~2016 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 100-150; Demeniss 300-400; Varnia 100-150; Delesyia 100-150. Since 2.07.02 royal trading opens every 3 days (was 7).",
+    "stackSize": 100,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 164-554 across 6 post(s) (per-post range = base x post min/max multiplier; stock 26-75 per 7-day refresh). Trading posts BUY it from you at 353-1537 across 16 post(s) (purchase cap 20-250 before refresh). 2 additional post(s) buy it below base (76-126); excluded from maxPrice/sell range. minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117",
+      "https://thegameswiki.com/crimson-desert/wiki/food-ingredients",
+      "https://www.gamerguides.com/crimson-desert/database/trade-goods/packaged",
+      "https://thegameswiki.com/crimson-desert/wiki/trade-managers"
+    ],
+    "confidence": "high",
+    "internalKey": "Glass",
+    "buyFromPost": {
+      "min": 164,
+      "max": 554,
+      "posts": 6,
+      "qtyPerRefresh": [
+        26,
+        75
+      ]
+    },
+    "sellToPost": {
+      "min": 353,
+      "max": 1537,
+      "posts": 16,
+      "qtyPerRefresh": [
+        20,
+        250
+      ]
+    },
+    "royalDeliveryLimits": {
+      "Hernand": [
+        100,
+        150
+      ],
+      "Demeniss": [
+        300,
+        400
+      ],
+      "Varnia": [
+        100,
+        150
+      ],
+      "Delesyia": [
+        100,
+        150
+      ]
+    }
+  },
+  {
+    "name": "Wine",
+    "packagedName": "Packaged Wine",
+    "tier": "regular",
+    "addedIn": "launch",
+    "basePrice": 264,
+    "minPrice": 172,
+    "maxPrice": 1610,
+    "royalPriceNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~2112 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 300-400; Demeniss 150-200; Varnia 150-200; Delesyia 100-150. Since 2.07.02 royal trading opens every 3 days (was 7).",
+    "stackSize": 100,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 172-502 across 7 post(s) (per-post range = base x post min/max multiplier; stock 26-75 per 7-day refresh). Trading posts BUY it from you at 343-1610 across 26 post(s) (purchase cap 50-750 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations). Unpackaged item name: Fragrant Wine / Fragrant Fruit Wine.",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117",
+      "https://thegameswiki.com/crimson-desert/wiki/food-ingredients",
+      "https://www.gamerguides.com/crimson-desert/database/trade-goods/packaged"
+    ],
+    "confidence": "high",
+    "internalKey": "Wine",
+    "buyFromPost": {
+      "min": 172,
+      "max": 502,
+      "posts": 7,
+      "qtyPerRefresh": [
+        26,
+        75
+      ]
+    },
+    "sellToPost": {
+      "min": 343,
+      "max": 1610,
+      "posts": 26,
+      "qtyPerRefresh": [
+        50,
+        750
+      ]
+    },
+    "royalDeliveryLimits": {
+      "Hernand": [
+        300,
+        400
+      ],
+      "Demeniss": [
+        150,
+        200
+      ],
+      "Varnia": [
+        150,
+        200
+      ],
+      "Delesyia": [
+        100,
+        150
+      ]
+    }
+  },
+  {
+    "name": "Tobacco",
+    "packagedName": "Packaged Tobacco",
+    "tier": "regular",
+    "addedIn": "launch",
+    "basePrice": 288,
+    "minPrice": 187,
+    "maxPrice": 2059,
+    "royalPriceNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~2304 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 100-150; Demeniss 100-150; Varnia 300-400; Delesyia 100-150. Since 2.07.02 royal trading opens every 3 days (was 7).",
+    "stackSize": 100,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 187-749 across 15 post(s) (per-post range = base x post min/max multiplier; stock 19-75 per 7-day refresh). Trading posts BUY it from you at 374-2059 across 27 post(s) (purchase cap 30-150 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117",
+      "https://thegameswiki.com/crimson-desert/wiki/food-ingredients",
+      "https://www.gamerguides.com/crimson-desert/database/trade-goods/packaged",
+      "https://thegameswiki.com/crimson-desert/wiki/trade-managers"
+    ],
+    "confidence": "high",
+    "internalKey": "Tobacco",
+    "buyFromPost": {
+      "min": 187,
+      "max": 749,
+      "posts": 15,
+      "qtyPerRefresh": [
+        19,
+        75
+      ]
+    },
+    "sellToPost": {
+      "min": 374,
+      "max": 2059,
+      "posts": 27,
+      "qtyPerRefresh": [
+        30,
+        150
+      ]
+    },
+    "royalDeliveryLimits": {
+      "Hernand": [
+        100,
+        150
+      ],
+      "Demeniss": [
+        100,
+        150
+      ],
+      "Varnia": [
+        300,
+        400
+      ],
+      "Delesyia": [
+        100,
+        150
+      ]
+    }
+  },
+  {
+    "name": "Red Ginseng",
+    "packagedName": "Packaged Red Ginseng",
+    "tier": "regular",
+    "addedIn": "launch",
+    "basePrice": 312,
+    "minPrice": 187,
+    "maxPrice": 2246,
+    "royalPriceNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~2496 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 150-200; Demeniss 150-200; Varnia 100-150; Delesyia 300-400. Since 2.07.02 royal trading opens every 3 days (was 7).",
+    "stackSize": 100,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 187-811 across 9 post(s) (per-post range = base x post min/max multiplier; stock 16-75 per 7-day refresh). Trading posts BUY it from you at 437-2246 across 19 post(s) (purchase cap 20-200 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117",
+      "https://thegameswiki.com/crimson-desert/wiki/food-ingredients",
+      "https://www.gamerguides.com/crimson-desert/database/trade-goods/packaged",
+      "https://thegameswiki.com/crimson-desert/wiki/trade-managers"
+    ],
+    "confidence": "high",
+    "internalKey": "Ginseng",
+    "buyFromPost": {
+      "min": 187,
+      "max": 811,
+      "posts": 9,
+      "qtyPerRefresh": [
+        16,
+        75
+      ]
+    },
+    "sellToPost": {
+      "min": 437,
+      "max": 2246,
+      "posts": 19,
+      "qtyPerRefresh": [
+        20,
+        200
+      ]
+    },
+    "royalDeliveryLimits": {
+      "Hernand": [
+        150,
+        200
+      ],
+      "Demeniss": [
+        150,
+        200
+      ],
+      "Varnia": [
+        100,
+        150
+      ],
+      "Delesyia": [
+        300,
+        400
+      ]
+    }
+  },
+  {
+    "name": "Field Chain Mail",
+    "packagedName": "Packaged Field Chain Mail",
+    "tier": "regular",
+    "addedIn": "launch",
+    "basePrice": 324,
+    "minPrice": 211,
+    "maxPrice": 1588,
+    "royalPriceNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~2592 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 300-400; Demeniss 100-150; Varnia 100-150; Delesyia 100-150. Since 2.07.02 royal trading opens every 3 days (was 7).",
+    "stackSize": 100,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 211-535 across 8 post(s) (per-post range = base x post min/max multiplier; stock 25-75 per 7-day refresh). Trading posts BUY it from you at 421-1588 across 12 post(s) (purchase cap 50-250 before refresh). 3 additional post(s) buy it below base (97-162); excluded from maxPrice/sell range. minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117",
+      "https://thegameswiki.com/crimson-desert/wiki/food-ingredients",
+      "https://www.gamerguides.com/crimson-desert/database/trade-goods/packaged"
+    ],
+    "confidence": "high",
+    "internalKey": "Armor_Wild_Chain",
+    "buyFromPost": {
+      "min": 211,
+      "max": 535,
+      "posts": 8,
+      "qtyPerRefresh": [
+        25,
+        75
+      ]
+    },
+    "sellToPost": {
+      "min": 421,
+      "max": 1588,
+      "posts": 12,
+      "qtyPerRefresh": [
+        50,
+        250
+      ]
+    },
+    "royalDeliveryLimits": {
+      "Hernand": [
+        300,
+        400
+      ],
+      "Demeniss": [
+        100,
+        150
+      ],
+      "Varnia": [
+        100,
+        150
+      ],
+      "Delesyia": [
+        100,
+        150
+      ]
+    }
+  },
+  {
+    "name": "Gunpowder",
+    "packagedName": "Packaged Gunpowder",
+    "tier": "regular",
+    "addedIn": "launch",
+    "basePrice": 336,
+    "minPrice": 202,
+    "maxPrice": 1378,
+    "royalPriceNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~2688 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 100-150; Demeniss 300-400; Varnia 100-150; Delesyia 150-200. Since 2.07.02 royal trading opens every 3 days (was 7).",
+    "stackSize": 100,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 202-571 across 8 post(s) (per-post range = base x post min/max multiplier; stock 16-75 per 7-day refresh). Trading posts BUY it from you at 470-1378 across 20 post(s) (purchase cap 60-300 before refresh). 1 additional post(s) buy it below base (101-168); excluded from maxPrice/sell range. minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations). Unpackaged item name: High-Purity Gunpowder.",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117",
+      "https://thegameswiki.com/crimson-desert/wiki/food-ingredients",
+      "https://www.gamerguides.com/crimson-desert/database/trade-goods/packaged",
+      "https://thegameswiki.com/crimson-desert/wiki/trade-managers"
+    ],
+    "confidence": "high",
+    "internalKey": "Gunpowder",
+    "buyFromPost": {
+      "min": 202,
+      "max": 571,
+      "posts": 8,
+      "qtyPerRefresh": [
+        16,
+        75
+      ]
+    },
+    "sellToPost": {
+      "min": 470,
+      "max": 1378,
+      "posts": 20,
+      "qtyPerRefresh": [
+        60,
+        300
+      ]
+    },
+    "royalDeliveryLimits": {
+      "Hernand": [
+        100,
+        150
+      ],
+      "Demeniss": [
+        300,
+        400
+      ],
+      "Varnia": [
+        100,
+        150
+      ],
+      "Delesyia": [
+        150,
+        200
+      ]
+    }
+  },
+  {
+    "name": "Silk",
+    "packagedName": "Packaged Silk",
+    "tier": "regular",
+    "addedIn": "launch",
+    "basePrice": 348,
+    "minPrice": 209,
+    "maxPrice": 1427,
+    "royalPriceNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~2784 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 100-150; Demeniss 100-150; Varnia 100-150; Delesyia 400-500. Since 2.07.02 royal trading opens every 3 days (was 7).",
+    "stackSize": 100,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 209-922 across 9 post(s) (per-post range = base x post min/max multiplier; stock 25-100 per 7-day refresh). Trading posts BUY it from you at 452-1427 across 26 post(s) (purchase cap 30-200 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117",
+      "https://thegameswiki.com/crimson-desert/wiki/food-ingredients",
+      "https://www.gamerguides.com/crimson-desert/database/trade-goods/packaged"
+    ],
+    "confidence": "high",
+    "internalKey": "Silk",
+    "buyFromPost": {
+      "min": 209,
+      "max": 922,
+      "posts": 9,
+      "qtyPerRefresh": [
+        25,
+        100
+      ]
+    },
+    "sellToPost": {
+      "min": 452,
+      "max": 1427,
+      "posts": 26,
+      "qtyPerRefresh": [
+        30,
+        200
+      ]
+    },
+    "royalDeliveryLimits": {
+      "Hernand": [
+        100,
+        150
+      ],
+      "Demeniss": [
+        100,
+        150
+      ],
+      "Varnia": [
+        100,
+        150
+      ],
+      "Delesyia": [
+        400,
+        500
+      ]
+    }
+  },
+  {
+    "name": "Nacre Lacquer",
+    "packagedName": "Packaged Nacre Lacquer",
+    "tier": "regular",
+    "addedIn": "launch",
+    "basePrice": 372,
+    "minPrice": 242,
+    "maxPrice": 2660,
+    "royalPriceNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~2976 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 100-150; Demeniss 100-150; Varnia 400-500; Delesyia 100-150. Since 2.07.02 royal trading opens every 3 days (was 7).",
+    "stackSize": 100,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 242-986 across 8 post(s) (per-post range = base x post min/max multiplier; stock 15-50 per 7-day refresh). Trading posts BUY it from you at 651-2660 across 20 post(s) (purchase cap 20-300 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117",
+      "https://thegameswiki.com/crimson-desert/wiki/food-ingredients",
+      "https://www.gamerguides.com/crimson-desert/database/trade-goods/packaged"
+    ],
+    "confidence": "high",
+    "internalKey": "PearlLacquerware",
+    "buyFromPost": {
+      "min": 242,
+      "max": 986,
+      "posts": 8,
+      "qtyPerRefresh": [
+        15,
+        50
+      ]
+    },
+    "sellToPost": {
+      "min": 651,
+      "max": 2660,
+      "posts": 20,
+      "qtyPerRefresh": [
+        20,
+        300
+      ]
+    },
+    "royalDeliveryLimits": {
+      "Hernand": [
+        100,
+        150
+      ],
+      "Demeniss": [
+        100,
+        150
+      ],
+      "Varnia": [
+        400,
+        500
+      ],
+      "Delesyia": [
+        100,
+        150
+      ]
+    }
+  },
+  {
+    "name": "Ceremonial Sword",
+    "packagedName": "Packaged Ceremonial Sword",
+    "tier": "regular",
+    "addedIn": "launch",
+    "basePrice": 384,
+    "minPrice": 250,
+    "maxPrice": 1574,
+    "royalPriceNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~3072 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 100-150; Demeniss 400-500; Varnia 100-150; Delesyia 100-150. Since 2.07.02 royal trading opens every 3 days (was 7).",
+    "stackSize": 100,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 250-730 across 8 post(s) (per-post range = base x post min/max multiplier; stock 17-50 per 7-day refresh). Trading posts BUY it from you at 538-1574 across 17 post(s) (purchase cap 20-100 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117",
+      "https://thegameswiki.com/crimson-desert/wiki/food-ingredients",
+      "https://www.gamerguides.com/crimson-desert/database/trade-goods/packaged"
+    ],
+    "confidence": "high",
+    "internalKey": "Sword",
+    "buyFromPost": {
+      "min": 250,
+      "max": 730,
+      "posts": 8,
+      "qtyPerRefresh": [
+        17,
+        50
+      ]
+    },
+    "sellToPost": {
+      "min": 538,
+      "max": 1574,
+      "posts": 17,
+      "qtyPerRefresh": [
+        20,
+        100
+      ]
+    },
+    "royalDeliveryLimits": {
+      "Hernand": [
+        100,
+        150
+      ],
+      "Demeniss": [
+        400,
+        500
+      ],
+      "Varnia": [
+        100,
+        150
+      ],
+      "Delesyia": [
+        100,
+        150
+      ]
+    }
+  },
+  {
+    "name": "Carpets",
+    "packagedName": "Packaged Carpets",
+    "tier": "regular",
+    "addedIn": "launch",
+    "basePrice": 396,
+    "minPrice": 257,
+    "maxPrice": 1940,
+    "royalPriceNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~3168 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 400-500; Demeniss 100-150; Varnia 100-150; Delesyia 100-150. Since 2.07.02 royal trading opens every 3 days (was 7).",
+    "stackSize": 100,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 257-673 across 9 post(s) (per-post range = base x post min/max multiplier; stock 15-75 per 7-day refresh). Trading posts BUY it from you at 515-1940 across 18 post(s) (purchase cap 20-200 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations). Unpackaged item name: Carpet.",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117",
+      "https://thegameswiki.com/crimson-desert/wiki/food-ingredients",
+      "https://www.gamerguides.com/crimson-desert/database/trade-goods/packaged",
+      "https://thegameswiki.com/crimson-desert/wiki/trade-managers"
+    ],
+    "confidence": "high",
+    "internalKey": "Carpet",
+    "buyFromPost": {
+      "min": 257,
+      "max": 673,
+      "posts": 9,
+      "qtyPerRefresh": [
+        15,
+        75
+      ]
+    },
+    "sellToPost": {
+      "min": 515,
+      "max": 1940,
+      "posts": 18,
+      "qtyPerRefresh": [
+        20,
+        200
+      ]
+    },
+    "royalDeliveryLimits": {
+      "Hernand": [
+        400,
+        500
+      ],
+      "Demeniss": [
+        100,
+        150
+      ],
+      "Varnia": [
+        100,
+        150
+      ],
+      "Delesyia": [
+        100,
+        150
+      ]
+    }
+  },
+  {
+    "name": "Gun",
+    "packagedName": "Packaged Gun",
+    "tier": "regular",
+    "addedIn": "launch",
+    "basePrice": 408,
+    "minPrice": 204,
+    "maxPrice": 1999,
+    "royalPriceNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~3264 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 100-150; Demeniss 400-500; Varnia 100-150; Delesyia 150-200. Since 2.07.02 royal trading opens every 3 days (was 7).",
+    "stackSize": 100,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 204-857 across 8 post(s) (per-post range = base x post min/max multiplier; stock 19-50 per 7-day refresh). Trading posts BUY it from you at 571-1999 across 18 post(s) (purchase cap 30-150 before refresh). 2 additional post(s) buy it below base (122-204); excluded from maxPrice/sell range. minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations). Gamer Guides lists it as 'Packaged Packaged Gun' (data typo); crimsondb.gg shows 'Packaged Gun'.",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117",
+      "https://thegameswiki.com/crimson-desert/wiki/food-ingredients",
+      "https://www.gamerguides.com/crimson-desert/database/trade-goods/packaged"
+    ],
+    "confidence": "high",
+    "internalKey": "Gun",
+    "buyFromPost": {
+      "min": 204,
+      "max": 857,
+      "posts": 8,
+      "qtyPerRefresh": [
+        19,
+        50
+      ]
+    },
+    "sellToPost": {
+      "min": 571,
+      "max": 1999,
+      "posts": 18,
+      "qtyPerRefresh": [
+        30,
+        150
+      ]
+    },
+    "royalDeliveryLimits": {
+      "Hernand": [
+        100,
+        150
+      ],
+      "Demeniss": [
+        400,
+        500
+      ],
+      "Varnia": [
+        100,
+        150
+      ],
+      "Delesyia": [
+        150,
+        200
+      ]
+    }
+  },
+  {
+    "name": "Ceremonial Armor",
+    "packagedName": "Packaged Ceremonial Armor",
+    "tier": "regular",
+    "addedIn": "launch",
+    "basePrice": 432,
+    "minPrice": 259,
+    "maxPrice": 2030,
+    "royalPriceNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~3456 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 400-500; Demeniss 100-150; Varnia 100-150; Delesyia 100-150. Since 2.07.02 royal trading opens every 3 days (was 7).",
+    "stackSize": 100,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 259-821 across 9 post(s) (per-post range = base x post min/max multiplier; stock 15-50 per 7-day refresh). Trading posts BUY it from you at 605-2030 across 14 post(s) (purchase cap 20-100 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117",
+      "https://thegameswiki.com/crimson-desert/wiki/food-ingredients",
+      "https://www.gamerguides.com/crimson-desert/database/trade-goods/packaged"
+    ],
+    "confidence": "high",
+    "internalKey": "Armor",
+    "buyFromPost": {
+      "min": 259,
+      "max": 821,
+      "posts": 9,
+      "qtyPerRefresh": [
+        15,
+        50
+      ]
+    },
+    "sellToPost": {
+      "min": 605,
+      "max": 2030,
+      "posts": 14,
+      "qtyPerRefresh": [
+        20,
+        100
+      ]
+    },
+    "royalDeliveryLimits": {
+      "Hernand": [
+        400,
+        500
+      ],
+      "Demeniss": [
+        100,
+        150
+      ],
+      "Varnia": [
+        100,
+        150
+      ],
+      "Delesyia": [
+        100,
+        150
+      ]
+    }
+  },
+  {
+    "name": "Jade",
+    "packagedName": "Packaged Jade",
+    "tier": "regular",
+    "addedIn": "launch",
+    "basePrice": 456,
+    "minPrice": 274,
+    "maxPrice": 2645,
+    "royalPriceNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~3648 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 100-150; Demeniss 100-150; Varnia 400-500; Delesyia 100-150. Since 2.07.02 royal trading opens every 3 days (was 7).",
+    "stackSize": 100,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 274-775 across 7 post(s) (per-post range = base x post min/max multiplier; stock 15-30 per 7-day refresh). Trading posts BUY it from you at 638-2645 across 23 post(s) (purchase cap 20-100 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117",
+      "https://thegameswiki.com/crimson-desert/wiki/food-ingredients",
+      "https://www.gamerguides.com/crimson-desert/database/trade-goods/packaged"
+    ],
+    "confidence": "high",
+    "internalKey": "Jade",
+    "buyFromPost": {
+      "min": 274,
+      "max": 775,
+      "posts": 7,
+      "qtyPerRefresh": [
+        15,
+        30
+      ]
+    },
+    "sellToPost": {
+      "min": 638,
+      "max": 2645,
+      "posts": 23,
+      "qtyPerRefresh": [
+        20,
+        100
+      ]
+    },
+    "royalDeliveryLimits": {
+      "Hernand": [
+        100,
+        150
+      ],
+      "Demeniss": [
+        100,
+        150
+      ],
+      "Varnia": [
+        400,
+        500
+      ],
+      "Delesyia": [
+        100,
+        150
+      ]
+    }
+  },
+  {
+    "name": "Ivory",
+    "packagedName": "Packaged Ivory",
+    "tier": "regular",
+    "addedIn": "launch",
+    "basePrice": 480,
+    "minPrice": 360,
+    "maxPrice": 3840,
+    "royalPriceNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~3840 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 100-150; Demeniss 100-150; Varnia 100-150; Delesyia 400-500. Since 2.07.02 royal trading opens every 3 days (was 7).",
+    "stackSize": 100,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 360-1440 across 8 post(s) (per-post range = base x post min/max multiplier; stock 16-75 per 7-day refresh). Trading posts BUY it from you at 672-3840 across 27 post(s) (purchase cap 20-100 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations). Unpackaged item name: Finely Crafted Ivory.",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117",
+      "https://thegameswiki.com/crimson-desert/wiki/food-ingredients",
+      "https://www.gamerguides.com/crimson-desert/database/trade-goods/packaged"
+    ],
+    "confidence": "high",
+    "internalKey": "Ivory",
+    "buyFromPost": {
+      "min": 360,
+      "max": 1440,
+      "posts": 8,
+      "qtyPerRefresh": [
+        16,
+        75
+      ]
+    },
+    "sellToPost": {
+      "min": 672,
+      "max": 3840,
+      "posts": 27,
+      "qtyPerRefresh": [
+        20,
+        100
+      ]
+    },
+    "royalDeliveryLimits": {
+      "Hernand": [
+        100,
+        150
+      ],
+      "Demeniss": [
+        100,
+        150
+      ],
+      "Varnia": [
+        100,
+        150
+      ],
+      "Delesyia": [
+        400,
+        500
+      ]
+    }
+  },
+  {
+    "name": "Nutritious Jerky",
+    "packagedName": "Packaged Nutritious Jerky",
+    "tier": "regular",
+    "addedIn": "1.16",
+    "basePrice": 204,
+    "minPrice": 112,
+    "maxPrice": 836,
+    "royalPriceNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+    "stackSize": 100,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 112-388 across 12 post(s) (per-post range = base x post min/max multiplier; stock 26-100 per 7-day refresh). Trading posts BUY it from you at 265-836 across 15 post(s) (purchase cap 150-750 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations). Unpackaged item name: Nutritious Jerky.",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117"
+    ],
+    "confidence": "high",
+    "internalKey": "NutritiousJerky",
+    "buyFromPost": {
+      "min": 112,
+      "max": 388,
+      "posts": 12,
+      "qtyPerRefresh": [
+        26,
+        100
+      ]
+    },
+    "sellToPost": {
+      "min": 265,
+      "max": 836,
+      "posts": 15,
+      "qtyPerRefresh": [
+        150,
+        750
+      ]
+    },
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Flint Kit",
+    "packagedName": "Packaged Flint Kit",
+    "tier": "regular",
+    "addedIn": "1.16",
+    "basePrice": 260,
+    "minPrice": 143,
+    "maxPrice": 1066,
+    "royalPriceNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+    "stackSize": 100,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 143-494 across 15 post(s) (per-post range = base x post min/max multiplier; stock 15-75 per 7-day refresh). Trading posts BUY it from you at 338-1066 across 21 post(s) (purchase cap 50-250 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations). Unpackaged item name: Flint Kit.",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117"
+    ],
+    "confidence": "high",
+    "internalKey": "FlintSet",
+    "buyFromPost": {
+      "min": 143,
+      "max": 494,
+      "posts": 15,
+      "qtyPerRefresh": [
+        15,
+        75
+      ]
+    },
+    "sellToPost": {
+      "min": 338,
+      "max": 1066,
+      "posts": 21,
+      "qtyPerRefresh": [
+        50,
+        250
+      ]
+    },
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Horseshoe",
+    "packagedName": "Packaged Horseshoe",
+    "tier": "regular",
+    "addedIn": "1.16",
+    "basePrice": 282,
+    "minPrice": 155,
+    "maxPrice": 1072,
+    "royalPriceNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+    "stackSize": 100,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 155-479 across 10 post(s) (per-post range = base x post min/max multiplier; stock 25-75 per 7-day refresh). Trading posts BUY it from you at 367-1072 across 20 post(s) (purchase cap 30-750 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations). Unpackaged item name: Horseshoe.",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117"
+    ],
+    "confidence": "high",
+    "internalKey": "Horseshoe",
+    "buyFromPost": {
+      "min": 155,
+      "max": 479,
+      "posts": 10,
+      "qtyPerRefresh": [
+        25,
+        75
+      ]
+    },
+    "sellToPost": {
+      "min": 367,
+      "max": 1072,
+      "posts": 20,
+      "qtyPerRefresh": [
+        30,
+        750
+      ]
+    },
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Cannon Powder",
+    "packagedName": "Packaged Cannon Powder",
+    "tier": "regular",
+    "addedIn": "1.16",
+    "basePrice": 360,
+    "minPrice": 198,
+    "maxPrice": 1692,
+    "royalPriceNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+    "stackSize": 100,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 198-612 across 5 post(s) (per-post range = base x post min/max multiplier; stock 20-75 per 7-day refresh). Trading posts BUY it from you at 468-1692 across 20 post(s) (purchase cap 60-300 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations). Unpackaged item name: Cannon Powder.",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117"
+    ],
+    "confidence": "high",
+    "internalKey": "CannonGunpowder",
+    "buyFromPost": {
+      "min": 198,
+      "max": 612,
+      "posts": 5,
+      "qtyPerRefresh": [
+        20,
+        75
+      ]
+    },
+    "sellToPost": {
+      "min": 468,
+      "max": 1692,
+      "posts": 20,
+      "qtyPerRefresh": [
+        60,
+        300
+      ]
+    },
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Glowing Mushroom",
+    "packagedName": "Packaged Glowing Mushroom",
+    "tier": "high-value",
+    "addedIn": "1.16",
+    "basePrice": 6400,
+    "minPrice": 5120,
+    "maxPrice": 23680,
+    "royalPriceNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+    "stackSize": 10,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 5120-7680 across 3 post(s) (per-post range = base x post min/max multiplier; stock 3-3 per 7-day refresh). Trading posts BUY it from you at 7680-23680 across 3 post(s) (purchase cap 3-10 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117"
+    ],
+    "confidence": "high",
+    "internalKey": "GlowingMushroom",
+    "buyFromPost": {
+      "min": 5120,
+      "max": 7680,
+      "posts": 3,
+      "qtyPerRefresh": [
+        3,
+        3
+      ]
+    },
+    "sellToPost": {
+      "min": 7680,
+      "max": 23680,
+      "posts": 3,
+      "qtyPerRefresh": [
+        3,
+        10
+      ]
+    },
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Telescope",
+    "packagedName": "Packaged Telescope",
+    "tier": "high-value",
+    "addedIn": "1.16",
+    "basePrice": 19200,
+    "minPrice": 15360,
+    "maxPrice": 71040,
+    "royalPriceNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+    "stackSize": 10,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 15360-23040 across 1 post(s) (per-post range = base x post min/max multiplier; stock 3-3 per 7-day refresh). Trading posts BUY it from you at 32640-71040 across 3 post(s) (purchase cap 1-3 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117"
+    ],
+    "confidence": "high",
+    "internalKey": "Spyglass",
+    "buyFromPost": {
+      "min": 15360,
+      "max": 23040,
+      "posts": 1,
+      "qtyPerRefresh": [
+        3,
+        3
+      ]
+    },
+    "sellToPost": {
+      "min": 32640,
+      "max": 71040,
+      "posts": 3,
+      "qtyPerRefresh": [
+        1,
+        3
+      ]
+    },
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Premium Tool Bundle",
+    "packagedName": "Packaged Premium Tool Bundle",
+    "tier": "high-value",
+    "addedIn": "1.16",
+    "basePrice": 21120,
+    "minPrice": 16896,
+    "maxPrice": 78144,
+    "royalPriceNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+    "stackSize": 10,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 16896-25344 across 1 post(s) (per-post range = base x post min/max multiplier; stock 3-3 per 7-day refresh). Trading posts BUY it from you at 25344-78144 across 3 post(s) (purchase cap 1-3 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117"
+    ],
+    "confidence": "high",
+    "internalKey": "ToolSet",
+    "buyFromPost": {
+      "min": 16896,
+      "max": 25344,
+      "posts": 1,
+      "qtyPerRefresh": [
+        3,
+        3
+      ]
+    },
+    "sellToPost": {
+      "min": 25344,
+      "max": 78144,
+      "posts": 3,
+      "qtyPerRefresh": [
+        1,
+        3
+      ]
+    },
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Prickly Pear Chocolate",
+    "packagedName": "Packaged Prickly Pear Chocolate",
+    "tier": "high-value",
+    "addedIn": "1.16",
+    "basePrice": 21500,
+    "minPrice": 17200,
+    "maxPrice": 79550,
+    "royalPriceNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+    "stackSize": 10,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 17200-25800 across 1 post(s) (per-post range = base x post min/max multiplier; stock 3-3 per 7-day refresh). Trading posts BUY it from you at 25800-79550 across 3 post(s) (purchase cap 1-1 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117"
+    ],
+    "confidence": "high",
+    "internalKey": "OpuntiaChocolate",
+    "buyFromPost": {
+      "min": 17200,
+      "max": 25800,
+      "posts": 1,
+      "qtyPerRefresh": [
+        3,
+        3
+      ]
+    },
+    "sellToPost": {
+      "min": 25800,
+      "max": 79550,
+      "posts": 3,
+      "qtyPerRefresh": [
+        1,
+        1
+      ]
+    },
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Coolant",
+    "packagedName": "Packaged Coolant",
+    "tier": "high-value",
+    "addedIn": "1.16",
+    "basePrice": 22640,
+    "minPrice": 18112,
+    "maxPrice": 83768,
+    "royalPriceNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+    "stackSize": 10,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 18112-27168 across 1 post(s) (per-post range = base x post min/max multiplier; stock 3-3 per 7-day refresh). Trading posts BUY it from you at 27168-83768 across 3 post(s) (purchase cap 1-3 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117"
+    ],
+    "confidence": "high",
+    "internalKey": "Coolant",
+    "buyFromPost": {
+      "min": 18112,
+      "max": 27168,
+      "posts": 1,
+      "qtyPerRefresh": [
+        3,
+        3
+      ]
+    },
+    "sellToPost": {
+      "min": 27168,
+      "max": 83768,
+      "posts": 3,
+      "qtyPerRefresh": [
+        1,
+        3
+      ]
+    },
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Rock Salt",
+    "packagedName": "Packaged Rock Salt",
+    "tier": "high-value",
+    "addedIn": "1.16",
+    "basePrice": 23040,
+    "minPrice": 18432,
+    "maxPrice": 85248,
+    "royalPriceNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+    "stackSize": 10,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 18432-27648 across 1 post(s) (per-post range = base x post min/max multiplier; stock 3-3 per 7-day refresh). Trading posts BUY it from you at 27648-85248 across 3 post(s) (purchase cap 1-3 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117"
+    ],
+    "confidence": "high",
+    "internalKey": "RockSalt",
+    "buyFromPost": {
+      "min": 18432,
+      "max": 27648,
+      "posts": 1,
+      "qtyPerRefresh": [
+        3,
+        3
+      ]
+    },
+    "sellToPost": {
+      "min": 27648,
+      "max": 85248,
+      "posts": 3,
+      "qtyPerRefresh": [
+        1,
+        3
+      ]
+    },
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Pearl",
+    "packagedName": "Packaged Pearl",
+    "tier": "high-value",
+    "addedIn": "1.16",
+    "basePrice": 24000,
+    "minPrice": 19200,
+    "maxPrice": 88800,
+    "royalPriceNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+    "stackSize": 10,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 19200-28800 across 1 post(s) (per-post range = base x post min/max multiplier; stock 3-3 per 7-day refresh). Trading posts BUY it from you at 40800-88800 across 3 post(s) (purchase cap 1-3 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117"
+    ],
+    "confidence": "high",
+    "internalKey": "Pearl",
+    "buyFromPost": {
+      "min": 19200,
+      "max": 28800,
+      "posts": 1,
+      "qtyPerRefresh": [
+        3,
+        3
+      ]
+    },
+    "sellToPost": {
+      "min": 40800,
+      "max": 88800,
+      "posts": 3,
+      "qtyPerRefresh": [
+        1,
+        3
+      ]
+    },
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Premium Lubricant",
+    "packagedName": "Packaged Premium Lubricant",
+    "tier": "high-value",
+    "addedIn": "1.16",
+    "basePrice": 26400,
+    "minPrice": 21120,
+    "maxPrice": 97680,
+    "royalPriceNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+    "stackSize": 10,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 21120-31680 across 1 post(s) (per-post range = base x post min/max multiplier; stock 3-3 per 7-day refresh). Trading posts BUY it from you at 44880-97680 across 3 post(s) (purchase cap 1-3 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117"
+    ],
+    "confidence": "high",
+    "internalKey": "PremiumOil",
+    "buyFromPost": {
+      "min": 21120,
+      "max": 31680,
+      "posts": 1,
+      "qtyPerRefresh": [
+        3,
+        3
+      ]
+    },
+    "sellToPost": {
+      "min": 44880,
+      "max": 97680,
+      "posts": 3,
+      "qtyPerRefresh": [
+        1,
+        3
+      ]
+    },
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Divine Mushrooms",
+    "packagedName": "Packaged Divine Mushrooms",
+    "tier": "high-value",
+    "addedIn": "1.16",
+    "basePrice": 28800,
+    "minPrice": 23040,
+    "maxPrice": 106560,
+    "royalPriceNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+    "stackSize": 10,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 23040-34560 across 1 post(s) (per-post range = base x post min/max multiplier; stock 3-3 per 7-day refresh). Trading posts BUY it from you at 34560-106560 across 3 post(s) (purchase cap 1-2 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117"
+    ],
+    "confidence": "high",
+    "internalKey": "SpiritMushroom",
+    "buyFromPost": {
+      "min": 23040,
+      "max": 34560,
+      "posts": 1,
+      "qtyPerRefresh": [
+        3,
+        3
+      ]
+    },
+    "sellToPost": {
+      "min": 34560,
+      "max": 106560,
+      "posts": 3,
+      "qtyPerRefresh": [
+        1,
+        2
+      ]
+    },
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Resin",
+    "packagedName": "Packaged Resin",
+    "tier": "high-value",
+    "addedIn": "1.16",
+    "basePrice": 28840,
+    "minPrice": 23072,
+    "maxPrice": 106708,
+    "royalPriceNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+    "stackSize": 10,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 23072-34608 across 1 post(s) (per-post range = base x post min/max multiplier; stock 3-3 per 7-day refresh). Trading posts BUY it from you at 34608-106708 across 3 post(s) (purchase cap 1-2 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117"
+    ],
+    "confidence": "high",
+    "internalKey": "Rosin",
+    "buyFromPost": {
+      "min": 23072,
+      "max": 34608,
+      "posts": 1,
+      "qtyPerRefresh": [
+        3,
+        3
+      ]
+    },
+    "sellToPost": {
+      "min": 34608,
+      "max": 106708,
+      "posts": 3,
+      "qtyPerRefresh": [
+        1,
+        2
+      ]
+    },
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Bottled Ship",
+    "packagedName": "Packaged Bottled Ship",
+    "tier": "high-value",
+    "addedIn": "1.16",
+    "basePrice": 33600,
+    "minPrice": 26880,
+    "maxPrice": 124320,
+    "royalPriceNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+    "stackSize": 10,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 26880-40320 across 1 post(s) (per-post range = base x post min/max multiplier; stock 2-2 per 7-day refresh). Trading posts BUY it from you at 40320-124320 across 3 post(s) (purchase cap 1-3 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117"
+    ],
+    "confidence": "high",
+    "internalKey": "ModelShip",
+    "buyFromPost": {
+      "min": 26880,
+      "max": 40320,
+      "posts": 1,
+      "qtyPerRefresh": [
+        2,
+        2
+      ]
+    },
+    "sellToPost": {
+      "min": 40320,
+      "max": 124320,
+      "posts": 3,
+      "qtyPerRefresh": [
+        1,
+        3
+      ]
+    },
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Ceremonial Bowl",
+    "packagedName": "Packaged Ceremonial Bowl",
+    "tier": "high-value",
+    "addedIn": "1.16",
+    "basePrice": 36480,
+    "minPrice": 29184,
+    "maxPrice": 134976,
+    "royalPriceNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+    "stackSize": 10,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 29184-43776 across 1 post(s) (per-post range = base x post min/max multiplier; stock 2-2 per 7-day refresh). Trading posts BUY it from you at 62016-134976 across 3 post(s) (purchase cap 1-3 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117"
+    ],
+    "confidence": "high",
+    "internalKey": "RitualBowl",
+    "buyFromPost": {
+      "min": 29184,
+      "max": 43776,
+      "posts": 1,
+      "qtyPerRefresh": [
+        2,
+        2
+      ]
+    },
+    "sellToPost": {
+      "min": 62016,
+      "max": 134976,
+      "posts": 3,
+      "qtyPerRefresh": [
+        1,
+        3
+      ]
+    },
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Compass",
+    "packagedName": "Packaged Compass",
+    "tier": "high-value",
+    "addedIn": "1.16",
+    "basePrice": 38400,
+    "minPrice": 30720,
+    "maxPrice": 142080,
+    "royalPriceNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+    "stackSize": 10,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 30720-46080 across 1 post(s) (per-post range = base x post min/max multiplier; stock 2-2 per 7-day refresh). Trading posts BUY it from you at 46080-142080 across 3 post(s) (purchase cap 1-3 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117"
+    ],
+    "confidence": "high",
+    "internalKey": "Compass",
+    "buyFromPost": {
+      "min": 30720,
+      "max": 46080,
+      "posts": 1,
+      "qtyPerRefresh": [
+        2,
+        2
+      ]
+    },
+    "sellToPost": {
+      "min": 46080,
+      "max": 142080,
+      "posts": 3,
+      "qtyPerRefresh": [
+        1,
+        3
+      ]
+    },
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Brimstone Crystal",
+    "packagedName": "Packaged Brimstone Crystal",
+    "tier": "high-value",
+    "addedIn": "1.16",
+    "basePrice": 43200,
+    "minPrice": 34560,
+    "maxPrice": 159840,
+    "royalPriceNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+    "stackSize": 10,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 34560-51840 across 1 post(s) (per-post range = base x post min/max multiplier; stock 2-2 per 7-day refresh). Trading posts BUY it from you at 51840-159840 across 3 post(s) (purchase cap 1-2 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117"
+    ],
+    "confidence": "high",
+    "internalKey": "SulfurCrystal",
+    "buyFromPost": {
+      "min": 34560,
+      "max": 51840,
+      "posts": 1,
+      "qtyPerRefresh": [
+        2,
+        2
+      ]
+    },
+    "sellToPost": {
+      "min": 51840,
+      "max": 159840,
+      "posts": 3,
+      "qtyPerRefresh": [
+        1,
+        2
+      ]
+    },
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Varnian Water",
+    "packagedName": "Packaged Varnian Water",
+    "tier": "high-value",
+    "addedIn": "1.16",
+    "basePrice": 46080,
+    "minPrice": 36864,
+    "maxPrice": 170496,
+    "royalPriceNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+    "stackSize": 10,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 36864-55296 across 2 post(s) (per-post range = base x post min/max multiplier; stock 1-1 per 7-day refresh). Trading posts BUY it from you at 55296-170496 across 3 post(s) (purchase cap 1-2 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117"
+    ],
+    "confidence": "high",
+    "internalKey": "OasisWater",
+    "buyFromPost": {
+      "min": 36864,
+      "max": 55296,
+      "posts": 2,
+      "qtyPerRefresh": [
+        1,
+        1
+      ]
+    },
+    "sellToPost": {
+      "min": 55296,
+      "max": 170496,
+      "posts": 3,
+      "qtyPerRefresh": [
+        1,
+        2
+      ]
+    },
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Scorpion in Amber",
+    "packagedName": "Packaged Scorpion in Amber",
+    "tier": "high-value",
+    "addedIn": "1.16",
+    "basePrice": 47040,
+    "minPrice": 37632,
+    "maxPrice": 174048,
+    "royalPriceNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+    "stackSize": 10,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 37632-56448 across 2 post(s) (per-post range = base x post min/max multiplier; stock 1-1 per 7-day refresh). Trading posts BUY it from you at 79968-174048 across 3 post(s) (purchase cap 1-2 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117"
+    ],
+    "confidence": "high",
+    "internalKey": "ScorpionAmber",
+    "buyFromPost": {
+      "min": 37632,
+      "max": 56448,
+      "posts": 2,
+      "qtyPerRefresh": [
+        1,
+        1
+      ]
+    },
+    "sellToPost": {
+      "min": 79968,
+      "max": 174048,
+      "posts": 3,
+      "qtyPerRefresh": [
+        1,
+        2
+      ]
+    },
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Queen Bee Honey Extract",
+    "packagedName": "Packaged Queen Bee Honey Extract",
+    "tier": "high-value",
+    "addedIn": "1.16",
+    "basePrice": 48000,
+    "minPrice": 38400,
+    "maxPrice": 177600,
+    "royalPriceNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+    "stackSize": 10,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 38400-57600 across 1 post(s) (per-post range = base x post min/max multiplier; stock 2-2 per 7-day refresh). Trading posts BUY it from you at 57600-177600 across 3 post(s) (purchase cap 1-2 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117"
+    ],
+    "confidence": "high",
+    "internalKey": "RoyalJelly",
+    "buyFromPost": {
+      "min": 38400,
+      "max": 57600,
+      "posts": 1,
+      "qtyPerRefresh": [
+        2,
+        2
+      ]
+    },
+    "sellToPost": {
+      "min": 57600,
+      "max": 177600,
+      "posts": 3,
+      "qtyPerRefresh": [
+        1,
+        2
+      ]
+    },
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Freezing Stone",
+    "packagedName": "Packaged Freezing Stone",
+    "tier": "high-value",
+    "addedIn": "1.16",
+    "basePrice": 57600,
+    "minPrice": 46080,
+    "maxPrice": 213120,
+    "royalPriceNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+    "stackSize": 10,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 46080-69120 across 1 post(s) (per-post range = base x post min/max multiplier; stock 1-1 per 7-day refresh). Trading posts BUY it from you at 69120-213120 across 3 post(s) (purchase cap 1-3 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117"
+    ],
+    "confidence": "high",
+    "internalKey": "Glacialstone",
+    "buyFromPost": {
+      "min": 46080,
+      "max": 69120,
+      "posts": 1,
+      "qtyPerRefresh": [
+        1,
+        1
+      ]
+    },
+    "sellToPost": {
+      "min": 69120,
+      "max": 213120,
+      "posts": 3,
+      "qtyPerRefresh": [
+        1,
+        3
+      ]
+    },
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Lightning-Struck Jujube Tree",
+    "packagedName": "Packaged Lightning-Struck Jujube Tree",
+    "tier": "high-value",
+    "addedIn": "1.16",
+    "basePrice": 67200,
+    "minPrice": 53760,
+    "maxPrice": 248640,
+    "royalPriceNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+    "stackSize": 10,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 53760-80640 across 1 post(s) (per-post range = base x post min/max multiplier; stock 1-1 per 7-day refresh). Trading posts BUY it from you at 80640-248640 across 3 post(s) (purchase cap 1-3 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117"
+    ],
+    "confidence": "high",
+    "internalKey": "LightningWood",
+    "buyFromPost": {
+      "min": 53760,
+      "max": 80640,
+      "posts": 1,
+      "qtyPerRefresh": [
+        1,
+        1
+      ]
+    },
+    "sellToPost": {
+      "min": 80640,
+      "max": 248640,
+      "posts": 3,
+      "qtyPerRefresh": [
+        1,
+        3
+      ]
+    },
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "White Deer Hide",
+    "packagedName": "Packaged White Deer Hide",
+    "tier": "high-value",
+    "addedIn": "1.16",
+    "basePrice": 72000,
+    "minPrice": 57600,
+    "maxPrice": 266400,
+    "royalPriceNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+    "stackSize": 10,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 57600-86400 across 1 post(s) (per-post range = base x post min/max multiplier; stock 1-1 per 7-day refresh). Trading posts BUY it from you at 86400-266400 across 3 post(s) (purchase cap 1-3 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117"
+    ],
+    "confidence": "high",
+    "internalKey": "WhiteDeerLeather",
+    "buyFromPost": {
+      "min": 57600,
+      "max": 86400,
+      "posts": 1,
+      "qtyPerRefresh": [
+        1,
+        1
+      ]
+    },
+    "sellToPost": {
+      "min": 86400,
+      "max": 266400,
+      "posts": 3,
+      "qtyPerRefresh": [
+        1,
+        3
+      ]
+    },
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Wind-up Table Clock",
+    "packagedName": "Packaged Wind-up Table Clock",
+    "tier": "high-value",
+    "addedIn": "1.16",
+    "basePrice": 76800,
+    "minPrice": 61440,
+    "maxPrice": 284160,
+    "royalPriceNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+    "stackSize": 10,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 61440-92160 across 1 post(s) (per-post range = base x post min/max multiplier; stock 1-1 per 7-day refresh). Trading posts BUY it from you at 92160-284160 across 3 post(s) (purchase cap 1-3 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117"
+    ],
+    "confidence": "high",
+    "internalKey": "TableClock",
+    "buyFromPost": {
+      "min": 61440,
+      "max": 92160,
+      "posts": 1,
+      "qtyPerRefresh": [
+        1,
+        1
+      ]
+    },
+    "sellToPost": {
+      "min": 92160,
+      "max": 284160,
+      "posts": 3,
+      "qtyPerRefresh": [
+        1,
+        3
+      ]
+    },
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Frost Ghost's Tear",
+    "packagedName": "Packaged Frost Ghost's Tear",
+    "tier": "high-value",
+    "addedIn": "1.16",
+    "basePrice": 81600,
+    "minPrice": 65280,
+    "maxPrice": 301920,
+    "royalPriceNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+    "stackSize": 10,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 65280-97920 across 1 post(s) (per-post range = base x post min/max multiplier; stock 1-1 per 7-day refresh). Trading posts BUY it from you at 138720-301920 across 3 post(s) (purchase cap 1-2 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117"
+    ],
+    "confidence": "high",
+    "internalKey": "FrostGhostTear",
+    "buyFromPost": {
+      "min": 65280,
+      "max": 97920,
+      "posts": 1,
+      "qtyPerRefresh": [
+        1,
+        1
+      ]
+    },
+    "sellToPost": {
+      "min": 138720,
+      "max": 301920,
+      "posts": 3,
+      "qtyPerRefresh": [
+        1,
+        2
+      ]
+    },
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Code of Solumen",
+    "packagedName": "Packaged Code of Solumen",
+    "tier": "high-value",
+    "addedIn": "1.16",
+    "basePrice": 86400,
+    "minPrice": 69120,
+    "maxPrice": 319680,
+    "royalPriceNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+    "stackSize": 10,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 69120-103680 across 1 post(s) (per-post range = base x post min/max multiplier; stock 1-1 per 7-day refresh). Trading posts BUY it from you at 103680-319680 across 3 post(s) (purchase cap 1-2 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117"
+    ],
+    "confidence": "high",
+    "internalKey": "Scripture",
+    "buyFromPost": {
+      "min": 69120,
+      "max": 103680,
+      "posts": 1,
+      "qtyPerRefresh": [
+        1,
+        1
+      ]
+    },
+    "sellToPost": {
+      "min": 103680,
+      "max": 319680,
+      "posts": 3,
+      "qtyPerRefresh": [
+        1,
+        2
+      ]
+    },
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Eversnow Root",
+    "packagedName": "Packaged Eversnow Root",
+    "tier": "high-value",
+    "addedIn": "1.16",
+    "basePrice": 96000,
+    "minPrice": 76800,
+    "maxPrice": 355200,
+    "royalPriceNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+    "stackSize": 10,
+    "notes": "basePrice = item base price from game files (HYUN trade map; matches thegameswiki item price list for launch goods and crimsondb.gg x10). Trading posts SELL it to you at 76800-115200 across 1 post(s) (per-post range = base x post min/max multiplier; stock 1-1 per 7-day refresh). Trading posts BUY it from you at 115200-355200 across 3 post(s) (purchase cap 1-2 before refresh). minPrice = cheapest documented post sell (buy-from-post) price; maxPrice = highest documented regular post buy (sell-to-post) price. Live prices float inside each post's own range; the in-game 'reference price' is that post's range midpoint (verified against whisperofthehouse Salt/Cheese observations).",
+    "sources": [
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondb.gg/shops",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=110",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=117"
+    ],
+    "confidence": "high",
+    "internalKey": "MillennialSnowGinseng",
+    "buyFromPost": {
+      "min": 76800,
+      "max": 115200,
+      "posts": 1,
+      "qtyPerRefresh": [
+        1,
+        1
+      ]
+    },
+    "sellToPost": {
+      "min": 115200,
+      "max": 355200,
+      "posts": 3,
+      "qtyPerRefresh": [
+        1,
+        2
+      ]
+    },
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Provisions",
+    "packagedName": "Packaged Provisions",
+    "tier": "camp-supply",
+    "addedIn": "launch",
+    "basePrice": 4000,
+    "minPrice": null,
+    "maxPrice": null,
+    "royalPriceNote": null,
+    "stackSize": null,
+    "notes": "Packaged camp resource (made from Camp Food (2,000) at camp). basePrice is the item price listed on thegameswiki's directory (AI-assisted wiki, pre-1.16 data). Pre-1.16 YouTube title (gamerZsoul, Apr 2026, 'pSoSa0taFtw') reports 'Food 6K+' per unit at 3 Demeniss trading posts. erikem's game-data catalog shows the 4 camp goods are each bought AND sold at just one post (3 posts total; likely Demeniss Military / Provisions / Timber trading posts). No min/max ranges found; not in HYUN map data. Stack size after 1.16 unknown (pre-1.16: 50).",
+    "sources": [
+      "https://thegameswiki.com/crimson-desert/wiki/food-ingredients",
+      "https://www.gamerguides.com/crimson-desert/database/trade-goods/packaged",
+      "https://github.com/erikem/Crimson-Desert-Better-Trade-Map (tools/trade-catalog.json)",
+      "https://www.youtube.com/watch?v=pSoSa0taFtw",
+      "https://thegameswiki.com/crimson-desert/wiki/wagon-trading"
+    ],
+    "confidence": "low",
+    "internalKey": null,
+    "buyFromPost": null,
+    "sellToPost": null,
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Stone",
+    "packagedName": "Packaged Stone",
+    "tier": "camp-supply",
+    "addedIn": "launch",
+    "basePrice": 8000,
+    "minPrice": null,
+    "maxPrice": null,
+    "royalPriceNote": null,
+    "stackSize": null,
+    "notes": "Packaged camp resource (made from Camp Stone (2,000) at camp). basePrice is the item price listed on thegameswiki's directory (AI-assisted wiki, pre-1.16 data). Pre-1.16 YouTube title (gamerZsoul, Apr 2026, 'pSoSa0taFtw') reports 'Stone 6K' per unit at 3 Demeniss trading posts. erikem's game-data catalog shows the 4 camp goods are each bought AND sold at just one post (3 posts total; likely Demeniss Military / Provisions / Timber trading posts). No min/max ranges found; not in HYUN map data. Stack size after 1.16 unknown (pre-1.16: 50).",
+    "sources": [
+      "https://thegameswiki.com/crimson-desert/wiki/food-ingredients",
+      "https://www.gamerguides.com/crimson-desert/database/trade-goods/packaged",
+      "https://github.com/erikem/Crimson-Desert-Better-Trade-Map (tools/trade-catalog.json)",
+      "https://www.youtube.com/watch?v=pSoSa0taFtw",
+      "https://thegameswiki.com/crimson-desert/wiki/wagon-trading"
+    ],
+    "confidence": "low",
+    "internalKey": null,
+    "buyFromPost": null,
+    "sellToPost": null,
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Timber",
+    "packagedName": "Packaged Timber",
+    "tier": "camp-supply",
+    "addedIn": "launch",
+    "basePrice": 8000,
+    "minPrice": null,
+    "maxPrice": null,
+    "royalPriceNote": null,
+    "stackSize": null,
+    "notes": "Packaged camp resource (made from Camp Timber (2,000) at camp). basePrice is the item price listed on thegameswiki's directory (AI-assisted wiki, pre-1.16 data). Pre-1.16 YouTube title (gamerZsoul, Apr 2026, 'pSoSa0taFtw') reports 'Wood 6K' per unit at 3 Demeniss trading posts. erikem's game-data catalog shows the 4 camp goods are each bought AND sold at just one post (3 posts total; likely Demeniss Military / Provisions / Timber trading posts). No min/max ranges found; not in HYUN map data. Stack size after 1.16 unknown (pre-1.16: 50).",
+    "sources": [
+      "https://thegameswiki.com/crimson-desert/wiki/food-ingredients",
+      "https://www.gamerguides.com/crimson-desert/database/trade-goods/packaged",
+      "https://github.com/erikem/Crimson-Desert-Better-Trade-Map (tools/trade-catalog.json)",
+      "https://www.youtube.com/watch?v=pSoSa0taFtw",
+      "https://thegameswiki.com/crimson-desert/wiki/wagon-trading"
+    ],
+    "confidence": "low",
+    "internalKey": null,
+    "buyFromPost": null,
+    "sellToPost": null,
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Arms",
+    "packagedName": "Packaged Arms",
+    "tier": "camp-supply",
+    "addedIn": "launch",
+    "basePrice": 20000,
+    "minPrice": null,
+    "maxPrice": null,
+    "royalPriceNote": null,
+    "stackSize": null,
+    "notes": "Packaged camp resource (made from Camp Weapons (5,000) at camp). basePrice is the item price listed on thegameswiki's directory (AI-assisted wiki, pre-1.16 data). Pre-1.16 YouTube title (gamerZsoul, Apr 2026, 'pSoSa0taFtw') reports 'ARMS 20K+' per unit at 3 Demeniss trading posts. erikem's game-data catalog shows the 4 camp goods are each bought AND sold at just one post (3 posts total; likely Demeniss Military / Provisions / Timber trading posts). No min/max ranges found; not in HYUN map data. Stack size after 1.16 unknown (pre-1.16: 50).",
+    "sources": [
+      "https://thegameswiki.com/crimson-desert/wiki/food-ingredients",
+      "https://www.gamerguides.com/crimson-desert/database/trade-goods/packaged",
+      "https://github.com/erikem/Crimson-Desert-Better-Trade-Map (tools/trade-catalog.json)",
+      "https://www.youtube.com/watch?v=pSoSa0taFtw",
+      "https://thegameswiki.com/crimson-desert/wiki/wagon-trading"
+    ],
+    "confidence": "low",
+    "internalKey": null,
+    "buyFromPost": null,
+    "sellToPost": null,
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Red Seaweed Bundle",
+    "packagedName": "Packaged Red Seaweed Bundle",
+    "tier": "unknown",
+    "addedIn": "unknown",
+    "addedInDetail": "2.04 (Charting the Unknown DLC, maritime trade goods)",
+    "category": "maritime",
+    "basePrice": null,
+    "minPrice": null,
+    "maxPrice": null,
+    "royalPriceNote": null,
+    "stackSize": null,
+    "notes": "Maritime trade good added with the 2.04 'Charting the Unknown' DLC (ship trading). crimsondb.gg lists it at 161 in its own unit; for every land good crimsondb's figure is exactly the game base price / 10, so the in-game base is plausibly 1,610 - unverified, hence basePrice left null. crimsondb lists it at 12 'Trade Manager' shops; HYUN's map says no verified in-game price ranges exist for sea goods. Island trading posts: Satyros, Samora, Xamaca.",
+    "sources": [
+      "https://crimsondb.gg/shops",
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=140",
+      "https://www.youtube.com/watch?v=2tYg2F4fLtU"
+    ],
+    "confidence": "low",
+    "internalKey": null,
+    "buyFromPost": null,
+    "sellToPost": null,
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Premium Mussels",
+    "packagedName": "Packaged Premium Mussels",
+    "tier": "unknown",
+    "addedIn": "unknown",
+    "addedInDetail": "2.04 (Charting the Unknown DLC, maritime trade goods)",
+    "category": "maritime",
+    "basePrice": null,
+    "minPrice": null,
+    "maxPrice": null,
+    "royalPriceNote": null,
+    "stackSize": null,
+    "notes": "Maritime trade good added with the 2.04 'Charting the Unknown' DLC (ship trading). crimsondb.gg lists it at 165 in its own unit; for every land good crimsondb's figure is exactly the game base price / 10, so the in-game base is plausibly 1,650 - unverified, hence basePrice left null. crimsondb lists it at 12 'Trade Manager' shops; HYUN's map says no verified in-game price ranges exist for sea goods. Island trading posts: Satyros, Samora, Xamaca.",
+    "sources": [
+      "https://crimsondb.gg/shops",
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=140",
+      "https://www.youtube.com/watch?v=2tYg2F4fLtU"
+    ],
+    "confidence": "low",
+    "internalKey": null,
+    "buyFromPost": null,
+    "sellToPost": null,
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Kelp Bundle",
+    "packagedName": "Packaged Kelp Bundle",
+    "tier": "unknown",
+    "addedIn": "unknown",
+    "addedInDetail": "2.04 (Charting the Unknown DLC, maritime trade goods)",
+    "category": "maritime",
+    "basePrice": null,
+    "minPrice": null,
+    "maxPrice": null,
+    "royalPriceNote": null,
+    "stackSize": null,
+    "notes": "Maritime trade good added with the 2.04 'Charting the Unknown' DLC (ship trading). crimsondb.gg lists it at 190 in its own unit; for every land good crimsondb's figure is exactly the game base price / 10, so the in-game base is plausibly 1,900 - unverified, hence basePrice left null. crimsondb lists it at 12 'Trade Manager' shops; HYUN's map says no verified in-game price ranges exist for sea goods. Island trading posts: Satyros, Samora, Xamaca.",
+    "sources": [
+      "https://crimsondb.gg/shops",
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=140",
+      "https://www.youtube.com/watch?v=2tYg2F4fLtU"
+    ],
+    "confidence": "low",
+    "internalKey": null,
+    "buyFromPost": null,
+    "sellToPost": null,
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Premium Sea Pineapples",
+    "packagedName": "Packaged Premium Sea Pineapples",
+    "tier": "unknown",
+    "addedIn": "unknown",
+    "addedInDetail": "2.04 (Charting the Unknown DLC, maritime trade goods)",
+    "category": "maritime",
+    "basePrice": null,
+    "minPrice": null,
+    "maxPrice": null,
+    "royalPriceNote": null,
+    "stackSize": null,
+    "notes": "Maritime trade good added with the 2.04 'Charting the Unknown' DLC (ship trading). crimsondb.gg lists it at 199 in its own unit; for every land good crimsondb's figure is exactly the game base price / 10, so the in-game base is plausibly 1,990 - unverified, hence basePrice left null. crimsondb lists it at 12 'Trade Manager' shops; HYUN's map says no verified in-game price ranges exist for sea goods. Island trading posts: Satyros, Samora, Xamaca.",
+    "sources": [
+      "https://crimsondb.gg/shops",
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=140",
+      "https://www.youtube.com/watch?v=2tYg2F4fLtU"
+    ],
+    "confidence": "low",
+    "internalKey": null,
+    "buyFromPost": null,
+    "sellToPost": null,
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Premium Scallops",
+    "packagedName": "Packaged Premium Scallops",
+    "tier": "unknown",
+    "addedIn": "unknown",
+    "addedInDetail": "2.04 (Charting the Unknown DLC, maritime trade goods)",
+    "category": "maritime",
+    "basePrice": null,
+    "minPrice": null,
+    "maxPrice": null,
+    "royalPriceNote": null,
+    "stackSize": null,
+    "notes": "Maritime trade good added with the 2.04 'Charting the Unknown' DLC (ship trading). crimsondb.gg lists it at 202 in its own unit; for every land good crimsondb's figure is exactly the game base price / 10, so the in-game base is plausibly 2,020 - unverified, hence basePrice left null. crimsondb lists it at 12 'Trade Manager' shops; HYUN's map says no verified in-game price ranges exist for sea goods. Island trading posts: Satyros, Samora, Xamaca.",
+    "sources": [
+      "https://crimsondb.gg/shops",
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=140",
+      "https://www.youtube.com/watch?v=2tYg2F4fLtU"
+    ],
+    "confidence": "low",
+    "internalKey": null,
+    "buyFromPost": null,
+    "sellToPost": null,
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Special Abalone",
+    "packagedName": "Packaged Special Abalone",
+    "tier": "unknown",
+    "addedIn": "unknown",
+    "addedInDetail": "2.04 (Charting the Unknown DLC, maritime trade goods)",
+    "category": "maritime",
+    "basePrice": null,
+    "minPrice": null,
+    "maxPrice": null,
+    "royalPriceNote": null,
+    "stackSize": null,
+    "notes": "Maritime trade good added with the 2.04 'Charting the Unknown' DLC (ship trading). crimsondb.gg lists it at 395 in its own unit; for every land good crimsondb's figure is exactly the game base price / 10, so the in-game base is plausibly 3,950 - unverified, hence basePrice left null. crimsondb lists it at 12 'Trade Manager' shops; HYUN's map says no verified in-game price ranges exist for sea goods. Island trading posts: Satyros, Samora, Xamaca.",
+    "sources": [
+      "https://crimsondb.gg/shops",
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=140",
+      "https://www.youtube.com/watch?v=2tYg2F4fLtU"
+    ],
+    "confidence": "low",
+    "internalKey": null,
+    "buyFromPost": null,
+    "sellToPost": null,
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Octopus-legged Candlestick",
+    "packagedName": "Packaged Octopus-legged Candlestick",
+    "tier": "unknown",
+    "addedIn": "unknown",
+    "addedInDetail": "2.04 (Charting the Unknown DLC, maritime trade goods)",
+    "category": "maritime",
+    "basePrice": null,
+    "minPrice": null,
+    "maxPrice": null,
+    "royalPriceNote": null,
+    "stackSize": null,
+    "notes": "Maritime trade good added with the 2.04 'Charting the Unknown' DLC (ship trading). crimsondb.gg lists it at 1299 in its own unit; for every land good crimsondb's figure is exactly the game base price / 10, so the in-game base is plausibly 12,990 - unverified, hence basePrice left null. crimsondb lists it at 12 'Trade Manager' shops; HYUN's map says no verified in-game price ranges exist for sea goods. Island trading posts: Satyros, Samora, Xamaca.",
+    "sources": [
+      "https://crimsondb.gg/shops",
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=140",
+      "https://www.youtube.com/watch?v=2tYg2F4fLtU"
+    ],
+    "confidence": "low",
+    "internalKey": null,
+    "buyFromPost": null,
+    "sellToPost": null,
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Blue Coral Lamp",
+    "packagedName": "Packaged Blue Coral Lamp",
+    "tier": "unknown",
+    "addedIn": "unknown",
+    "addedInDetail": "2.04 (Charting the Unknown DLC, maritime trade goods)",
+    "category": "maritime",
+    "basePrice": null,
+    "minPrice": null,
+    "maxPrice": null,
+    "royalPriceNote": null,
+    "stackSize": null,
+    "notes": "Maritime trade good added with the 2.04 'Charting the Unknown' DLC (ship trading). crimsondb.gg lists it at 1598 in its own unit; for every land good crimsondb's figure is exactly the game base price / 10, so the in-game base is plausibly 15,980 - unverified, hence basePrice left null. crimsondb lists it at 12 'Trade Manager' shops; HYUN's map says no verified in-game price ranges exist for sea goods. Island trading posts: Satyros, Samora, Xamaca.",
+    "sources": [
+      "https://crimsondb.gg/shops",
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=140",
+      "https://www.youtube.com/watch?v=2tYg2F4fLtU"
+    ],
+    "confidence": "low",
+    "internalKey": null,
+    "buyFromPost": null,
+    "sellToPost": null,
+    "royalDeliveryLimits": null
+  },
+  {
+    "name": "Pearl Remembrance Lamp",
+    "packagedName": "Packaged Pearl Remembrance Lamp",
+    "tier": "unknown",
+    "addedIn": "unknown",
+    "addedInDetail": "2.04 (Charting the Unknown DLC, maritime trade goods)",
+    "category": "maritime",
+    "basePrice": null,
+    "minPrice": null,
+    "maxPrice": null,
+    "royalPriceNote": null,
+    "stackSize": null,
+    "notes": "Maritime trade good added with the 2.04 'Charting the Unknown' DLC (ship trading). crimsondb.gg lists it at 3999 in its own unit; for every land good crimsondb's figure is exactly the game base price / 10, so the in-game base is plausibly 39,990 - unverified, hence basePrice left null. crimsondb lists it at 12 'Trade Manager' shops; HYUN's map says no verified in-game price ranges exist for sea goods. Island trading posts: Satyros, Samora, Xamaca.",
+    "sources": [
+      "https://crimsondb.gg/shops",
+      "https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP (index.html, game-file data, commit 2026-12-12)",
+      "https://crimsondesert.pearlabyss.com/en-US/News/Notice/Detail?_boardNo=140",
+      "https://www.youtube.com/watch?v=2tYg2F4fLtU"
+    ],
+    "confidence": "low",
+    "internalKey": null,
+    "buyFromPost": null,
+    "sellToPost": null,
+    "royalDeliveryLimits": null
+  }
+]

@@ -1,0 +1,355 @@
+"use client";
+
+import { IconSearch } from "@tabler/icons-react";
+import { useRef, useMemo, useState } from "react";
+
+import { Input } from "@/components/ui/input";
+import {
+  Sidebar,
+  SidebarContent,
+  SidebarHeader,
+  SidebarTrigger,
+  useSidebar,
+} from "@/components/ui/sidebar";
+import { Switch } from "@/components/ui/switch";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+
+import { KindDot } from "./components/common";
+import { GoodsPanel } from "./components/GoodsPanel";
+import {
+  MAP_HEIGHT,
+  MAP_WIDTH,
+  MapView,
+  type MapHandle,
+  type RouteOverlay,
+} from "./components/MapView";
+import { PlanPanel } from "./components/PlanPanel";
+import { RoutePanel } from "./components/RoutePanel";
+import { GoodsDatalist, TraderPanel } from "./components/TraderPanel";
+import type { StoredGoods } from "./data/orders";
+import {
+  DEFAULT_START_ID,
+  kindLabels,
+  type TraderKind,
+  traderById,
+  traderLabel,
+  traders,
+} from "./data/traders";
+import {
+  asGoodsKey,
+  findOpportunities,
+  planBestRun,
+  type PlannerSettings,
+  type TradesByTrader,
+} from "./lib/planner";
+import { getItineraryRoute, getRoute } from "./lib/routing";
+import {
+  createEmptyStoredGoods,
+  loadSettings,
+  loadTrades,
+  saveSettings,
+  saveTrades,
+} from "./lib/storage";
+
+type Tab = "plan" | "trader" | "goods" | "route";
+
+const DEFAULT_SETTINGS: PlannerSettings = {
+  startId: DEFAULT_START_ID,
+  wagonSlots: 12,
+  maxStops: 5,
+  objective: "profit",
+  budget: 0,
+  useEstimates: true,
+  includeHighValue: false,
+};
+
+const LEGEND_KINDS: TraderKind[] = ["royal", "center", "specialist", "manager", "stall"];
+
+/** The island posts sit far outside the mainland map image; they are listed but not drawn. */
+const isOnMap = (trader: { position: [number, number] }) =>
+  trader.position[0] >= 0 &&
+  trader.position[0] <= MAP_WIDTH &&
+  trader.position[1] >= 0 &&
+  trader.position[1] <= MAP_HEIGHT;
+
+export default function Home() {
+  const [trades, setTrades] = useState<TradesByTrader>(loadTrades);
+  const [settings, setSettings] = useState<PlannerSettings>(() => loadSettings(DEFAULT_SETTINGS));
+  const [tab, setTab] = useState<Tab>("plan");
+  const [selectedId, setSelectedId] = useState<string | null>(null);
+  const [routePair, setRoutePair] = useState<{ from: string | null; to: string | null }>({
+    from: null,
+    to: null,
+  });
+  const [focusedGood, setFocusedGood] = useState<string | null>(null);
+  const [showStalls, setShowStalls] = useState(true);
+  const [showRoads, setShowRoads] = useState(false);
+  const [search, setSearch] = useState("");
+  const map = useRef<MapHandle>(null);
+  const { isMobile, setOpenMobile } = useSidebar();
+
+  const updateSettings = (next: PlannerSettings) => {
+    setSettings(next);
+    saveSettings(next);
+  };
+
+  const updateTrader = (traderId: string, next: StoredGoods) => {
+    saveTrades(traderId, next);
+    setTrades((current) => ({ ...current, [traderId]: next }));
+  };
+
+  const opportunities = useMemo(() => findOpportunities(trades, settings), [trades, settings]);
+  const run = useMemo(() => planBestRun(trades, settings), [trades, settings]);
+
+  const dataIds = useMemo(
+    () =>
+      new Set(
+        Object.entries(trades)
+          .filter(([, goods]) => goods.buying.length > 0 || goods.selling.length > 0)
+          .map(([id]) => id),
+      ),
+    [trades],
+  );
+
+  const highlightedIds = useMemo(() => {
+    if (!focusedGood) {
+      return new Set<string>();
+    }
+    return new Set(
+      traders
+        .filter(
+          (trader) =>
+            trader.campGoods.includes(focusedGood) ||
+            trader.sells.some((line) => line.good === focusedGood) ||
+            trader.buys.some((line) => line.good === focusedGood) ||
+            trader.royalRequests.some((line) => line.good === focusedGood) ||
+            (trades[trader.id] &&
+              [...trades[trader.id].buying, ...trades[trader.id].selling].some(
+                (entry) => asGoodsKey(entry.good) === focusedGood,
+              )),
+        )
+        .map((trader) => trader.id),
+    );
+  }, [focusedGood, trades]);
+
+  const routeOverlay: RouteOverlay | null = useMemo(() => {
+    const from = routePair.from ?? selectedId ?? settings.startId;
+    if (tab === "route" && routePair.to) {
+      const route = getRoute(from, routePair.to);
+      return route ? { legs: [route.points], color: "#1d4ed8", stops: [from, routePair.to] } : null;
+    }
+    if (run && (tab === "plan" || tab === "trader")) {
+      const itinerary = getItineraryRoute(run.stops);
+      return { legs: itinerary.legs.map((leg) => leg.points), color: "#b45309", stops: run.stops };
+    }
+    return null;
+  }, [run, tab, routePair, selectedId, settings.startId]);
+
+  const visibleTraders = useMemo(() => {
+    const query = search.trim().toLowerCase();
+    return traders.filter((trader) => {
+      if (!isOnMap(trader)) {
+        return false;
+      }
+      if (routeOverlay?.stops.includes(trader.id) && !query) return true;
+      if (
+        !showStalls &&
+        trader.kind === "stall" &&
+        trader.id !== selectedId &&
+        !dataIds.has(trader.id)
+      ) {
+        return false;
+      }
+      if (!query) {
+        return true;
+      }
+      return `${trader.name} ${trader.place} ${trader.npc ?? ""} ${trader.region}`
+        .toLowerCase()
+        .includes(query);
+    });
+  }, [dataIds, search, selectedId, showStalls, routeOverlay]);
+
+  const selectTrader = (traderId: string, pan = false) => {
+    setSelectedId(traderId);
+    setTab("trader");
+    if (isMobile) {
+      setOpenMobile(true);
+    }
+    const trader = traderById.get(traderId);
+    if (pan && trader && isOnMap(trader)) {
+      map.current?.focusOn(trader.position);
+    }
+  };
+
+  const selectAndPan = (traderId: string) => selectTrader(traderId, true);
+
+  const showRoute = (from: string | null, to: string | null) => {
+    const route = from && to ? getRoute(from, to) : null;
+    if (route) map.current?.fitRoute(route.points);
+    setSearch("");
+    setRoutePair({ from, to });
+    setTab("route");
+  };
+
+  const selected = selectedId ? traderById.get(selectedId) : undefined;
+  const searchMatches = search.trim()
+    ? traders
+        .filter((t) =>
+          [t.name, t.place, t.npc, t.region]
+            .join(" ")
+            .toLowerCase()
+            .includes(search.trim().toLowerCase()),
+        )
+        .slice(0, 8)
+    : [];
+
+  return (
+    <>
+      <GoodsDatalist />
+      <div className="h-dvh w-screen overflow-hidden bg-[#c9ccc4] md:w-[calc(100vw-33rem)]">
+        <MapView
+          traders={visibleTraders}
+          selectedId={selectedId}
+          highlightedIds={highlightedIds}
+          dataIds={dataIds}
+          showRoadNetwork={showRoads}
+          route={routeOverlay}
+          onSelect={selectTrader}
+          ref={map}
+        >
+          <div className="w-72 max-w-full space-y-2 border border-border bg-background/95 p-2 shadow-md backdrop-blur">
+            <div className="flex items-center gap-2 md:hidden">
+              <SidebarTrigger />
+              <span className="text-sm font-semibold">Crimson Trader</span>
+            </div>
+            <div className="relative">
+              <IconSearch className="pointer-events-none absolute top-1/2 left-2 size-4 -translate-y-1/2 text-muted-foreground" />
+              <Input
+                className="pl-8"
+                placeholder="Find trader, place or NPC…"
+                value={search}
+                onChange={(event) => setSearch(event.target.value)}
+              />
+            </div>
+            {searchMatches.length > 0 ? (
+              <ul className="max-h-56 overflow-y-auto text-xs">
+                {searchMatches.map((trader) => (
+                  <li key={trader.id}>
+                    <button
+                      type="button"
+                      className="flex w-full items-center gap-2 px-1 py-1 text-left hover:bg-muted"
+                      onClick={() => {
+                        selectTrader(trader.id, true);
+                        setSearch("");
+                      }}
+                    >
+                      <KindDot trader={trader} />
+                      <span className="truncate">{traderLabel(trader)}</span>
+                      <span className="ml-auto text-muted-foreground">{trader.region}</span>
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            ) : null}
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs">
+              <label className="flex items-center gap-1.5">
+                <Switch size="sm" checked={showStalls} onCheckedChange={setShowStalls} />
+                Stalls
+              </label>
+              <label className="flex items-center gap-1.5">
+                <Switch size="sm" checked={showRoads} onCheckedChange={setShowRoads} />
+                Road network
+              </label>
+            </div>
+            <div className="grid grid-cols-2 gap-x-2 gap-y-0.5 text-[11px] text-muted-foreground">
+              {LEGEND_KINDS.map((kind) => (
+                <span key={kind} className="flex items-center gap-1.5">
+                  <KindDot trader={{ kind }} />
+                  {kindLabels[kind]}
+                </span>
+              ))}
+              <span className="col-span-2 flex items-center gap-1.5">
+                <span className="inline-block size-2 rounded-full bg-emerald-500" /> Has your price
+                data
+              </span>
+            </div>
+          </div>
+        </MapView>
+      </div>
+
+      <Sidebar side="right" variant="floating">
+        <Tabs
+          value={tab}
+          onValueChange={(value) => setTab(value as Tab)}
+          className="flex h-full min-h-0 flex-col gap-0"
+        >
+          <SidebarHeader className="gap-2 pb-0">
+            <div className="flex items-center justify-between gap-2">
+              <span className="shrink-0 text-base font-semibold">Crimson Trader</span>
+              <span className="text-[11px] text-muted-foreground">
+                {traders.length} trading locations · {dataIds.size} with your prices
+              </span>
+              <SidebarTrigger className="md:hidden" />
+            </div>
+            <TabsList className="w-full">
+              <TabsTrigger value="plan">Plan</TabsTrigger>
+              <TabsTrigger value="trader">Trader</TabsTrigger>
+              <TabsTrigger value="goods">Goods</TabsTrigger>
+              <TabsTrigger value="route">Route</TabsTrigger>
+            </TabsList>
+          </SidebarHeader>
+          <SidebarContent className="px-3 py-3" key={tab + selectedId}>
+            <TabsContent value="plan">
+              <PlanPanel
+                settings={settings}
+                onSettingsChange={updateSettings}
+                run={run}
+                opportunities={opportunities}
+                enteredTraderCount={dataIds.size}
+                onSelect={selectAndPan}
+                onShowRoute={showRoute}
+              />
+            </TabsContent>
+            <TabsContent value="trader">
+              {selected ? (
+                <TraderPanel
+                  key={selected.id}
+                  trader={selected}
+                  goodsData={trades[selected.id] ?? createEmptyStoredGoods()}
+                  startId={settings.startId}
+                  onChange={(next) => updateTrader(selected.id, next)}
+                  onClose={() => {
+                    setSelectedId(null);
+                    setTab("plan");
+                  }}
+                  onSelect={selectAndPan}
+                  onShowRoute={showRoute}
+                />
+              ) : (
+                <p className="text-xs text-muted-foreground">
+                  Click a trader on the map, or search for one.
+                </p>
+              )}
+            </TabsContent>
+            <TabsContent value="goods">
+              <GoodsPanel
+                trades={trades}
+                focusedGood={focusedGood}
+                onFocusGood={setFocusedGood}
+                onSelect={selectAndPan}
+              />
+            </TabsContent>
+            <TabsContent value="route">
+              <RoutePanel
+                fromId={routePair.from ?? selectedId ?? settings.startId}
+                toId={routePair.to}
+                onChange={showRoute}
+                onSelect={selectAndPan}
+              />
+            </TabsContent>
+          </SidebarContent>
+        </Tabs>
+      </Sidebar>
+    </>
+  );
+}

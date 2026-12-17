@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Crimson Trader
 
-## Getting Started
-
-First, run the development server:
+A wagon-trading planner for **Crimson Desert**. It shows every trading location on the map of Pywel, traces
+road routes and distances between them, lists what each trader buys and sells with its price range, and
+plans the most profitable run from your wagon's starting point.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
+pnpm install
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Features
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **153 trading locations**: the 4 royal trading posts, the guild trade managers, the camp-supply posts, the
+  1.16 trading stalls, and the 3 island posts. Stalls can be hidden from the map.
+- **Road routes**: estimated routes follow the roads drawn on the in-game world map. Distances are in game-world
+  kilometres. Routes that leave the roads are flagged as off-road.
+- **Trader stock lists**: for each trader, the goods it sells (with stock) and buys (with its purchase cap), and the
+  price range it moves within. Royal posts list the goods the court can request and the delivery limits.
+- **Goods catalogue**: all 68 packaged goods, including the 28 added in 1.16 and the 2.04 maritime goods, with
+  their base price and buy/sell price ranges.
+- **Run planner**: enter the live prices you see in game. Where you have no data, the planner can fall back to
+  each post's typical (reference) price. It packs your cargo slots across a multi-stop road route with a
+  min-cost-flow model and a beam search over stop orders. Your price entries are saved in `localStorage`.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Data
 
-## Learn More
+| File                            | What it holds                                                         | Built by                                     |
+| ------------------------------- | --------------------------------------------------------------------- | -------------------------------------------- |
+| `app/data/traderLocations.json` | Positions, kinds, stock lists and price ranges per trader             | `scripts/data/build_data.py`                 |
+| `app/data/goodsCatalog.json`    | Goods, tiers, base prices, price ranges                               | `scripts/data/build_data.py`                 |
+| `app/data/roadNetwork.json`     | Traced road edges between traders (polylines, length, off-road share) | `scripts/road-network/build_road_network.py` |
+| `app/data/traderDetails.ts`     | Hand-curated names, factions and notes                                | by hand                                      |
 
-To learn more about Next.js, take a look at the following resources:
+Sources:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Trading-location pins and landmark names: [MapGenie's Crimson Desert map](https://mapgenie.io/crimson-desert/maps/pywel).
+- Per-trader stock, price ranges, quantities and royal requests: game-file data published in
+  [HYUN-0619/Crimson-Desert-TRADE-MAP](https://github.com/HYUN-0619/Crimson-Desert-TRADE-MAP) (patch 2.07.x).
+- Road routes: traced from MapGenie's world-map tiles (see the pipeline notes in `build_road_network.py`).
+- Goods names, tiers and patch history: `research/goods.md`, and trader notes in `research/traders.md`.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The 55 regular and high-value goods have buy and sell ranges. The nine maritime goods have observed purchase prices only, including [Ludic’s stock at Xamaca](https://www.youtube.com/watch?v=YRQ6SPbV9i0). The four camp goods have no verified bounds. Island posts appear in search and the catalogue only, outside the mainland road graph.
 
-## Deploy on Vercel
+Prices move every refresh, so treat the ranges as bounds and the planner's `~` prices as estimates. Check the live
+price at the trader before you buy.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+To rebuild the data:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+python3 scripts/data/build_data.py                 # traders + goods
+python3 scripts/road-network/build_road_network.py # road routes (downloads ~2,100 map tiles; takes ~15 minutes)
+```

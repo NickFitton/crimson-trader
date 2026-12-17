@@ -1,0 +1,1879 @@
+[
+ {
+  "key": "flour",
+  "name": "Flour",
+  "tier": "regular",
+  "addedIn": "launch",
+  "stackSize": 100,
+  "basePrice": 120,
+  "minPrice": 66,
+  "maxPrice": 696,
+  "buyFromPost": {
+   "min": 66,
+   "max": 252,
+   "posts": 12,
+   "qtyPerRefresh": [
+    45,
+    150
+   ]
+  },
+  "sellToPost": {
+   "min": 168,
+   "max": 696,
+   "posts": 16,
+   "qtyPerRefresh": [
+    60,
+    1000
+   ]
+  },
+  "royalNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~960 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 200-300; Demeniss 200-300; Varnia 200-300; Delesyia 200-300. Since 2.07.02 royal trading opens every 3 days (was 7).",
+  "confidence": "high"
+ },
+ {
+  "key": "cheese",
+  "name": "Cheese",
+  "tier": "regular",
+  "addedIn": "launch",
+  "stackSize": 100,
+  "basePrice": 130,
+  "minPrice": 78,
+  "maxPrice": 780,
+  "buyFromPost": {
+   "min": 78,
+   "max": 338,
+   "posts": 12,
+   "qtyPerRefresh": [
+    29,
+    150
+   ]
+  },
+  "sellToPost": {
+   "min": 130,
+   "max": 780,
+   "posts": 22,
+   "qtyPerRefresh": [
+    200,
+    1000
+   ]
+  },
+  "royalNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~1040 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 150-250; Demeniss 150-200; Varnia 150-250; Delesyia 150-250. Since 2.07.02 royal trading opens every 3 days (was 7).",
+  "confidence": "high"
+ },
+ {
+  "key": "salt",
+  "name": "Salt",
+  "tier": "regular",
+  "addedIn": "launch",
+  "stackSize": 100,
+  "basePrice": 144,
+  "minPrice": 79,
+  "maxPrice": 677,
+  "buyFromPost": {
+   "min": 79,
+   "max": 382,
+   "posts": 12,
+   "qtyPerRefresh": [
+    15,
+    150
+   ]
+  },
+  "sellToPost": {
+   "min": 202,
+   "max": 677,
+   "posts": 16,
+   "qtyPerRefresh": [
+    200,
+    250
+   ]
+  },
+  "royalNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~1152 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 150-250; Demeniss 150-250; Varnia 150-250; Delesyia 150-250. Since 2.07.02 royal trading opens every 3 days (was 7).",
+  "confidence": "high"
+ },
+ {
+  "key": "wool",
+  "name": "Wool",
+  "tier": "regular",
+  "addedIn": "launch",
+  "stackSize": 100,
+  "basePrice": 156,
+  "minPrice": 94,
+  "maxPrice": 764,
+  "buyFromPost": {
+   "min": 94,
+   "max": 296,
+   "posts": 6,
+   "qtyPerRefresh": [
+    38,
+    150
+   ]
+  },
+  "sellToPost": {
+   "min": 203,
+   "max": 764,
+   "posts": 25,
+   "qtyPerRefresh": [
+    50,
+    1000
+   ]
+  },
+  "royalNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~1248 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 100-150; Demeniss 100-150; Varnia 100-150; Delesyia 200-300. Since 2.07.02 royal trading opens every 3 days (was 7).",
+  "confidence": "high"
+ },
+ {
+  "key": "honey",
+  "name": "Honey",
+  "tier": "regular",
+  "addedIn": "launch",
+  "stackSize": 100,
+  "basePrice": 164,
+  "minPrice": 90,
+  "maxPrice": 672,
+  "buyFromPost": {
+   "min": 90,
+   "max": 344,
+   "posts": 11,
+   "qtyPerRefresh": [
+    35,
+    100
+   ]
+  },
+  "sellToPost": {
+   "min": 213,
+   "max": 672,
+   "posts": 22,
+   "qtyPerRefresh": [
+    150,
+    750
+   ]
+  },
+  "royalNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~1312 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 150-200; Demeniss 150-200; Varnia 200-300; Delesyia 100-150. Since 2.07.02 royal trading opens every 3 days (was 7).",
+  "confidence": "high"
+ },
+ {
+  "key": "fish",
+  "name": "Fish Meat",
+  "tier": "regular",
+  "addedIn": "launch",
+  "stackSize": 100,
+  "basePrice": 172,
+  "minPrice": 86,
+  "maxPrice": 1032,
+  "buyFromPost": {
+   "min": 86,
+   "max": 361,
+   "posts": 19,
+   "qtyPerRefresh": [
+    35,
+    100
+   ]
+  },
+  "sellToPost": {
+   "min": 198,
+   "max": 1032,
+   "posts": 20,
+   "qtyPerRefresh": [
+    150,
+    750
+   ]
+  },
+  "royalNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~1376 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 200-300; Demeniss 100-150; Varnia 150-200; Delesyia 100-150. Since 2.07.02 royal trading opens every 3 days (was 7).",
+  "confidence": "high"
+ },
+ {
+  "key": "brimstone",
+  "name": "Brimstone",
+  "tier": "regular",
+  "addedIn": "launch",
+  "stackSize": 100,
+  "basePrice": 180,
+  "minPrice": 90,
+  "maxPrice": 882,
+  "buyFromPost": {
+   "min": 90,
+   "max": 477,
+   "posts": 8,
+   "qtyPerRefresh": [
+    18,
+    100
+   ]
+  },
+  "sellToPost": {
+   "min": 234,
+   "max": 882,
+   "posts": 18,
+   "qtyPerRefresh": [
+    20,
+    800
+   ]
+  },
+  "royalNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~1440 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 150-200; Demeniss 200-300; Varnia 150-200; Delesyia 100-150. Since 2.07.02 royal trading opens every 3 days (was 7).",
+  "confidence": "high"
+ },
+ {
+  "key": "ceramic",
+  "name": "Ceramic",
+  "tier": "regular",
+  "addedIn": "launch",
+  "stackSize": 100,
+  "basePrice": 184,
+  "minPrice": 110,
+  "maxPrice": 1104,
+  "buyFromPost": {
+   "min": 110,
+   "max": 350,
+   "posts": 12,
+   "qtyPerRefresh": [
+    35,
+    100
+   ]
+  },
+  "sellToPost": {
+   "min": 304,
+   "max": 1104,
+   "posts": 20,
+   "qtyPerRefresh": [
+    150,
+    750
+   ]
+  },
+  "royalNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~1472 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 100-150; Demeniss 100-150; Varnia 100-150; Delesyia 200-300. Since 2.07.02 royal trading opens every 3 days (was 7).",
+  "confidence": "high"
+ },
+ {
+  "key": "clothArmor",
+  "name": "Field Cloth Armor",
+  "tier": "regular",
+  "addedIn": "launch",
+  "stackSize": 100,
+  "basePrice": 190,
+  "minPrice": 124,
+  "maxPrice": 1358,
+  "buyFromPost": {
+   "min": 124,
+   "max": 314,
+   "posts": 10,
+   "qtyPerRefresh": [
+    35,
+    100
+   ]
+  },
+  "sellToPost": {
+   "min": 247,
+   "max": 1358,
+   "posts": 17,
+   "qtyPerRefresh": [
+    20,
+    750
+   ]
+  },
+  "royalNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~1520 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 200-300; Demeniss 150-200; Varnia 150-200; Delesyia 150-200. Since 2.07.02 royal trading opens every 3 days (was 7).",
+  "confidence": "high"
+ },
+ {
+  "key": "pelt",
+  "name": "Pelt",
+  "tier": "regular",
+  "addedIn": "launch",
+  "stackSize": 100,
+  "basePrice": 194,
+  "minPrice": 126,
+  "maxPrice": 1183,
+  "buyFromPost": {
+   "min": 126,
+   "max": 504,
+   "posts": 9,
+   "qtyPerRefresh": [
+    25,
+    75
+   ]
+  },
+  "sellToPost": {
+   "min": 272,
+   "max": 1183,
+   "posts": 24,
+   "qtyPerRefresh": [
+    30,
+    750
+   ]
+  },
+  "royalNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~1552 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 150-200; Demeniss 150-200; Varnia 200-300; Delesyia 100-150. Since 2.07.02 royal trading opens every 3 days (was 7).",
+  "confidence": "high"
+ },
+ {
+  "key": "paintings",
+  "name": "Calligraphic Paintings",
+  "tier": "regular",
+  "addedIn": "launch",
+  "stackSize": 100,
+  "basePrice": 200,
+  "minPrice": 110,
+  "maxPrice": 980,
+  "buyFromPost": {
+   "min": 110,
+   "max": 330,
+   "posts": 10,
+   "qtyPerRefresh": [
+    18,
+    100
+   ]
+  },
+  "sellToPost": {
+   "min": 260,
+   "max": 980,
+   "posts": 17,
+   "qtyPerRefresh": [
+    150,
+    750
+   ]
+  },
+  "royalNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~1600 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 100-150; Demeniss 200-300; Varnia 100-150; Delesyia 100-150. Since 2.07.02 royal trading opens every 3 days (was 7).",
+  "confidence": "high"
+ },
+ {
+  "key": "pepper",
+  "name": "Black Pepper",
+  "tier": "regular",
+  "addedIn": "launch",
+  "stackSize": 100,
+  "basePrice": 216,
+  "minPrice": 119,
+  "maxPrice": 1490,
+  "buyFromPost": {
+   "min": 119,
+   "max": 313,
+   "posts": 8,
+   "qtyPerRefresh": [
+    37,
+    150
+   ]
+  },
+  "sellToPost": {
+   "min": 302,
+   "max": 1490,
+   "posts": 21,
+   "qtyPerRefresh": [
+    150,
+    750
+   ]
+  },
+  "royalNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~1728 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 100-150; Demeniss 100-150; Varnia 100-150; Delesyia 300-400. Since 2.07.02 royal trading opens every 3 days (was 7).",
+  "confidence": "high"
+ },
+ {
+  "key": "sugar",
+  "name": "Sugar",
+  "tier": "regular",
+  "addedIn": "launch",
+  "stackSize": 100,
+  "basePrice": 228,
+  "minPrice": 148,
+  "maxPrice": 1117,
+  "buyFromPost": {
+   "min": 148,
+   "max": 684,
+   "posts": 9,
+   "qtyPerRefresh": [
+    35,
+    150
+   ]
+  },
+  "sellToPost": {
+   "min": 319,
+   "max": 1117,
+   "posts": 25,
+   "qtyPerRefresh": [
+    150,
+    750
+   ]
+  },
+  "royalNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~1824 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 100-150; Demeniss 150-200; Varnia 300-400; Delesyia 100-150. Since 2.07.02 royal trading opens every 3 days (was 7).",
+  "confidence": "high"
+ },
+ {
+  "key": "glass",
+  "name": "Glass",
+  "tier": "regular",
+  "addedIn": "launch",
+  "stackSize": 100,
+  "basePrice": 252,
+  "minPrice": 164,
+  "maxPrice": 1537,
+  "buyFromPost": {
+   "min": 164,
+   "max": 554,
+   "posts": 6,
+   "qtyPerRefresh": [
+    26,
+    75
+   ]
+  },
+  "sellToPost": {
+   "min": 353,
+   "max": 1537,
+   "posts": 16,
+   "qtyPerRefresh": [
+    20,
+    250
+   ]
+  },
+  "royalNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~2016 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 100-150; Demeniss 300-400; Varnia 100-150; Delesyia 100-150. Since 2.07.02 royal trading opens every 3 days (was 7).",
+  "confidence": "high"
+ },
+ {
+  "key": "wine",
+  "name": "Wine",
+  "tier": "regular",
+  "addedIn": "launch",
+  "stackSize": 100,
+  "basePrice": 264,
+  "minPrice": 172,
+  "maxPrice": 1610,
+  "buyFromPost": {
+   "min": 172,
+   "max": 502,
+   "posts": 7,
+   "qtyPerRefresh": [
+    26,
+    75
+   ]
+  },
+  "sellToPost": {
+   "min": 343,
+   "max": 1610,
+   "posts": 26,
+   "qtyPerRefresh": [
+    50,
+    750
+   ]
+  },
+  "royalNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~2112 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 300-400; Demeniss 150-200; Varnia 150-200; Delesyia 100-150. Since 2.07.02 royal trading opens every 3 days (was 7).",
+  "confidence": "high"
+ },
+ {
+  "key": "tobacco",
+  "name": "Tobacco",
+  "tier": "regular",
+  "addedIn": "launch",
+  "stackSize": 100,
+  "basePrice": 288,
+  "minPrice": 187,
+  "maxPrice": 2059,
+  "buyFromPost": {
+   "min": 187,
+   "max": 749,
+   "posts": 15,
+   "qtyPerRefresh": [
+    19,
+    75
+   ]
+  },
+  "sellToPost": {
+   "min": 374,
+   "max": 2059,
+   "posts": 27,
+   "qtyPerRefresh": [
+    30,
+    150
+   ]
+  },
+  "royalNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~2304 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 100-150; Demeniss 100-150; Varnia 300-400; Delesyia 100-150. Since 2.07.02 royal trading opens every 3 days (was 7).",
+  "confidence": "high"
+ },
+ {
+  "key": "ginseng",
+  "name": "Red Ginseng",
+  "tier": "regular",
+  "addedIn": "launch",
+  "stackSize": 100,
+  "basePrice": 312,
+  "minPrice": 187,
+  "maxPrice": 2246,
+  "buyFromPost": {
+   "min": 187,
+   "max": 811,
+   "posts": 9,
+   "qtyPerRefresh": [
+    16,
+    75
+   ]
+  },
+  "sellToPost": {
+   "min": 437,
+   "max": 2246,
+   "posts": 19,
+   "qtyPerRefresh": [
+    20,
+    200
+   ]
+  },
+  "royalNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~2496 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 150-200; Demeniss 150-200; Varnia 100-150; Delesyia 300-400. Since 2.07.02 royal trading opens every 3 days (was 7).",
+  "confidence": "high"
+ },
+ {
+  "key": "chainmail",
+  "name": "Field Chain Mail",
+  "tier": "regular",
+  "addedIn": "launch",
+  "stackSize": 100,
+  "basePrice": 324,
+  "minPrice": 211,
+  "maxPrice": 1588,
+  "buyFromPost": {
+   "min": 211,
+   "max": 535,
+   "posts": 8,
+   "qtyPerRefresh": [
+    25,
+    75
+   ]
+  },
+  "sellToPost": {
+   "min": 421,
+   "max": 1588,
+   "posts": 12,
+   "qtyPerRefresh": [
+    50,
+    250
+   ]
+  },
+  "royalNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~2592 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 300-400; Demeniss 100-150; Varnia 100-150; Delesyia 100-150. Since 2.07.02 royal trading opens every 3 days (was 7).",
+  "confidence": "high"
+ },
+ {
+  "key": "gunpowder",
+  "name": "Gunpowder",
+  "tier": "regular",
+  "addedIn": "launch",
+  "stackSize": 100,
+  "basePrice": 336,
+  "minPrice": 202,
+  "maxPrice": 1378,
+  "buyFromPost": {
+   "min": 202,
+   "max": 571,
+   "posts": 8,
+   "qtyPerRefresh": [
+    16,
+    75
+   ]
+  },
+  "sellToPost": {
+   "min": 470,
+   "max": 1378,
+   "posts": 20,
+   "qtyPerRefresh": [
+    60,
+    300
+   ]
+  },
+  "royalNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~2688 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 100-150; Demeniss 300-400; Varnia 100-150; Delesyia 150-200. Since 2.07.02 royal trading opens every 3 days (was 7).",
+  "confidence": "high"
+ },
+ {
+  "key": "silk",
+  "name": "Silk",
+  "tier": "regular",
+  "addedIn": "launch",
+  "stackSize": 100,
+  "basePrice": 348,
+  "minPrice": 209,
+  "maxPrice": 1427,
+  "buyFromPost": {
+   "min": 209,
+   "max": 922,
+   "posts": 9,
+   "qtyPerRefresh": [
+    25,
+    100
+   ]
+  },
+  "sellToPost": {
+   "min": 452,
+   "max": 1427,
+   "posts": 26,
+   "qtyPerRefresh": [
+    30,
+    200
+   ]
+  },
+  "royalNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~2784 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 100-150; Demeniss 100-150; Varnia 100-150; Delesyia 400-500. Since 2.07.02 royal trading opens every 3 days (was 7).",
+  "confidence": "high"
+ },
+ {
+  "key": "lacquer",
+  "name": "Nacre Lacquer",
+  "tier": "regular",
+  "addedIn": "launch",
+  "stackSize": 100,
+  "basePrice": 372,
+  "minPrice": 242,
+  "maxPrice": 2660,
+  "buyFromPost": {
+   "min": 242,
+   "max": 986,
+   "posts": 8,
+   "qtyPerRefresh": [
+    15,
+    50
+   ]
+  },
+  "sellToPost": {
+   "min": 651,
+   "max": 2660,
+   "posts": 20,
+   "qtyPerRefresh": [
+    20,
+    300
+   ]
+  },
+  "royalNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~2976 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 100-150; Demeniss 100-150; Varnia 400-500; Delesyia 100-150. Since 2.07.02 royal trading opens every 3 days (was 7).",
+  "confidence": "high"
+ },
+ {
+  "key": "sword",
+  "name": "Ceremonial Sword",
+  "tier": "regular",
+  "addedIn": "launch",
+  "stackSize": 100,
+  "basePrice": 384,
+  "minPrice": 250,
+  "maxPrice": 1574,
+  "buyFromPost": {
+   "min": 250,
+   "max": 730,
+   "posts": 8,
+   "qtyPerRefresh": [
+    17,
+    50
+   ]
+  },
+  "sellToPost": {
+   "min": 538,
+   "max": 1574,
+   "posts": 17,
+   "qtyPerRefresh": [
+    20,
+    100
+   ]
+  },
+  "royalNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~3072 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 100-150; Demeniss 400-500; Varnia 100-150; Delesyia 100-150. Since 2.07.02 royal trading opens every 3 days (was 7).",
+  "confidence": "high"
+ },
+ {
+  "key": "carpets",
+  "name": "Carpets",
+  "tier": "regular",
+  "addedIn": "launch",
+  "stackSize": 100,
+  "basePrice": 396,
+  "minPrice": 257,
+  "maxPrice": 1940,
+  "buyFromPost": {
+   "min": 257,
+   "max": 673,
+   "posts": 9,
+   "qtyPerRefresh": [
+    15,
+    75
+   ]
+  },
+  "sellToPost": {
+   "min": 515,
+   "max": 1940,
+   "posts": 18,
+   "qtyPerRefresh": [
+    20,
+    200
+   ]
+  },
+  "royalNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~3168 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 400-500; Demeniss 100-150; Varnia 100-150; Delesyia 100-150. Since 2.07.02 royal trading opens every 3 days (was 7).",
+  "confidence": "high"
+ },
+ {
+  "key": "gun",
+  "name": "Gun",
+  "tier": "regular",
+  "addedIn": "launch",
+  "stackSize": 100,
+  "basePrice": 408,
+  "minPrice": 204,
+  "maxPrice": 1999,
+  "buyFromPost": {
+   "min": 204,
+   "max": 857,
+   "posts": 8,
+   "qtyPerRefresh": [
+    19,
+    50
+   ]
+  },
+  "sellToPost": {
+   "min": 571,
+   "max": 1999,
+   "posts": 18,
+   "qtyPerRefresh": [
+    30,
+    150
+   ]
+  },
+  "royalNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~3264 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 100-150; Demeniss 400-500; Varnia 100-150; Delesyia 150-200. Since 2.07.02 royal trading opens every 3 days (was 7).",
+  "confidence": "high"
+ },
+ {
+  "key": "armor",
+  "name": "Ceremonial Armor",
+  "tier": "regular",
+  "addedIn": "launch",
+  "stackSize": 100,
+  "basePrice": 432,
+  "minPrice": 259,
+  "maxPrice": 2030,
+  "buyFromPost": {
+   "min": 259,
+   "max": 821,
+   "posts": 9,
+   "qtyPerRefresh": [
+    15,
+    50
+   ]
+  },
+  "sellToPost": {
+   "min": 605,
+   "max": 2030,
+   "posts": 14,
+   "qtyPerRefresh": [
+    20,
+    100
+   ]
+  },
+  "royalNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~3456 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 400-500; Demeniss 100-150; Varnia 100-150; Delesyia 100-150. Since 2.07.02 royal trading opens every 3 days (was 7).",
+  "confidence": "high"
+ },
+ {
+  "key": "jade",
+  "name": "Jade",
+  "tier": "regular",
+  "addedIn": "launch",
+  "stackSize": 100,
+  "basePrice": 456,
+  "minPrice": 274,
+  "maxPrice": 2645,
+  "buyFromPost": {
+   "min": 274,
+   "max": 775,
+   "posts": 7,
+   "qtyPerRefresh": [
+    15,
+    30
+   ]
+  },
+  "sellToPost": {
+   "min": 638,
+   "max": 2645,
+   "posts": 23,
+   "qtyPerRefresh": [
+    20,
+    100
+   ]
+  },
+  "royalNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~3648 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 100-150; Demeniss 100-150; Varnia 400-500; Delesyia 100-150. Since 2.07.02 royal trading opens every 3 days (was 7).",
+  "confidence": "high"
+ },
+ {
+  "key": "ivory",
+  "name": "Ivory",
+  "tier": "regular",
+  "addedIn": "launch",
+  "stackSize": 100,
+  "basePrice": 480,
+  "minPrice": 360,
+  "maxPrice": 3840,
+  "buyFromPost": {
+   "min": 360,
+   "max": 1440,
+   "posts": 8,
+   "qtyPerRefresh": [
+    16,
+    75
+   ]
+  },
+  "sellToPost": {
+   "min": 672,
+   "max": 3840,
+   "posts": 27,
+   "qtyPerRefresh": [
+    20,
+    100
+   ]
+  },
+  "royalNote": "Royal trading posts (Hernand, Demeniss, Varnia, Delesyia) pay ~8x base = ~3840 (derived from one in-game observation: Packaged Tobacco 2,304 = 288x8; whisperofthehouse saw Varnia royal Cheese at 1,000 vs 8x130=1,040). Delivery limit per opening by region: Hernand 100-150; Demeniss 100-150; Varnia 100-150; Delesyia 400-500. Since 2.07.02 royal trading opens every 3 days (was 7).",
+  "confidence": "high"
+ },
+ {
+  "key": "nutritiousJerky",
+  "name": "Nutritious Jerky",
+  "tier": "regular",
+  "addedIn": "1.16",
+  "stackSize": 100,
+  "basePrice": 204,
+  "minPrice": 112,
+  "maxPrice": 836,
+  "buyFromPost": {
+   "min": 112,
+   "max": 388,
+   "posts": 12,
+   "qtyPerRefresh": [
+    26,
+    100
+   ]
+  },
+  "sellToPost": {
+   "min": 265,
+   "max": 836,
+   "posts": 15,
+   "qtyPerRefresh": [
+    150,
+    750
+   ]
+  },
+  "royalNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+  "confidence": "high"
+ },
+ {
+  "key": "flintKit",
+  "name": "Flint Kit",
+  "tier": "regular",
+  "addedIn": "1.16",
+  "stackSize": 100,
+  "basePrice": 260,
+  "minPrice": 143,
+  "maxPrice": 1066,
+  "buyFromPost": {
+   "min": 143,
+   "max": 494,
+   "posts": 15,
+   "qtyPerRefresh": [
+    15,
+    75
+   ]
+  },
+  "sellToPost": {
+   "min": 338,
+   "max": 1066,
+   "posts": 21,
+   "qtyPerRefresh": [
+    50,
+    250
+   ]
+  },
+  "royalNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+  "confidence": "high"
+ },
+ {
+  "key": "horseshoe",
+  "name": "Horseshoe",
+  "tier": "regular",
+  "addedIn": "1.16",
+  "stackSize": 100,
+  "basePrice": 282,
+  "minPrice": 155,
+  "maxPrice": 1072,
+  "buyFromPost": {
+   "min": 155,
+   "max": 479,
+   "posts": 10,
+   "qtyPerRefresh": [
+    25,
+    75
+   ]
+  },
+  "sellToPost": {
+   "min": 367,
+   "max": 1072,
+   "posts": 20,
+   "qtyPerRefresh": [
+    30,
+    750
+   ]
+  },
+  "royalNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+  "confidence": "high"
+ },
+ {
+  "key": "cannonPowder",
+  "name": "Cannon Powder",
+  "tier": "regular",
+  "addedIn": "1.16",
+  "stackSize": 100,
+  "basePrice": 360,
+  "minPrice": 198,
+  "maxPrice": 1692,
+  "buyFromPost": {
+   "min": 198,
+   "max": 612,
+   "posts": 5,
+   "qtyPerRefresh": [
+    20,
+    75
+   ]
+  },
+  "sellToPost": {
+   "min": 468,
+   "max": 1692,
+   "posts": 20,
+   "qtyPerRefresh": [
+    60,
+    300
+   ]
+  },
+  "royalNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+  "confidence": "high"
+ },
+ {
+  "key": "glowingMushroom",
+  "name": "Glowing Mushroom",
+  "tier": "high-value",
+  "addedIn": "1.16",
+  "stackSize": 10,
+  "basePrice": 6400,
+  "minPrice": 5120,
+  "maxPrice": 23680,
+  "buyFromPost": {
+   "min": 5120,
+   "max": 7680,
+   "posts": 3,
+   "qtyPerRefresh": [
+    3,
+    3
+   ]
+  },
+  "sellToPost": {
+   "min": 7680,
+   "max": 23680,
+   "posts": 3,
+   "qtyPerRefresh": [
+    3,
+    10
+   ]
+  },
+  "royalNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+  "confidence": "high"
+ },
+ {
+  "key": "telescope",
+  "name": "Telescope",
+  "tier": "high-value",
+  "addedIn": "1.16",
+  "stackSize": 10,
+  "basePrice": 19200,
+  "minPrice": 15360,
+  "maxPrice": 71040,
+  "buyFromPost": {
+   "min": 15360,
+   "max": 23040,
+   "posts": 1,
+   "qtyPerRefresh": [
+    3,
+    3
+   ]
+  },
+  "sellToPost": {
+   "min": 32640,
+   "max": 71040,
+   "posts": 3,
+   "qtyPerRefresh": [
+    1,
+    3
+   ]
+  },
+  "royalNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+  "confidence": "high"
+ },
+ {
+  "key": "premiumToolBundle",
+  "name": "Premium Tool Bundle",
+  "tier": "high-value",
+  "addedIn": "1.16",
+  "stackSize": 10,
+  "basePrice": 21120,
+  "minPrice": 16896,
+  "maxPrice": 78144,
+  "buyFromPost": {
+   "min": 16896,
+   "max": 25344,
+   "posts": 1,
+   "qtyPerRefresh": [
+    3,
+    3
+   ]
+  },
+  "sellToPost": {
+   "min": 25344,
+   "max": 78144,
+   "posts": 3,
+   "qtyPerRefresh": [
+    1,
+    3
+   ]
+  },
+  "royalNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+  "confidence": "high"
+ },
+ {
+  "key": "pricklyPearChocolate",
+  "name": "Prickly Pear Chocolate",
+  "tier": "high-value",
+  "addedIn": "1.16",
+  "stackSize": 10,
+  "basePrice": 21500,
+  "minPrice": 17200,
+  "maxPrice": 79550,
+  "buyFromPost": {
+   "min": 17200,
+   "max": 25800,
+   "posts": 1,
+   "qtyPerRefresh": [
+    3,
+    3
+   ]
+  },
+  "sellToPost": {
+   "min": 25800,
+   "max": 79550,
+   "posts": 3,
+   "qtyPerRefresh": [
+    1,
+    1
+   ]
+  },
+  "royalNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+  "confidence": "high"
+ },
+ {
+  "key": "coolant",
+  "name": "Coolant",
+  "tier": "high-value",
+  "addedIn": "1.16",
+  "stackSize": 10,
+  "basePrice": 22640,
+  "minPrice": 18112,
+  "maxPrice": 83768,
+  "buyFromPost": {
+   "min": 18112,
+   "max": 27168,
+   "posts": 1,
+   "qtyPerRefresh": [
+    3,
+    3
+   ]
+  },
+  "sellToPost": {
+   "min": 27168,
+   "max": 83768,
+   "posts": 3,
+   "qtyPerRefresh": [
+    1,
+    3
+   ]
+  },
+  "royalNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+  "confidence": "high"
+ },
+ {
+  "key": "rockSalt",
+  "name": "Rock Salt",
+  "tier": "high-value",
+  "addedIn": "1.16",
+  "stackSize": 10,
+  "basePrice": 23040,
+  "minPrice": 18432,
+  "maxPrice": 85248,
+  "buyFromPost": {
+   "min": 18432,
+   "max": 27648,
+   "posts": 1,
+   "qtyPerRefresh": [
+    3,
+    3
+   ]
+  },
+  "sellToPost": {
+   "min": 27648,
+   "max": 85248,
+   "posts": 3,
+   "qtyPerRefresh": [
+    1,
+    3
+   ]
+  },
+  "royalNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+  "confidence": "high"
+ },
+ {
+  "key": "pearl",
+  "name": "Pearl",
+  "tier": "high-value",
+  "addedIn": "1.16",
+  "stackSize": 10,
+  "basePrice": 24000,
+  "minPrice": 19200,
+  "maxPrice": 88800,
+  "buyFromPost": {
+   "min": 19200,
+   "max": 28800,
+   "posts": 1,
+   "qtyPerRefresh": [
+    3,
+    3
+   ]
+  },
+  "sellToPost": {
+   "min": 40800,
+   "max": 88800,
+   "posts": 3,
+   "qtyPerRefresh": [
+    1,
+    3
+   ]
+  },
+  "royalNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+  "confidence": "high"
+ },
+ {
+  "key": "premiumLubricant",
+  "name": "Premium Lubricant",
+  "tier": "high-value",
+  "addedIn": "1.16",
+  "stackSize": 10,
+  "basePrice": 26400,
+  "minPrice": 21120,
+  "maxPrice": 97680,
+  "buyFromPost": {
+   "min": 21120,
+   "max": 31680,
+   "posts": 1,
+   "qtyPerRefresh": [
+    3,
+    3
+   ]
+  },
+  "sellToPost": {
+   "min": 44880,
+   "max": 97680,
+   "posts": 3,
+   "qtyPerRefresh": [
+    1,
+    3
+   ]
+  },
+  "royalNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+  "confidence": "high"
+ },
+ {
+  "key": "divineMushrooms",
+  "name": "Divine Mushrooms",
+  "tier": "high-value",
+  "addedIn": "1.16",
+  "stackSize": 10,
+  "basePrice": 28800,
+  "minPrice": 23040,
+  "maxPrice": 106560,
+  "buyFromPost": {
+   "min": 23040,
+   "max": 34560,
+   "posts": 1,
+   "qtyPerRefresh": [
+    3,
+    3
+   ]
+  },
+  "sellToPost": {
+   "min": 34560,
+   "max": 106560,
+   "posts": 3,
+   "qtyPerRefresh": [
+    1,
+    2
+   ]
+  },
+  "royalNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+  "confidence": "high"
+ },
+ {
+  "key": "resin",
+  "name": "Resin",
+  "tier": "high-value",
+  "addedIn": "1.16",
+  "stackSize": 10,
+  "basePrice": 28840,
+  "minPrice": 23072,
+  "maxPrice": 106708,
+  "buyFromPost": {
+   "min": 23072,
+   "max": 34608,
+   "posts": 1,
+   "qtyPerRefresh": [
+    3,
+    3
+   ]
+  },
+  "sellToPost": {
+   "min": 34608,
+   "max": 106708,
+   "posts": 3,
+   "qtyPerRefresh": [
+    1,
+    2
+   ]
+  },
+  "royalNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+  "confidence": "high"
+ },
+ {
+  "key": "bottledShip",
+  "name": "Bottled Ship",
+  "tier": "high-value",
+  "addedIn": "1.16",
+  "stackSize": 10,
+  "basePrice": 33600,
+  "minPrice": 26880,
+  "maxPrice": 124320,
+  "buyFromPost": {
+   "min": 26880,
+   "max": 40320,
+   "posts": 1,
+   "qtyPerRefresh": [
+    2,
+    2
+   ]
+  },
+  "sellToPost": {
+   "min": 40320,
+   "max": 124320,
+   "posts": 3,
+   "qtyPerRefresh": [
+    1,
+    3
+   ]
+  },
+  "royalNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+  "confidence": "high"
+ },
+ {
+  "key": "ceremonialBowl",
+  "name": "Ceremonial Bowl",
+  "tier": "high-value",
+  "addedIn": "1.16",
+  "stackSize": 10,
+  "basePrice": 36480,
+  "minPrice": 29184,
+  "maxPrice": 134976,
+  "buyFromPost": {
+   "min": 29184,
+   "max": 43776,
+   "posts": 1,
+   "qtyPerRefresh": [
+    2,
+    2
+   ]
+  },
+  "sellToPost": {
+   "min": 62016,
+   "max": 134976,
+   "posts": 3,
+   "qtyPerRefresh": [
+    1,
+    3
+   ]
+  },
+  "royalNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+  "confidence": "high"
+ },
+ {
+  "key": "compass",
+  "name": "Compass",
+  "tier": "high-value",
+  "addedIn": "1.16",
+  "stackSize": 10,
+  "basePrice": 38400,
+  "minPrice": 30720,
+  "maxPrice": 142080,
+  "buyFromPost": {
+   "min": 30720,
+   "max": 46080,
+   "posts": 1,
+   "qtyPerRefresh": [
+    2,
+    2
+   ]
+  },
+  "sellToPost": {
+   "min": 46080,
+   "max": 142080,
+   "posts": 3,
+   "qtyPerRefresh": [
+    1,
+    3
+   ]
+  },
+  "royalNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+  "confidence": "high"
+ },
+ {
+  "key": "brimstoneCrystal",
+  "name": "Brimstone Crystal",
+  "tier": "high-value",
+  "addedIn": "1.16",
+  "stackSize": 10,
+  "basePrice": 43200,
+  "minPrice": 34560,
+  "maxPrice": 159840,
+  "buyFromPost": {
+   "min": 34560,
+   "max": 51840,
+   "posts": 1,
+   "qtyPerRefresh": [
+    2,
+    2
+   ]
+  },
+  "sellToPost": {
+   "min": 51840,
+   "max": 159840,
+   "posts": 3,
+   "qtyPerRefresh": [
+    1,
+    2
+   ]
+  },
+  "royalNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+  "confidence": "high"
+ },
+ {
+  "key": "varnianWater",
+  "name": "Varnian Water",
+  "tier": "high-value",
+  "addedIn": "1.16",
+  "stackSize": 10,
+  "basePrice": 46080,
+  "minPrice": 36864,
+  "maxPrice": 170496,
+  "buyFromPost": {
+   "min": 36864,
+   "max": 55296,
+   "posts": 2,
+   "qtyPerRefresh": [
+    1,
+    1
+   ]
+  },
+  "sellToPost": {
+   "min": 55296,
+   "max": 170496,
+   "posts": 3,
+   "qtyPerRefresh": [
+    1,
+    2
+   ]
+  },
+  "royalNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+  "confidence": "high"
+ },
+ {
+  "key": "scorpionInAmber",
+  "name": "Scorpion in Amber",
+  "tier": "high-value",
+  "addedIn": "1.16",
+  "stackSize": 10,
+  "basePrice": 47040,
+  "minPrice": 37632,
+  "maxPrice": 174048,
+  "buyFromPost": {
+   "min": 37632,
+   "max": 56448,
+   "posts": 2,
+   "qtyPerRefresh": [
+    1,
+    1
+   ]
+  },
+  "sellToPost": {
+   "min": 79968,
+   "max": 174048,
+   "posts": 3,
+   "qtyPerRefresh": [
+    1,
+    2
+   ]
+  },
+  "royalNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+  "confidence": "high"
+ },
+ {
+  "key": "queenBeeHoneyExtract",
+  "name": "Queen Bee Honey Extract",
+  "tier": "high-value",
+  "addedIn": "1.16",
+  "stackSize": 10,
+  "basePrice": 48000,
+  "minPrice": 38400,
+  "maxPrice": 177600,
+  "buyFromPost": {
+   "min": 38400,
+   "max": 57600,
+   "posts": 1,
+   "qtyPerRefresh": [
+    2,
+    2
+   ]
+  },
+  "sellToPost": {
+   "min": 57600,
+   "max": 177600,
+   "posts": 3,
+   "qtyPerRefresh": [
+    1,
+    2
+   ]
+  },
+  "royalNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+  "confidence": "high"
+ },
+ {
+  "key": "freezingStone",
+  "name": "Freezing Stone",
+  "tier": "high-value",
+  "addedIn": "1.16",
+  "stackSize": 10,
+  "basePrice": 57600,
+  "minPrice": 46080,
+  "maxPrice": 213120,
+  "buyFromPost": {
+   "min": 46080,
+   "max": 69120,
+   "posts": 1,
+   "qtyPerRefresh": [
+    1,
+    1
+   ]
+  },
+  "sellToPost": {
+   "min": 69120,
+   "max": 213120,
+   "posts": 3,
+   "qtyPerRefresh": [
+    1,
+    3
+   ]
+  },
+  "royalNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+  "confidence": "high"
+ },
+ {
+  "key": "lightningstruckJujubeTree",
+  "name": "Lightning-Struck Jujube Tree",
+  "tier": "high-value",
+  "addedIn": "1.16",
+  "stackSize": 10,
+  "basePrice": 67200,
+  "minPrice": 53760,
+  "maxPrice": 248640,
+  "buyFromPost": {
+   "min": 53760,
+   "max": 80640,
+   "posts": 1,
+   "qtyPerRefresh": [
+    1,
+    1
+   ]
+  },
+  "sellToPost": {
+   "min": 80640,
+   "max": 248640,
+   "posts": 3,
+   "qtyPerRefresh": [
+    1,
+    3
+   ]
+  },
+  "royalNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+  "confidence": "high"
+ },
+ {
+  "key": "whiteDeerHide",
+  "name": "White Deer Hide",
+  "tier": "high-value",
+  "addedIn": "1.16",
+  "stackSize": 10,
+  "basePrice": 72000,
+  "minPrice": 57600,
+  "maxPrice": 266400,
+  "buyFromPost": {
+   "min": 57600,
+   "max": 86400,
+   "posts": 1,
+   "qtyPerRefresh": [
+    1,
+    1
+   ]
+  },
+  "sellToPost": {
+   "min": 86400,
+   "max": 266400,
+   "posts": 3,
+   "qtyPerRefresh": [
+    1,
+    3
+   ]
+  },
+  "royalNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+  "confidence": "high"
+ },
+ {
+  "key": "windupTableClock",
+  "name": "Wind-up Table Clock",
+  "tier": "high-value",
+  "addedIn": "1.16",
+  "stackSize": 10,
+  "basePrice": 76800,
+  "minPrice": 61440,
+  "maxPrice": 284160,
+  "buyFromPost": {
+   "min": 61440,
+   "max": 92160,
+   "posts": 1,
+   "qtyPerRefresh": [
+    1,
+    1
+   ]
+  },
+  "sellToPost": {
+   "min": 92160,
+   "max": 284160,
+   "posts": 3,
+   "qtyPerRefresh": [
+    1,
+    3
+   ]
+  },
+  "royalNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+  "confidence": "high"
+ },
+ {
+  "key": "frostGhostsTear",
+  "name": "Frost Ghost's Tear",
+  "tier": "high-value",
+  "addedIn": "1.16",
+  "stackSize": 10,
+  "basePrice": 81600,
+  "minPrice": 65280,
+  "maxPrice": 301920,
+  "buyFromPost": {
+   "min": 65280,
+   "max": 97920,
+   "posts": 1,
+   "qtyPerRefresh": [
+    1,
+    1
+   ]
+  },
+  "sellToPost": {
+   "min": 138720,
+   "max": 301920,
+   "posts": 3,
+   "qtyPerRefresh": [
+    1,
+    2
+   ]
+  },
+  "royalNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+  "confidence": "high"
+ },
+ {
+  "key": "codeOfSolumen",
+  "name": "Code of Solumen",
+  "tier": "high-value",
+  "addedIn": "1.16",
+  "stackSize": 10,
+  "basePrice": 86400,
+  "minPrice": 69120,
+  "maxPrice": 319680,
+  "buyFromPost": {
+   "min": 69120,
+   "max": 103680,
+   "posts": 1,
+   "qtyPerRefresh": [
+    1,
+    1
+   ]
+  },
+  "sellToPost": {
+   "min": 103680,
+   "max": 319680,
+   "posts": 3,
+   "qtyPerRefresh": [
+    1,
+    2
+   ]
+  },
+  "royalNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+  "confidence": "high"
+ },
+ {
+  "key": "eversnowRoot",
+  "name": "Eversnow Root",
+  "tier": "high-value",
+  "addedIn": "1.16",
+  "stackSize": 10,
+  "basePrice": 96000,
+  "minPrice": 76800,
+  "maxPrice": 355200,
+  "buyFromPost": {
+   "min": 76800,
+   "max": 115200,
+   "posts": 1,
+   "qtyPerRefresh": [
+    1,
+    1
+   ]
+  },
+  "sellToPost": {
+   "min": 115200,
+   "max": 355200,
+   "posts": 3,
+   "qtyPerRefresh": [
+    1,
+    2
+   ]
+  },
+  "royalNote": "Not in any royal trading post's accepted list (royal posts only take the 27 launch goods).",
+  "confidence": "high"
+ },
+ {
+  "key": "provisions",
+  "name": "Provisions",
+  "tier": "camp",
+  "addedIn": "launch",
+  "stackSize": 100,
+  "basePrice": 4000,
+  "minPrice": null,
+  "maxPrice": null,
+  "buyFromPost": null,
+  "sellToPost": null,
+  "royalNote": null,
+  "confidence": "low"
+ },
+ {
+  "key": "stone",
+  "name": "Stone",
+  "tier": "camp",
+  "addedIn": "launch",
+  "stackSize": 100,
+  "basePrice": 8000,
+  "minPrice": null,
+  "maxPrice": null,
+  "buyFromPost": null,
+  "sellToPost": null,
+  "royalNote": null,
+  "confidence": "low"
+ },
+ {
+  "key": "timber",
+  "name": "Timber",
+  "tier": "camp",
+  "addedIn": "launch",
+  "stackSize": 100,
+  "basePrice": 8000,
+  "minPrice": null,
+  "maxPrice": null,
+  "buyFromPost": null,
+  "sellToPost": null,
+  "royalNote": null,
+  "confidence": "low"
+ },
+ {
+  "key": "arms",
+  "name": "Arms",
+  "tier": "camp",
+  "addedIn": "launch",
+  "stackSize": 100,
+  "basePrice": 20000,
+  "minPrice": null,
+  "maxPrice": null,
+  "buyFromPost": null,
+  "sellToPost": null,
+  "royalNote": null,
+  "confidence": "low"
+ },
+ {
+  "key": "redSeaweedBundle",
+  "name": "Red Seaweed Bundle",
+  "tier": "maritime",
+  "addedIn": "unknown",
+  "stackSize": 100,
+  "basePrice": null,
+  "minPrice": null,
+  "maxPrice": null,
+  "buyFromPost": {
+   "min": 1514,
+   "max": 1514,
+   "posts": 1,
+   "qtyPerRefresh": null
+  },
+  "sellToPost": null,
+  "royalNote": null,
+  "confidence": "low"
+ },
+ {
+  "key": "premiumMussels",
+  "name": "Premium Mussels",
+  "tier": "maritime",
+  "addedIn": "unknown",
+  "stackSize": 100,
+  "basePrice": null,
+  "minPrice": null,
+  "maxPrice": null,
+  "buyFromPost": {
+   "min": 1866,
+   "max": 1866,
+   "posts": 1,
+   "qtyPerRefresh": null
+  },
+  "sellToPost": null,
+  "royalNote": null,
+  "confidence": "low"
+ },
+ {
+  "key": "kelpBundle",
+  "name": "Kelp Bundle",
+  "tier": "maritime",
+  "addedIn": "unknown",
+  "stackSize": 100,
+  "basePrice": null,
+  "minPrice": null,
+  "maxPrice": null,
+  "buyFromPost": {
+   "min": 2186,
+   "max": 2186,
+   "posts": 1,
+   "qtyPerRefresh": null
+  },
+  "sellToPost": null,
+  "royalNote": null,
+  "confidence": "low"
+ },
+ {
+  "key": "premiumSeaPineapples",
+  "name": "Premium Sea Pineapples",
+  "tier": "maritime",
+  "addedIn": "unknown",
+  "stackSize": 100,
+  "basePrice": null,
+  "minPrice": null,
+  "maxPrice": null,
+  "buyFromPost": {
+   "min": 2033,
+   "max": 2033,
+   "posts": 1,
+   "qtyPerRefresh": null
+  },
+  "sellToPost": null,
+  "royalNote": null,
+  "confidence": "low"
+ },
+ {
+  "key": "premiumScallops",
+  "name": "Premium Scallops",
+  "tier": "maritime",
+  "addedIn": "unknown",
+  "stackSize": 100,
+  "basePrice": null,
+  "minPrice": null,
+  "maxPrice": null,
+  "buyFromPost": {
+   "min": 2352,
+   "max": 2352,
+   "posts": 1,
+   "qtyPerRefresh": null
+  },
+  "sellToPost": null,
+  "royalNote": null,
+  "confidence": "low"
+ },
+ {
+  "key": "specialAbalone",
+  "name": "Special Abalone",
+  "tier": "maritime",
+  "addedIn": "unknown",
+  "stackSize": 100,
+  "basePrice": null,
+  "minPrice": null,
+  "maxPrice": null,
+  "buyFromPost": {
+   "min": 3398,
+   "max": 3398,
+   "posts": 1,
+   "qtyPerRefresh": null
+  },
+  "sellToPost": null,
+  "royalNote": null,
+  "confidence": "low"
+ },
+ {
+  "key": "octopusleggedCandlestick",
+  "name": "Octopus-legged Candlestick",
+  "tier": "maritime",
+  "addedIn": "unknown",
+  "stackSize": 100,
+  "basePrice": null,
+  "minPrice": null,
+  "maxPrice": null,
+  "buyFromPost": {
+   "min": 12606,
+   "max": 12606,
+   "posts": 1,
+   "qtyPerRefresh": null
+  },
+  "sellToPost": null,
+  "royalNote": null,
+  "confidence": "low"
+ },
+ {
+  "key": "blueCoralLamp",
+  "name": "Blue Coral Lamp",
+  "tier": "maritime",
+  "addedIn": "unknown",
+  "stackSize": 100,
+  "basePrice": null,
+  "minPrice": null,
+  "maxPrice": null,
+  "buyFromPost": {
+   "min": 18386,
+   "max": 18386,
+   "posts": 1,
+   "qtyPerRefresh": null
+  },
+  "sellToPost": null,
+  "royalNote": null,
+  "confidence": "low"
+ },
+ {
+  "key": "pearlRemembranceLamp",
+  "name": "Pearl Remembrance Lamp",
+  "tier": "maritime",
+  "addedIn": "unknown",
+  "stackSize": 100,
+  "basePrice": null,
+  "minPrice": null,
+  "maxPrice": null,
+  "buyFromPost": {
+   "min": 41190,
+   "max": 41190,
+   "posts": 1,
+   "qtyPerRefresh": null
+  },
+  "sellToPost": null,
+  "royalNote": null,
+  "confidence": "low"
+ }
+]

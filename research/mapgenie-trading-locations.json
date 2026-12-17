@@ -1,0 +1,1208 @@
+[
+ {
+  "mapgenieId": 543988,
+  "title": "Royal Trading Post",
+  "region": "Hernand",
+  "nearest": "Hernand Castle",
+  "lat": 0.8109250141,
+  "lng": -0.6942045094,
+  "description": null
+ },
+ {
+  "mapgenieId": 549688,
+  "title": "Royal Trading Post",
+  "region": "Crimson Desert",
+  "nearest": "Varnia Trading Post",
+  "lat": 1.0386279334,
+  "lng": -0.4727579204,
+  "description": null
+ },
+ {
+  "mapgenieId": 549695,
+  "title": "Trading Center",
+  "region": "Crimson Desert",
+  "nearest": "Varnia Saltroad Camp",
+  "lat": 1.0010147049,
+  "lng": -0.4992328208,
+  "description": "**Sells:**\n- Brimstone\n- Gunpowder\n- Field Chain Mail\n- Gun\n\n**Buys:**\n- Pelt\n- Tobacco\n- Fish Meat\n- Red Ginseng\n- Cheese\n- Ceremonial Armor\n- Sakt\n- Carpets"
+ },
+ {
+  "mapgenieId": 549717,
+  "title": "Trading Center - Nix",
+  "region": "Crimson Desert",
+  "nearest": "Redsand Farm",
+  "lat": 0.8960601176,
+  "lng": -0.5518498394,
+  "description": null
+ },
+ {
+  "mapgenieId": 549744,
+  "title": "Trading Center",
+  "region": "Delesyia",
+  "nearest": "Mechaloop Ironcrawler Station",
+  "lat": 0.7936520506,
+  "lng": -0.4971856448,
+  "description": ""
+ },
+ {
+  "mapgenieId": 549747,
+  "title": "Royal Trading Post",
+  "region": "Delesyia",
+  "nearest": "Port Deleysia",
+  "lat": 0.8006230823,
+  "lng": -0.4939990989,
+  "description": null
+ },
+ {
+  "mapgenieId": 553024,
+  "title": "Trading Center",
+  "region": "Demeniss",
+  "nearest": "Silvermoon Tradehouse",
+  "lat": 0.8063302289,
+  "lng": -0.5789170799,
+  "description": ""
+ },
+ {
+  "mapgenieId": 554985,
+  "title": "Trading Center",
+  "region": "Delesyia",
+  "nearest": "Fullharvest Farm",
+  "lat": 0.7946099093,
+  "lng": -0.5150420472,
+  "description": ""
+ },
+ {
+  "mapgenieId": 555182,
+  "title": "Trading Center",
+  "region": "Demeniss",
+  "nearest": "Golden Trading Post",
+  "lat": 0.8379575224,
+  "lng": -0.6353325394,
+  "description": "Goldleaf Merchant Guild - Pioneer of the Golden Path"
+ },
+ {
+  "mapgenieId": 556210,
+  "title": "Trading Center",
+  "region": "Hernand",
+  "nearest": "Goldleaf Guildhouse",
+  "lat": 0.7810488406,
+  "lng": -0.6737688907,
+  "description": ""
+ },
+ {
+  "mapgenieId": 556436,
+  "title": "Royal Trading Post",
+  "region": "Demeniss",
+  "nearest": "Demeniss Tribunal",
+  "lat": 0.8260463289,
+  "lng": -0.6114646385,
+  "description": null
+ },
+ {
+  "mapgenieId": 557112,
+  "title": "Military Trading Post",
+  "region": "Demeniss",
+  "nearest": "Volwork Armory",
+  "lat": 0.8227788175,
+  "lng": -0.5721009659,
+  "description": null
+ },
+ {
+  "mapgenieId": 560992,
+  "title": "Timber Trading Post",
+  "region": "Demeniss",
+  "nearest": "Hidden Grove Ranch",
+  "lat": 0.8431678495,
+  "lng": -0.6070080951,
+  "description": ""
+ },
+ {
+  "mapgenieId": 561036,
+  "title": "Provisions Trading Center",
+  "region": "Demeniss",
+  "nearest": "Brookfield Marketplace",
+  "lat": 0.834393974,
+  "lng": -0.5744340308,
+  "description": ""
+ },
+ {
+  "mapgenieId": 561795,
+  "title": "Trading Center",
+  "region": "Crimson Desert",
+  "nearest": "Arcosa Trade Depot",
+  "lat": 0.8703007795,
+  "lng": -0.5374120436,
+  "description": null
+ },
+ {
+  "mapgenieId": 562274,
+  "title": "Trading Center",
+  "region": "Delesyia",
+  "nearest": "Stoneward Harbor",
+  "lat": 0.7617673971,
+  "lng": -0.5278015441,
+  "description": ""
+ },
+ {
+  "mapgenieId": 562977,
+  "title": "Trading Center - Norfix",
+  "region": "Crimson Desert",
+  "nearest": "Saltroad Trading Post",
+  "lat": 0.9354794635,
+  "lng": -0.5679675522,
+  "description": ""
+ },
+ {
+  "mapgenieId": 936842,
+  "title": "Trading Center",
+  "region": "Hernand",
+  "nearest": "Twilight Breeze Hearth",
+  "lat": 0.7190144383,
+  "lng": -0.7112399658,
+  "description": null
+ },
+ {
+  "mapgenieId": 938285,
+  "title": "Trading Center",
+  "region": "Demeniss",
+  "nearest": "Crescent Lake",
+  "lat": 0.8623530183,
+  "lng": -0.6333322832,
+  "description": null
+ },
+ {
+  "mapgenieId": 938299,
+  "title": "Trading Center",
+  "region": "Hernand",
+  "nearest": "Southern Calphade Guard Post",
+  "lat": 0.8538007412,
+  "lng": -0.7288468486,
+  "description": null
+ },
+ {
+  "mapgenieId": 938309,
+  "title": "Trading Center",
+  "region": "Crimson Desert",
+  "nearest": "Izvatu Bandit Camp",
+  "lat": 0.8937386493,
+  "lng": -0.5629795486,
+  "description": null
+ },
+ {
+  "mapgenieId": 938321,
+  "title": "Trading Center",
+  "region": "Crimson Desert",
+  "nearest": "Desert Ruins",
+  "lat": 0.9118386419,
+  "lng": -0.55353595,
+  "description": ""
+ },
+ {
+  "mapgenieId": 938327,
+  "title": "Trading Center",
+  "region": "Crimson Desert",
+  "nearest": "Well of Patience",
+  "lat": 0.9005282325,
+  "lng": -0.584748275,
+  "description": null
+ },
+ {
+  "mapgenieId": 938344,
+  "title": "Trading Center",
+  "region": "Pailune",
+  "nearest": "Twinpath Western Hearth",
+  "lat": 0.8881504715,
+  "lng": -0.6723731174,
+  "description": null
+ },
+ {
+  "mapgenieId": 940335,
+  "title": "Trading Stall",
+  "region": "Hernand",
+  "nearest": "Sunrise Plains Bandit Camp",
+  "lat": 0.772865949,
+  "lng": -0.6937857967,
+  "description": null
+ },
+ {
+  "mapgenieId": 940338,
+  "title": "Trading Stall",
+  "region": "Demeniss",
+  "nearest": "Demeniss Castle",
+  "lat": 0.8149440306,
+  "lng": -0.6128959639,
+  "description": null
+ },
+ {
+  "mapgenieId": 940357,
+  "title": "Trading Stall",
+  "region": "Demeniss",
+  "nearest": "Tariv",
+  "lat": 0.8733004532,
+  "lng": -0.6171120783,
+  "description": null
+ },
+ {
+  "mapgenieId": 940367,
+  "title": "Trading Post",
+  "region": "Crimson Desert",
+  "nearest": "Desert Freesword Camp",
+  "lat": 0.8759174505,
+  "lng": -0.5487965413,
+  "description": null
+ },
+ {
+  "mapgenieId": 940381,
+  "title": "Trading Stall",
+  "region": "Hernand",
+  "nearest": "Arboria Craftshop",
+  "lat": 0.8463396391,
+  "lng": -0.6637234606,
+  "description": ""
+ },
+ {
+  "mapgenieId": 940999,
+  "title": "Trading Stall",
+  "region": "Hernand",
+  "nearest": "Greenfield Highlands Camp",
+  "lat": 0.7673146479,
+  "lng": -0.6560192899,
+  "description": "Available after cleansing the [Sanctum of Penitence](https://mapgenie.io/crimson-desert/maps/pywel?locationIds=547524)"
+ },
+ {
+  "mapgenieId": 941005,
+  "title": "Trading Stall",
+  "region": "Crimson Desert",
+  "nearest": "Roadside Watchtower",
+  "lat": 0.8639305634,
+  "lng": -0.5402213255,
+  "description": null
+ },
+ {
+  "mapgenieId": 941019,
+  "title": "Trading Stall",
+  "region": "Hernand",
+  "nearest": "Hernand North Gate",
+  "lat": 0.8653347146,
+  "lng": -0.6679260166,
+  "description": ""
+ },
+ {
+  "mapgenieId": 941085,
+  "title": "Trading Stall",
+  "region": "Delesyia",
+  "nearest": "Northern Outpost",
+  "lat": 0.7782937434,
+  "lng": -0.501879772,
+  "description": null
+ },
+ {
+  "mapgenieId": 941351,
+  "title": "Trading Stall",
+  "region": "Crimson Desert",
+  "nearest": "Desert Ruins",
+  "lat": 0.9100891696,
+  "lng": -0.6193241026,
+  "description": null
+ },
+ {
+  "mapgenieId": 941393,
+  "title": "Trading Stall",
+  "region": "Crimson Desert",
+  "nearest": "Well of Enlightenment",
+  "lat": 0.9070147769,
+  "lng": -0.6116160258,
+  "description": null
+ },
+ {
+  "mapgenieId": 941396,
+  "title": "Trading Stall",
+  "region": "Demeniss",
+  "nearest": "Horseshoe Lake Perch",
+  "lat": 0.8263457731,
+  "lng": -0.5551338508,
+  "description": null
+ },
+ {
+  "mapgenieId": 941399,
+  "title": "Trading Stall",
+  "region": "Demeniss",
+  "nearest": "Ironwood Farm",
+  "lat": 0.782318597,
+  "lng": -0.6274855275,
+  "description": null
+ },
+ {
+  "mapgenieId": 941400,
+  "title": "Trading Stall",
+  "region": "Demeniss",
+  "nearest": "Grey Rock Dock",
+  "lat": 0.862017817,
+  "lng": -0.6540111038,
+  "description": null
+ },
+ {
+  "mapgenieId": 941401,
+  "title": "Trading Stall",
+  "region": "Pailune",
+  "nearest": "Halbert Harpoonery",
+  "lat": 0.9633419281,
+  "lng": -0.6719906528,
+  "description": ""
+ },
+ {
+  "mapgenieId": 941403,
+  "title": "Trading Stall",
+  "region": "Demeniss",
+  "nearest": "Hidden Grove Ranch",
+  "lat": 0.8413123942,
+  "lng": -0.6083134227,
+  "description": null
+ },
+ {
+  "mapgenieId": 941406,
+  "title": "Trading Stall",
+  "region": "Demeniss",
+  "nearest": "Breesman Pasture",
+  "lat": 0.8503353738,
+  "lng": -0.5938503982,
+  "description": null
+ },
+ {
+  "mapgenieId": 941407,
+  "title": "Trading Stall",
+  "region": "Hernand",
+  "nearest": "Church of Vellua",
+  "lat": 0.7374725174,
+  "lng": -0.6926071331,
+  "description": null
+ },
+ {
+  "mapgenieId": 941408,
+  "title": "Trading Stall",
+  "region": "Demeniss",
+  "nearest": "Stonewell Farm",
+  "lat": 0.8420495104,
+  "lng": -0.650346939,
+  "description": null
+ },
+ {
+  "mapgenieId": 941419,
+  "title": "Trading Stall",
+  "region": "Hernand",
+  "nearest": "Calphade Northern Depot",
+  "lat": 0.8734209164,
+  "lng": -0.7196665299,
+  "description": null
+ },
+ {
+  "mapgenieId": 942707,
+  "title": "Trading Stall",
+  "region": "Hernand",
+  "nearest": "Hernandian Ruins",
+  "lat": 0.7628909925,
+  "lng": -0.7409016965,
+  "description": null
+ },
+ {
+  "mapgenieId": 943112,
+  "title": "Trading Stall",
+  "region": "Hernand",
+  "nearest": "Fort Perwin",
+  "lat": 0.7629284927,
+  "lng": -0.7240618055,
+  "description": "Appears after completing [The Crimson Nightmare](https://mapgenie.io/crimson-desert/maps/pywel?locationIds=547540) & [Veil of the Red Smoke](https://mapgenie.io/crimson-desert/maps/pywel?locationIds=547542)"
+ },
+ {
+  "mapgenieId": 943126,
+  "title": "Silvermoon Trade Group Trading Stall",
+  "region": "Hernand",
+  "nearest": "Rodbel Fishing Dock",
+  "lat": 0.8044114421,
+  "lng": -0.6815003671,
+  "description": "Available after allying with the [Silvermoon Trading Group](https://mapgenie.io/crimson-desert/maps/pywel?locationIds=547362)."
+ },
+ {
+  "mapgenieId": 943127,
+  "title": "Silvermoon Trade Group Trading Stall",
+  "region": "Hernand",
+  "nearest": "Inksworth Bindery",
+  "lat": 0.7859898145,
+  "lng": -0.7090252838,
+  "description": "Available after allying with the [Silvermoon Trading Group](https://mapgenie.io/crimson-desert/maps/pywel?locationIds=547362)."
+ },
+ {
+  "mapgenieId": 943128,
+  "title": "Trading Stall",
+  "region": "Hernand",
+  "nearest": "Warspike North Gate",
+  "lat": 0.8025890267,
+  "lng": -0.7248416037,
+  "description": null
+ },
+ {
+  "mapgenieId": 943129,
+  "title": "Goldleaf Merchant Guild Trading Stall",
+  "region": "Hernand",
+  "nearest": "Argent Peaks Bandit Camp",
+  "lat": 0.815420425,
+  "lng": -0.7471553582,
+  "description": "Available after completing the [Sanctum of Benediction](https://mapgenie.io/crimson-desert/maps/pywel?locationIds=545983)"
+ },
+ {
+  "mapgenieId": 943130,
+  "title": "Free Trading Trading Stall",
+  "region": "Hernand",
+  "nearest": "Argent Peaks Sentry Camp",
+  "lat": 0.8345678072,
+  "lng": -0.7451930028,
+  "description": null
+ },
+ {
+  "mapgenieId": 943131,
+  "title": "Goldleaf Merchant Guild Trading Stall",
+  "region": "Hernand",
+  "nearest": "North Hernand Fishing Dock",
+  "lat": 0.8304721486,
+  "lng": -0.7200029181,
+  "description": "Available after allying with the Goldleaf Merchant Guild"
+ },
+ {
+  "mapgenieId": 943132,
+  "title": "Silvermoon Trading Group Trading Stall",
+  "region": "Hernand",
+  "nearest": "Riverward Outpost",
+  "lat": 0.841055888,
+  "lng": -0.6891682602,
+  "description": "Available after allying with the [Silvermoon Trading Group](https://mapgenie.io/crimson-desert/maps/pywel?locationIds=547362)."
+ },
+ {
+  "mapgenieId": 943133,
+  "title": "Silvermoon Trade Group Trading Stall",
+  "region": "Hernand",
+  "nearest": "Karin Quarry",
+  "lat": 0.8281562839,
+  "lng": -0.67891671,
+  "description": "Available after allying with the [Silvermoon Trading Group](https://mapgenie.io/crimson-desert/maps/pywel?locationIds=547362)."
+ },
+ {
+  "mapgenieId": 943135,
+  "title": "Trading Stall",
+  "region": "Hernand",
+  "nearest": "Emberwind Workshop",
+  "lat": 0.7661505543,
+  "lng": -0.6889059072,
+  "description": null
+ },
+ {
+  "mapgenieId": 943136,
+  "title": "Trading Stall",
+  "region": "Hernand",
+  "nearest": "Pollengarth Apiary",
+  "lat": 0.767495812,
+  "lng": -0.7032675954,
+  "description": null
+ },
+ {
+  "mapgenieId": 943201,
+  "title": "Trading Stall",
+  "region": "Delesyia",
+  "nearest": "Estuary Dock",
+  "lat": 0.818600998,
+  "lng": -0.5107129592,
+  "description": null
+ },
+ {
+  "mapgenieId": 943204,
+  "title": "Trading Stall",
+  "region": "Crimson Desert",
+  "nearest": "Crimson Mountains Ironcrawler Station",
+  "lat": 0.9123012047,
+  "lng": -0.5462578488,
+  "description": null
+ },
+ {
+  "mapgenieId": 943205,
+  "title": "Silvermoon Trade Group Trading Stall - Trade Manager",
+  "region": "Demeniss",
+  "nearest": "Lacus Farm",
+  "lat": 0.8282541178,
+  "lng": -0.6302275981,
+  "description": "Complete [A Promise](https://mapgenie.io/crimson-desert/maps/pywel?locationIds=942167)"
+ },
+ {
+  "mapgenieId": 943206,
+  "title": "Trading Stall",
+  "region": "Demeniss",
+  "nearest": "Flame Knights Castle",
+  "lat": 0.8365619437,
+  "lng": -0.6430406607,
+  "description": null
+ },
+ {
+  "mapgenieId": 943213,
+  "title": "Trading Stall",
+  "region": "Demeniss",
+  "nearest": "Oakbarrel Winery",
+  "lat": 0.8164398622,
+  "lng": -0.5733171141,
+  "description": null
+ },
+ {
+  "mapgenieId": 943214,
+  "title": "Trading Stall",
+  "region": "Delesyia",
+  "nearest": "Eastern Hills Flag Stop",
+  "lat": 0.781570881,
+  "lng": -0.5211804894,
+  "description": null
+ },
+ {
+  "mapgenieId": 943215,
+  "title": "Trading Stall",
+  "region": "Delesyia",
+  "nearest": "Abandoned Cliffside Cabin",
+  "lat": 0.7566442856,
+  "lng": -0.4894148397,
+  "description": null
+ },
+ {
+  "mapgenieId": 943223,
+  "title": "Trading Stall",
+  "region": "Pailune",
+  "nearest": "Fort Askelund Gate",
+  "lat": 0.9308491706,
+  "lng": -0.7122659137,
+  "description": null
+ },
+ {
+  "mapgenieId": 943225,
+  "title": "Trading Stall",
+  "region": "Crimson Desert",
+  "nearest": "Timeworn Ruins",
+  "lat": 0.8963822851,
+  "lng": -0.5089917198,
+  "description": null
+ },
+ {
+  "mapgenieId": 943226,
+  "title": "Trading Stall",
+  "region": "Delesyia",
+  "nearest": "Steelspike Armory",
+  "lat": 0.7764599018,
+  "lng": -0.5372395869,
+  "description": null
+ },
+ {
+  "mapgenieId": 943229,
+  "title": "Trading Stall",
+  "region": "Delesyia",
+  "nearest": "Delesyian Ruins",
+  "lat": 0.8119327044,
+  "lng": -0.5194444063,
+  "description": null
+ },
+ {
+  "mapgenieId": 943230,
+  "title": "Trading Stall",
+  "region": "Delesyia",
+  "nearest": "Delesyia West Gate",
+  "lat": 0.8078856815,
+  "lng": -0.5333365722,
+  "description": null
+ },
+ {
+  "mapgenieId": 943232,
+  "title": "Trading Stall",
+  "region": "Demeniss",
+  "nearest": "Thornbriar Guard Post",
+  "lat": 0.7542870877,
+  "lng": -0.6332889857,
+  "description": null
+ },
+ {
+  "mapgenieId": 943255,
+  "title": "Trading Stall",
+  "region": "Delesyia",
+  "nearest": "Rustfield Scrapyard",
+  "lat": 0.7817913182,
+  "lng": -0.5501473783,
+  "description": null
+ },
+ {
+  "mapgenieId": 943258,
+  "title": "Trading Stall",
+  "region": "Delesyia",
+  "nearest": "Zargan Tankworks",
+  "lat": 0.8020857766,
+  "lng": -0.5620981872,
+  "description": null
+ },
+ {
+  "mapgenieId": 943260,
+  "title": "Trading Stall",
+  "region": "Delesyia",
+  "nearest": "Gorthak Ironworks",
+  "lat": 0.7970198937,
+  "lng": -0.5534494106,
+  "description": null
+ },
+ {
+  "mapgenieId": 943262,
+  "title": "Trading Stall",
+  "region": "Crimson Desert",
+  "nearest": "Saltroad Camp",
+  "lat": 0.9556268494,
+  "lng": -0.5345581935,
+  "description": null
+ },
+ {
+  "mapgenieId": 943268,
+  "title": "Trading Stall",
+  "region": "Crimson Desert",
+  "nearest": "Desert Ruins",
+  "lat": 0.9664988589,
+  "lng": -0.5230497984,
+  "description": null
+ },
+ {
+  "mapgenieId": 943279,
+  "title": "Trading Stall",
+  "region": "Delesyia",
+  "nearest": "Abandoned Cliffside Cabin",
+  "lat": 0.7526600998,
+  "lng": -0.4889081439,
+  "description": null
+ },
+ {
+  "mapgenieId": 943280,
+  "title": "Trading Stall",
+  "region": "Delesyia",
+  "nearest": "Krall Foundry",
+  "lat": 0.8005484408,
+  "lng": -0.5445887549,
+  "description": null
+ },
+ {
+  "mapgenieId": 943281,
+  "title": "Trading Stall",
+  "region": "Crimson Desert",
+  "nearest": "Desert Ruins",
+  "lat": 0.995691373,
+  "lng": -0.5037488488,
+  "description": null
+ },
+ {
+  "mapgenieId": 943294,
+  "title": "Trading Stall",
+  "region": "Pailune",
+  "nearest": "Forest Altar",
+  "lat": 0.9103010784,
+  "lng": -0.6651144488,
+  "description": "Available after Pailune is liberated"
+ },
+ {
+  "mapgenieId": 943296,
+  "title": "Trading Stall",
+  "region": "Delesyia",
+  "nearest": "Ancient Ruins",
+  "lat": 0.7837362499,
+  "lng": -0.5697979196,
+  "description": null
+ },
+ {
+  "mapgenieId": 943298,
+  "title": "Trading Stall",
+  "region": "Demeniss",
+  "nearest": "Demeniss Supply Camp",
+  "lat": 0.8468453564,
+  "lng": -0.5684798684,
+  "description": null
+ },
+ {
+  "mapgenieId": 943299,
+  "title": "Trading Stall",
+  "region": "Crimson Desert",
+  "nearest": "Sandhaven",
+  "lat": 1.0223822058,
+  "lng": -0.5038985813,
+  "description": null
+ },
+ {
+  "mapgenieId": 943305,
+  "title": "Trading Stall",
+  "region": "Crimson Desert",
+  "nearest": "Alabaster Bridge",
+  "lat": 1.0363166112,
+  "lng": -0.4875401964,
+  "description": null
+ },
+ {
+  "mapgenieId": 943311,
+  "title": "Trading Stall",
+  "region": "Crimson Desert",
+  "nearest": "Merchant's Resting Place",
+  "lat": 0.9764457093,
+  "lng": -0.5122581411,
+  "description": null
+ },
+ {
+  "mapgenieId": 943313,
+  "title": "Trading Stall",
+  "region": "Crimson Desert",
+  "nearest": "Verdant Paradise",
+  "lat": 0.9611171968,
+  "lng": -0.4903340488,
+  "description": null
+ },
+ {
+  "mapgenieId": 943332,
+  "title": "Trading Stall",
+  "region": "Delesyia",
+  "nearest": "Aeronautical Research Base",
+  "lat": 0.7443869033,
+  "lng": -0.4713362231,
+  "description": null
+ },
+ {
+  "mapgenieId": 943333,
+  "title": "Pailune Trading Post",
+  "region": "Pailune",
+  "nearest": "Pailune Castle Rest Area",
+  "lat": 0.9300584249,
+  "lng": -0.6667982719,
+  "description": null
+ },
+ {
+  "mapgenieId": 943812,
+  "title": "Trading Stall",
+  "region": "Delesyia",
+  "nearest": "Bravgork Shipyard",
+  "lat": 0.8147966431,
+  "lng": -0.550614484,
+  "description": null
+ },
+ {
+  "mapgenieId": 944609,
+  "title": "Trading Stall",
+  "region": "Hernand",
+  "nearest": "Anvil Hill Bandit Camp",
+  "lat": 0.820919965,
+  "lng": -0.6561316395,
+  "description": null
+ },
+ {
+  "mapgenieId": 947242,
+  "title": "Goldleaf Merchant Guild Trading Stall - Trade Manager",
+  "region": "Demeniss",
+  "nearest": "Thornbriar Riverside Post",
+  "lat": 0.7658712289,
+  "lng": -0.6237076347,
+  "description": null
+ },
+ {
+  "mapgenieId": 947249,
+  "title": "Trading Stall",
+  "region": "Hernand",
+  "nearest": "Arroweye Posthouse",
+  "lat": 0.8571532014,
+  "lng": -0.6987737804,
+  "description": null
+ },
+ {
+  "mapgenieId": 947267,
+  "title": "Trading Post",
+  "region": "Crimson Desert",
+  "nearest": "Right Eye Watchtower",
+  "lat": 0.8822297451,
+  "lng": -0.5451917084,
+  "description": null
+ },
+ {
+  "mapgenieId": 947370,
+  "title": "Trading Stall",
+  "region": "Pailune",
+  "nearest": "Denn River Bandit Camp",
+  "lat": 0.8979615543,
+  "lng": -0.6572113408,
+  "description": null
+ },
+ {
+  "mapgenieId": 947477,
+  "title": "Trading Stall",
+  "region": "Pailune",
+  "nearest": "Calphade North Gate",
+  "lat": 0.8880102569,
+  "lng": -0.7300100205,
+  "description": null
+ },
+ {
+  "mapgenieId": 947480,
+  "title": "Trading Stall",
+  "region": "Pailune",
+  "nearest": "Snowy Plains Hearth",
+  "lat": 0.8985306327,
+  "lng": -0.7416262612,
+  "description": null
+ },
+ {
+  "mapgenieId": 947481,
+  "title": "Trading Stall",
+  "region": "Hernand",
+  "nearest": "Mistwind Bandit Camp",
+  "lat": 0.7738718345,
+  "lng": -0.7154512876,
+  "description": null
+ },
+ {
+  "mapgenieId": 949217,
+  "title": "Trading Stall",
+  "region": "Demeniss",
+  "nearest": "Hayscent Farm",
+  "lat": 0.8275627478,
+  "lng": -0.6494131227,
+  "description": ""
+ },
+ {
+  "mapgenieId": 953665,
+  "title": "Trading Stall",
+  "region": "Crimson Desert",
+  "nearest": "Wildbloom Springs",
+  "lat": 0.9010654076,
+  "lng": -0.4670048544,
+  "description": ""
+ },
+ {
+  "mapgenieId": 953984,
+  "title": "Trading Stall",
+  "region": "Crimson Desert",
+  "nearest": "Sandswept Ruins",
+  "lat": 0.8959327015,
+  "lng": -0.479268577,
+  "description": null
+ },
+ {
+  "mapgenieId": 954016,
+  "title": "Trading Stall",
+  "region": "Crimson Desert",
+  "nearest": "Hangman's Pass",
+  "lat": 0.8808696872,
+  "lng": -0.4896144222,
+  "description": null
+ },
+ {
+  "mapgenieId": 954029,
+  "title": "Trading Stall",
+  "region": "Delesyia",
+  "nearest": "Gearmelt Trading Post",
+  "lat": 0.8413150446,
+  "lng": -0.5321963899,
+  "description": null
+ },
+ {
+  "mapgenieId": 955705,
+  "title": "Trading Stall",
+  "region": "Pailune",
+  "nearest": "Moss Hollow Cabin",
+  "lat": 0.9475559614,
+  "lng": -0.7171006497,
+  "description": null
+ },
+ {
+  "mapgenieId": 955715,
+  "title": "Trading Stall",
+  "region": "Pailune",
+  "nearest": "Odeck Floodgate",
+  "lat": 0.962664805,
+  "lng": -0.6983456462,
+  "description": ""
+ },
+ {
+  "mapgenieId": 955997,
+  "title": "Trading Stall",
+  "region": "Pailune",
+  "nearest": "Frost Camp",
+  "lat": 0.913970592,
+  "lng": -0.6963661812,
+  "description": null
+ },
+ {
+  "mapgenieId": 959925,
+  "title": "Trading Stall",
+  "region": "Crimson Desert",
+  "nearest": "Sandshift Basin Ironcrawler Station",
+  "lat": 0.9047837997,
+  "lng": -0.5010347079,
+  "description": null
+ },
+ {
+  "mapgenieId": 959953,
+  "title": "Trading Stall",
+  "region": "Crimson Desert",
+  "nearest": "Forebearer's Barrens Flag Stop",
+  "lat": 0.9201781962,
+  "lng": -0.5292457608,
+  "description": null
+ },
+ {
+  "mapgenieId": 959954,
+  "title": "Trading Stall",
+  "region": "Crimson Desert",
+  "nearest": "Rockshard Mountain Ironcrawler Station",
+  "lat": 0.9162262078,
+  "lng": -0.5213527619,
+  "description": null
+ },
+ {
+  "mapgenieId": 959955,
+  "title": "Trading Stall",
+  "region": "Crimson Desert",
+  "nearest": "Batihar",
+  "lat": 0.9086592835,
+  "lng": -0.5285700728,
+  "description": null
+ },
+ {
+  "mapgenieId": 959974,
+  "title": "Trading Stall",
+  "region": "Crimson Desert",
+  "nearest": "Sandshift Village",
+  "lat": 0.9127628267,
+  "lng": -0.4915805746,
+  "description": null
+ },
+ {
+  "mapgenieId": 960073,
+  "title": "Trading Stall",
+  "region": "Pailune",
+  "nearest": "Wolfsnare Trapsmith",
+  "lat": 0.9480117115,
+  "lng": -0.6766163628,
+  "description": null
+ },
+ {
+  "mapgenieId": 960075,
+  "title": "Trading Stall",
+  "region": "Demeniss",
+  "nearest": "Abandoned Lakeside Cabin",
+  "lat": 0.8452760846,
+  "lng": -0.5489305959,
+  "description": null
+ },
+ {
+  "mapgenieId": 995765,
+  "title": "Trading Stall",
+  "region": "Pailune",
+  "nearest": "Trovak Camp",
+  "lat": 0.8700321956,
+  "lng": -0.7078635549,
+  "description": null
+ },
+ {
+  "mapgenieId": 995767,
+  "title": "Silvermoon Trade Group Trading Stall - Trade Manager",
+  "region": "Hernand",
+  "nearest": "Halssius Ranch",
+  "lat": 0.7993691357,
+  "lng": -0.6483062091,
+  "description": "Complete [A Promise Beyond the Shadows](https://mapgenie.io/crimson-desert/maps/pywel?locationIds=942167)"
+ },
+ {
+  "mapgenieId": 1043006,
+  "title": "Trading Stall",
+  "region": "Delesyia",
+  "nearest": "Eastern Deleysian Coast Shipwreck",
+  "lat": 0.7765165458,
+  "lng": -0.473165727,
+  "description": null
+ },
+ {
+  "mapgenieId": 1043007,
+  "title": "Trading Stall",
+  "region": "Delesyia",
+  "nearest": "Coastal Cliff Bandit Camp",
+  "lat": 0.7645023725,
+  "lng": -0.4693785663,
+  "description": null
+ },
+ {
+  "mapgenieId": 1043008,
+  "title": "Trading Stall",
+  "region": "Delesyia",
+  "nearest": "Delesyian Ruins",
+  "lat": 0.7467009196,
+  "lng": -0.4795187291,
+  "description": null
+ },
+ {
+  "mapgenieId": 1043009,
+  "title": "Trading Stall",
+  "region": "Delesyia",
+  "nearest": "Coast Windmill Watchtower",
+  "lat": 0.7812591466,
+  "lng": -0.4900845444,
+  "description": null
+ },
+ {
+  "mapgenieId": 1044512,
+  "title": "Trading Stall",
+  "region": "Demeniss",
+  "nearest": "Nightfell Expedition Camp",
+  "lat": 0.7564624411,
+  "lng": -0.6116356703,
+  "description": null
+ },
+ {
+  "mapgenieId": 1044513,
+  "title": "Trading Stall",
+  "region": "Demeniss",
+  "nearest": "Bloodsteel South Gate",
+  "lat": 0.7366741576,
+  "lng": -0.6383772191,
+  "description": null
+ },
+ {
+  "mapgenieId": 1044519,
+  "title": "Trading Stall",
+  "region": "Hernand",
+  "nearest": "Goldenfist Arena",
+  "lat": 0.7947076773,
+  "lng": -0.6995099509,
+  "description": null
+ },
+ {
+  "mapgenieId": 1044523,
+  "title": "Trading Stall",
+  "region": "Hernand",
+  "nearest": "Halssius Apothecary",
+  "lat": 0.7981708071,
+  "lng": -0.6664499794,
+  "description": null
+ },
+ {
+  "mapgenieId": 1053044,
+  "title": "Trading Stall",
+  "region": "Pailune",
+  "nearest": "Skoghorn Dock",
+  "lat": 0.9181142674,
+  "lng": -0.755740809,
+  "description": null
+ },
+ {
+  "mapgenieId": 1053050,
+  "title": "Trading Stall",
+  "region": "Hernand",
+  "nearest": "Calphade Outpost",
+  "lat": 0.8448914367,
+  "lng": -0.7109095219,
+  "description": null
+ },
+ {
+  "mapgenieId": 1054040,
+  "title": "Trading Stall",
+  "region": "Hernand",
+  "nearest": "Calphade Logging Camp",
+  "lat": 0.867383849,
+  "lng": -0.725782827,
+  "description": null
+ },
+ {
+  "mapgenieId": 1055022,
+  "title": "Trading Stall",
+  "region": "Demeniss",
+  "nearest": "Demeniss South Gate",
+  "lat": 0.7983575147,
+  "lng": -0.628455864,
+  "description": null
+ },
+ {
+  "mapgenieId": 1055023,
+  "title": "Trading Center",
+  "region": "Hernand",
+  "nearest": "Fort Anvil",
+  "lat": 0.7991850556,
+  "lng": -0.6756341623,
+  "description": null
+ },
+ {
+  "mapgenieId": 1055024,
+  "title": "Trading Center",
+  "region": "Demeniss",
+  "nearest": "Demeniss West Gate",
+  "lat": 0.8074702408,
+  "lng": -0.6429439739,
+  "description": null
+ },
+ {
+  "mapgenieId": 1055026,
+  "title": "Trading Center",
+  "region": "Pailune",
+  "nearest": "Tangled Root Hideout",
+  "lat": 0.9542541887,
+  "lng": -0.6690137859,
+  "description": null
+ },
+ {
+  "mapgenieId": 1055029,
+  "title": "Trading Center",
+  "region": "Demeniss",
+  "nearest": "Frosthold",
+  "lat": 0.891000068,
+  "lng": -0.6302823048,
+  "description": null
+ },
+ {
+  "mapgenieId": 1055055,
+  "title": "Trading Center",
+  "region": "Demeniss",
+  "nearest": "Sunharvest Farm",
+  "lat": 0.8369592147,
+  "lng": -0.5829696869,
+  "description": null
+ },
+ {
+  "mapgenieId": 1055056,
+  "title": "Trading Center",
+  "region": "Demeniss",
+  "nearest": "Stronghoof Saddlery",
+  "lat": 0.8385871443,
+  "lng": -0.5950020805,
+  "description": null
+ },
+ {
+  "mapgenieId": 1061564,
+  "title": "Island Trading Post",
+  "region": "South Sea of Pywel",
+  "nearest": "Satyros Waterfall Village",
+  "lat": 0.4389847043112,
+  "lng": -0.72529217730943,
+  "description": null
+ },
+ {
+  "mapgenieId": 1062842,
+  "title": "Island Trading Post",
+  "region": "Samora Island",
+  "nearest": "Samora",
+  "lat": 0.73974282661379,
+  "lng": -0.25388819020253,
+  "description": null
+ },
+ {
+  "mapgenieId": 1089003,
+  "title": "Trading Stall",
+  "region": "Delesyia",
+  "nearest": "Wyvern's Cradle",
+  "lat": 0.763509,
+  "lng": -0.566909,
+  "description": null
+ },
+ {
+  "mapgenieId": 1097796,
+  "title": "Trading Center",
+  "region": "Demeniss",
+  "nearest": "Cloister of Enlightenment",
+  "lat": 0.88391761433893,
+  "lng": -0.57677326532254,
+  "description": null
+ }
+]

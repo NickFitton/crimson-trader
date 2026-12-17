@@ -1,0 +1,407 @@
+"use client";
+
+import { IconFocus2, IconMinus, IconPlus } from "@tabler/icons-react";
+import Image from "next/image";
+import {
+  type PointerEvent as ReactPointerEvent,
+  type ReactNode,
+  useCallback,
+  useEffect,
+  useLayoutEffect,
+  useImperativeHandle,
+  type Ref,
+  useRef,
+  useState,
+} from "react";
+
+import { Button } from "@/components/ui/button";
+
+import { kindColors, type Trader, traderLabel } from "../data/traders";
+import { type MapPoint, roadEdges } from "../lib/routing";
+
+export const MAP_WIDTH = 2500;
+export const MAP_HEIGHT = 2168;
+
+const MIN_ZOOM = 1;
+const MAX_ZOOM = 8;
+
+export type RouteOverlay = {
+  /** One polyline per leg so each leg can be drawn and labelled separately. */
+  legs: MapPoint[][];
+  color: string;
+  /** Trader ids at each stop, used for numbered markers. */
+  stops: string[];
+};
+
+type View = { x: number; y: number; zoom: number };
+
+export type MapHandle = { focusOn(point: MapPoint): void; fitRoute(points: MapPoint[]): void };
+type MapViewProps = {
+  traders: Trader[];
+  selectedId: string | null;
+  highlightedIds: Set<string>;
+  dataIds: Set<string>;
+  showRoadNetwork: boolean;
+  route: RouteOverlay | null;
+  onSelect: (traderId: string) => void;
+  ref: Ref<MapHandle>;
+  /** Extra controls rendered over the map's top-left corner. */
+  children?: ReactNode;
+};
+
+const markerSize = (trader: Trader) => {
+  switch (trader.kind) {
+    case "royal":
+      return 18;
+    case "center":
+    case "specialist":
+    case "manager":
+      return 14;
+    default:
+      return 9;
+  }
+};
+
+export const MapView = ({
+  traders,
+  selectedId,
+  highlightedIds,
+  dataIds,
+  showRoadNetwork,
+  route,
+  onSelect,
+  ref,
+  children,
+}: MapViewProps) => {
+  const viewportRef = useRef<HTMLDivElement>(null);
+  const [viewport, setViewport] = useState({ width: 0, height: 0 });
+  const [rawView, setView] = useState<View>({ x: 0, y: 0, zoom: 1 });
+  const drag = useRef<{
+    pointerId: number;
+    startX: number;
+    startY: number;
+    viewX: number;
+    viewY: number;
+    moved: boolean;
+  } | null>(null);
+
+  useLayoutEffect(() => {
+    const element = viewportRef.current;
+    if (!element) {
+      return;
+    }
+
+    const observer = new ResizeObserver(([entry]) => {
+      setViewport({ width: entry.contentRect.width, height: entry.contentRect.height });
+    });
+    observer.observe(element);
+    return () => observer.disconnect();
+  }, []);
+
+  const baseScale =
+    viewport.width && viewport.height
+      ? Math.min(viewport.width / MAP_WIDTH, viewport.height / MAP_HEIGHT)
+      : 0.3;
+
+  const clampView = useCallback(
+    (next: View): View => {
+      const zoom = Math.min(MAX_ZOOM, Math.max(MIN_ZOOM, next.zoom));
+      const nextScale = baseScale * zoom;
+      const width = MAP_WIDTH * nextScale;
+      const height = MAP_HEIGHT * nextScale;
+      // Keep at least a third of the viewport covered by the map.
+      const clampAxis = (offset: number, size: number, viewportSize: number) => {
+        if (size <= viewportSize) {
+          return (viewportSize - size) / 2;
+        }
+        return Math.min(viewportSize / 3, Math.max(viewportSize - size - viewportSize / 3, offset));
+      };
+      return {
+        zoom,
+        x: clampAxis(next.x, width, viewport.width),
+        y: clampAxis(next.y, height, viewport.height),
+      };
+    },
+    [baseScale, viewport.height, viewport.width],
+  );
+
+  const view = clampView(rawView);
+  const scale = baseScale * view.zoom;
+  useImperativeHandle(
+    ref,
+    () => ({
+      fitRoute(points) {
+        if (!points.length) return;
+        const xs = points.map((p) => p[0]),
+          ys = points.map((p) => p[1]);
+        const left = Math.min(...xs),
+          right = Math.max(...xs),
+          top = Math.min(...ys),
+          bottom = Math.max(...ys);
+        const padding = Math.min(220, viewport.height / 3);
+        const zoom = Math.max(
+          1,
+          Math.min(
+            MAX_ZOOM,
+            (viewport.width - 80) / Math.max(1, right - left) / baseScale,
+            (viewport.height - padding - 80) / Math.max(1, bottom - top) / baseScale,
+          ),
+        );
+        setView(
+          clampView({
+            zoom,
+            x: (viewport.width - (left + right) * baseScale * zoom) / 2,
+            y: (viewport.height + padding - (top + bottom) * baseScale * zoom) / 2,
+          }),
+        );
+      },
+      focusOn([x, y]) {
+        setView((current) => {
+          const zoom = Math.max(current.zoom, 2.5);
+          return clampView({
+            zoom,
+            x: viewport.width / 2 - x * baseScale * zoom,
+            y: viewport.height / 2 - y * baseScale * zoom,
+          });
+        });
+      },
+    }),
+    [baseScale, clampView, viewport],
+  );
+
+  const zoomAt = useCallback(
+    (factor: number, clientX?: number, clientY?: number) => {
+      const element = viewportRef.current;
+      if (!element) {
+        return;
+      }
+      const rect = element.getBoundingClientRect();
+      const anchorX = (clientX ?? rect.left + rect.width / 2) - rect.left;
+      const anchorY = (clientY ?? rect.top + rect.height / 2) - rect.top;
+
+      setView((previous) => {
+        const current = clampView(previous);
+        const zoom = Math.min(MAX_ZOOM, Math.max(MIN_ZOOM, current.zoom * factor));
+        const ratio = zoom / current.zoom;
+        return clampView({
+          zoom,
+          x: anchorX - (anchorX - current.x) * ratio,
+          y: anchorY - (anchorY - current.y) * ratio,
+        });
+      });
+    },
+    [clampView],
+  );
+
+  useEffect(() => {
+    const element = viewportRef.current;
+    if (!element) {
+      return;
+    }
+    const onWheel = (event: WheelEvent) => {
+      event.preventDefault();
+      zoomAt(Math.exp(-event.deltaY * 0.0015), event.clientX, event.clientY);
+    };
+    element.addEventListener("wheel", onWheel, { passive: false });
+    return () => element.removeEventListener("wheel", onWheel);
+  }, [zoomAt]);
+
+  const onPointerDown = (event: ReactPointerEvent<HTMLDivElement>) => {
+    if (event.button !== 0) {
+      return;
+    }
+    drag.current = {
+      pointerId: event.pointerId,
+      startX: event.clientX,
+      startY: event.clientY,
+      viewX: view.x,
+      viewY: view.y,
+      moved: false,
+    };
+  };
+
+  const onPointerMove = (event: ReactPointerEvent<HTMLDivElement>) => {
+    const state = drag.current;
+    if (!state || state.pointerId !== event.pointerId) {
+      return;
+    }
+    const dx = event.clientX - state.startX;
+    const dy = event.clientY - state.startY;
+    if (!state.moved && Math.hypot(dx, dy) > 4) {
+      state.moved = true;
+      event.currentTarget.setPointerCapture(event.pointerId);
+    }
+    if (state.moved) {
+      setView((current) => clampView({ ...current, x: state.viewX + dx, y: state.viewY + dy }));
+    }
+  };
+
+  const onPointerUp = (event: ReactPointerEvent<HTMLDivElement>) => {
+    if (drag.current?.pointerId === event.pointerId) {
+      if (drag.current.moved) {
+        event.currentTarget.releasePointerCapture(event.pointerId);
+      }
+      // Leave `moved` readable by the click handler that fires right after pointerup.
+      setTimeout(() => {
+        drag.current = null;
+      }, 0);
+    }
+  };
+
+  const wasDrag = () => drag.current?.moved === true;
+
+  const stopIndex = new Map<string, number[]>();
+  route?.stops.forEach((id, index) => stopIndex.set(id, [...(stopIndex.get(id) ?? []), index + 1]));
+
+  // Draw stalls first so larger markers sit on top.
+  const ordered = [...traders].sort((left, right) => markerSize(left) - markerSize(right));
+  const inverse = 1 / scale;
+
+  return (
+    <div
+      ref={viewportRef}
+      className="relative h-full w-full touch-none overflow-hidden select-none"
+      onPointerDown={onPointerDown}
+      onPointerMove={onPointerMove}
+      onPointerUp={onPointerUp}
+      onPointerCancel={onPointerUp}
+    >
+      <div
+        className="absolute top-0 left-0 origin-top-left"
+        style={{
+          width: MAP_WIDTH,
+          height: MAP_HEIGHT,
+          transform: `translate(${view.x}px, ${view.y}px) scale(${scale})`,
+        }}
+      >
+        <Image
+          src="/cdfullsizemap.webp"
+          alt="Map of Pywel with trading locations"
+          width={MAP_WIDTH}
+          height={MAP_HEIGHT}
+          priority
+          unoptimized
+          draggable={false}
+          className="pointer-events-none absolute inset-0 h-full w-full"
+        />
+        <svg
+          viewBox={`0 0 ${MAP_WIDTH} ${MAP_HEIGHT}`}
+          className="pointer-events-none absolute inset-0 h-full w-full"
+          aria-hidden="true"
+        >
+          {showRoadNetwork
+            ? roadEdges.map((edge) => (
+                <polyline
+                  key={`${edge.a}-${edge.b}`}
+                  points={edge.points.map(([x, y]) => `${x},${y}`).join(" ")}
+                  fill="none"
+                  stroke={edge.offRoad / Math.max(edge.length, 1) > 0.35 ? "#b45309" : "#78716c"}
+                  strokeOpacity={0.55}
+                  strokeWidth={1.5}
+                  strokeDasharray={
+                    edge.offRoad / Math.max(edge.length, 1) > 0.35 ? "4 3" : undefined
+                  }
+                  vectorEffect="non-scaling-stroke"
+                />
+              ))
+            : null}
+          {route
+            ? route.legs.map((leg, index) => (
+                <g key={index}>
+                  <polyline
+                    points={leg.map(([x, y]) => `${x},${y}`).join(" ")}
+                    fill="none"
+                    stroke="#fff"
+                    strokeOpacity={0.85}
+                    strokeWidth={6 / scale}
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    vectorEffect="non-scaling-stroke"
+                  />
+                  <polyline
+                    points={leg.map(([x, y]) => `${x},${y}`).join(" ")}
+                    fill="none"
+                    stroke={route.color}
+                    strokeWidth={3 / scale}
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    vectorEffect="non-scaling-stroke"
+                  />
+                </g>
+              ))
+            : null}
+        </svg>
+        {ordered.map((trader) => {
+          const size = markerSize(trader);
+          const selected = trader.id === selectedId;
+          const highlighted = highlightedIds.has(trader.id);
+          const hasData = dataIds.has(trader.id);
+          const stops = stopIndex.get(trader.id);
+
+          return (
+            <button
+              key={trader.id}
+              type="button"
+              title={`${traderLabel(trader)} (${trader.region})`}
+              aria-label={traderLabel(trader)}
+              onClick={() => {
+                if (!wasDrag()) {
+                  onSelect(trader.id);
+                }
+              }}
+              className="absolute flex items-center justify-center rounded-full border-2 border-white shadow-[0_1px_3px_rgba(0,0,0,0.45)] transition-[box-shadow] hover:z-30 focus-visible:z-30 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-black"
+              style={{
+                left: trader.position[0],
+                top: trader.position[1],
+                width: size,
+                height: size,
+                background: kindColors[trader.kind],
+                opacity:
+                  trader.kind === "stall" && !highlighted && !selected && !stops && !hasData
+                    ? 0.75
+                    : 1,
+                transform: `translate(-50%, -50%) scale(${inverse})`,
+                zIndex: selected ? 40 : stops ? 35 : highlighted ? 25 : size,
+                boxShadow: selected
+                  ? "0 0 0 3px #111827, 0 0 0 6px #fbbf24"
+                  : highlighted
+                    ? "0 0 0 3px #fbbf24"
+                    : undefined,
+              }}
+            >
+              {hasData ? (
+                <span className="absolute -top-1 -right-1 size-2 rounded-full border border-white bg-emerald-500" />
+              ) : null}
+              {stops ? (
+                <span className="absolute -top-5 left-1/2 -translate-x-1/2 rounded-sm bg-stone-900 px-1 text-[10px] leading-4 font-semibold whitespace-nowrap text-white">
+                  {stops.join(", ")}
+                </span>
+              ) : null}
+            </button>
+          );
+        })}
+      </div>
+
+      <div className="pointer-events-none absolute inset-x-3 top-3 z-50 flex items-start gap-2">
+        <div className="pointer-events-auto max-w-full">{children}</div>
+      </div>
+
+      <div className="absolute bottom-4 right-4 z-50 flex flex-col gap-1">
+        <Button variant="outline" size="icon" onClick={() => zoomAt(1.5)} aria-label="Zoom in">
+          <IconPlus />
+        </Button>
+        <Button variant="outline" size="icon" onClick={() => zoomAt(1 / 1.5)} aria-label="Zoom out">
+          <IconMinus />
+        </Button>
+        <Button
+          variant="outline"
+          size="icon"
+          onClick={() => setView(clampView({ x: 0, y: 0, zoom: 1 }))}
+          aria-label="Reset view"
+        >
+          <IconFocus2 />
+        </Button>
+      </div>
+    </div>
+  );
+};
