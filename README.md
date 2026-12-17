@@ -22,7 +22,8 @@ pnpm dev
 - **Goods catalogue**: all 68 packaged goods, including the 28 added in 1.16 and the 2.04 maritime goods, with
   their base price and buy/sell price ranges.
 - **Run planner**: enter the live prices you see in game. Where you have no data, the planner can fall back to
-  each post's typical (reference) price. It packs your cargo slots across a multi-stop road route with a
+  each post's typical (reference) price. It searches in the background for routes with up to 20 trade stops,
+  excluding the starting Wagon Master. It packs your cargo slots across the route with a
   min-cost-flow model and a beam search over stop orders. Your price entries are saved in `localStorage`.
 
 ## Data

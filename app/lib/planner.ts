@@ -53,6 +53,8 @@ export type PlannedRun = {
   distance: number;
 };
 
+export const MAX_TRADE_STOPS = 20;
+
 export type PlannerSettings = {
   startId: string;
   wagonSlots: number;
@@ -250,6 +252,8 @@ const buildBatches = (
   const buyersByGood = new Map<GoodsKey, Buyer[]>();
   stops.forEach((traderId, step) => {
     for (const want of demandByTrader.get(traderId) ?? []) {
+      // The unlimited virtual buyer beats every lower bid. Equal bids still free slots earlier.
+      if (virtualDemand && want.price < virtualDemand.get(want.good)!) continue;
       const list = buyersByGood.get(want.good) ?? [];
       list.push({
         step,
@@ -261,23 +265,13 @@ const buildBatches = (
       buyersByGood.set(want.good, list);
     }
   });
-  if (virtualDemand) {
-    for (const [good, price] of virtualDemand) {
-      const list = buyersByGood.get(good) ?? [];
-      list.push({
-        step: stops.length,
-        traderId: "",
-        price,
-        remaining: Number.POSITIVE_INFINITY,
-        estimated: true,
-      });
-      buyersByGood.set(good, list);
+  if (!virtualDemand) {
+    for (const list of buyersByGood.values()) {
+      list.sort((left, right) => right.price - left.price);
     }
   }
-  for (const list of buyersByGood.values()) {
-    list.sort((left, right) => right.price - left.price);
-  }
 
+  const seenGoods = new Set<GoodsKey>();
   const visits: Array<{ offer: SupplyOffer; steps: number[] }> = [];
   const seen = new Map<SupplyOffer, number[]>();
   stops.forEach((traderId, step) => {
@@ -286,6 +280,18 @@ const buildBatches = (
       if (steps) {
         steps.push(step);
       } else {
+        if (virtualDemand && !seenGoods.has(offer.good)) {
+          seenGoods.add(offer.good);
+          const buyers = buyersByGood.get(offer.good) ?? [];
+          buyers.push({
+            step: stops.length,
+            traderId: "",
+            price: virtualDemand.get(offer.good)!,
+            remaining: Infinity,
+            estimated: true,
+          });
+          buyersByGood.set(offer.good, buyers);
+        }
         const created = [step];
         seen.set(offer, created);
         visits.push({ offer, steps: created });
@@ -396,21 +402,26 @@ const packWagon = (stepCount: number, batches: Batch[], slots: number) => {
     addEdge(graph, batch.cargo.buyStep, batch.cargo.sellStep, 1, -batch.profit, batch);
   }
 
+  const dist = Array<number>(nodeCount).fill(Number.POSITIVE_INFINITY);
+  const prevNode = Array<number>(nodeCount).fill(-1);
+  const prevEdge = Array<number>(nodeCount).fill(-1);
+  const inQueue = Array<boolean>(nodeCount).fill(false);
+  const queue: number[] = [];
   for (let flow = 0; flow < slots; flow += 1) {
-    const dist = Array<number>(nodeCount).fill(Number.POSITIVE_INFINITY);
-    const prevNode = Array<number>(nodeCount).fill(-1);
-    const prevEdge = Array<number>(nodeCount).fill(-1);
-    const inQueue = Array<boolean>(nodeCount).fill(false);
-    const queue = [0];
+    dist.fill(Infinity);
+    queue.length = 0;
+    queue.push(0);
     dist[0] = 0;
     inQueue[0] = true;
 
-    while (queue.length > 0) {
-      const current = queue.shift()!;
+    for (let head = 0; head < queue.length; head++) {
+      const current = queue[head];
       inQueue[current] = false;
-      graph[current].forEach((edge, edgeIndex) => {
+      const edges = graph[current];
+      for (let edgeIndex = 0; edgeIndex < edges.length; edgeIndex++) {
+        const edge = edges[edgeIndex];
         if (edge.capacity <= 0) {
-          return;
+          continue;
         }
         const next = dist[current] + edge.cost;
         if (next < dist[edge.to]) {
@@ -422,7 +433,7 @@ const packWagon = (stepCount: number, batches: Batch[], slots: number) => {
             inQueue[edge.to] = true;
           }
         }
-      });
+      }
     }
 
     if (prevNode[nodeCount - 1] === -1 || dist[nodeCount - 1] >= 0) {
@@ -439,9 +450,13 @@ const packWagon = (stepCount: number, batches: Batch[], slots: number) => {
     }
   }
 
-  return graph.flatMap((edges) =>
-    edges.filter((edge) => edge.batch && edge.capacity === 0).map((edge) => edge.batch!),
-  );
+  const packed: Batch[] = [];
+  for (const edges of graph) {
+    for (const edge of edges) {
+      if (edge.batch && edge.capacity === 0) packed.push(edge.batch);
+    }
+  }
+  return packed;
 };
 
 const summarise = (batches: Batch[]): PlannedCargo[] => {
@@ -565,18 +580,20 @@ export const planBestRun = (
   const BEAM_WIDTH = candidates.length > 40 ? 40 : 120;
   const BRANCH_LIMIT = candidates.length > 40 ? 25 : candidates.length;
 
-  let beam: Array<{ stops: string[]; heuristic: number }> = [
-    { stops: [settings.startId], heuristic: 0 },
+  let beam: Array<{ stops: string[]; heuristic: number; distance: number }> = [
+    { stops: [settings.startId], heuristic: 0, distance: 0 },
   ];
   let best: { stops: string[]; profit: number; distance: number } | null = null;
-  const seen = new Set<string>();
 
-  for (let depth = 0; depth < settings.maxStops; depth += 1) {
-    const expanded: Array<{ stops: string[]; heuristic: number }> = [];
+  for (let depth = 0; depth < Math.min(settings.maxStops, MAX_TRADE_STOPS); depth += 1) {
+    const expanded: Array<{ stops: string[]; heuristic: number; distance: number }> = [];
 
     for (const state of beam) {
       const last = state.stops[state.stops.length - 1];
-      const travelled = routeDistance(state.stops);
+      const travelled = state.distance;
+      const stocked = new Set(
+        state.stops.flatMap((id) => supplyByTrader.get(id)?.map((offer) => offer.good) ?? []),
+      );
       const options = candidates
         .filter((next) => next !== last)
         .map((next) => ({ next, distance: travelled + getDistance(last, next) }))
@@ -587,11 +604,6 @@ export const planBestRun = (
       // Prefer near stops but always consider stops that buy what we might be carrying.
       const scored = options.map(({ next, distance }) => {
         const stops = [...state.stops, next];
-        const signature = stops.join(">");
-        if (seen.has(signature)) {
-          return null;
-        }
-        seen.add(signature);
         const optimistic = evaluate(
           stops,
           supplyByTrader,
@@ -603,12 +615,18 @@ export const planBestRun = (
       });
 
       const ranked = scored
-        .filter((entry): entry is NonNullable<typeof entry> => entry !== null)
         .sort((left, right) => right.optimistic - left.optimistic)
         .slice(0, BRANCH_LIMIT);
 
       for (const entry of ranked) {
         const { distance } = entry;
+        expanded.push({
+          stops: entry.stops,
+          distance,
+          heuristic: score({ profit: entry.optimistic, distance }, settings.objective),
+        });
+        // Without a possible sale, the completed run cannot improve on its prefix.
+        if (!demandByTrader.get(entry.next)?.some((want) => stocked.has(want.good))) continue;
         const realProfit = evaluate(entry.stops, supplyByTrader, demandByTrader, settings).reduce(
           (total, batch) => total + batch.profit,
           0,
@@ -621,10 +639,6 @@ export const planBestRun = (
         ) {
           best = { stops: entry.stops, profit: realProfit, distance };
         }
-        expanded.push({
-          stops: entry.stops,
-          heuristic: score({ profit: entry.optimistic, distance }, settings.objective),
-        });
       }
     }
 
