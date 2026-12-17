@@ -91,10 +91,12 @@ export const RoutePanel = ({
           <div className="text-muted-foreground">
             {Math.round(((route.distance - route.offRoad) / Math.max(route.distance, 1)) * 100)}% on
             mapped roads
-            {route.water > 5
-              ? ` · crosses water for ${formatDistance(route.water)} (ford or undrawn bridge)`
-              : ""}
           </div>
+          {route.water > 0 && (
+            <p className="text-amber-800">
+              Includes a possible water crossing. Check for a bridge or ford in game.
+            </p>
+          )}
           {route.via.length > 2 ? (
             <div className="pt-1 text-muted-foreground">
               Along the way ·{" "}
@@ -114,9 +116,7 @@ export const RoutePanel = ({
           ) : null}
         </section>
       ) : fromId && toId ? (
-        <p className="text-xs text-muted-foreground">
-          No road route to this trader (island posts need a boat).
-        </p>
+        <p className="text-xs text-muted-foreground">No connected wagon route found on the map.</p>
       ) : null}
 
       {fromId ? (
@@ -161,7 +161,7 @@ export const RoutePanel = ({
 
       <p className="text-[11px] text-muted-foreground">
         Distances follow roads traced from the in-game world map and are scaled to game-world
-        kilometres. Where no road is drawn, routes go cross-country and are counted as off-road.
+        kilometres. Short gaps in the road markings count as off-road.
       </p>
     </div>
   );

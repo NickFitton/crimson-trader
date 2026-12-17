@@ -14,7 +14,7 @@ pnpm dev
 - **153 trading locations**: the 4 royal trading posts, the guild trade managers, the camp-supply posts, the
   1.16 trading stalls, and the 3 island posts. Stalls can be hidden from the map.
 - **11 Wagon Masters** are the only starts in Plan and Route. Select a horse pin or use the shared selector. Travel to the first purchase counts towards the run. Older trader starts fall back to Hernand.
-- **Road routes**: estimated routes follow the roads drawn on the in-game world map. Distances are in game-world
+- **Road routes**: estimated routes follow roads traced from zoom 16 map tiles. Distances are in game-world
   kilometres. Routes that leave the roads are flagged as off-road.
 - **Travel time** uses an assumed average wagon speed of 20 km/h. Adjust it in Plan or Route and the browser remembers your choice. Estimates use the full traced distance divided by speed, in real-world minutes, excluding stops. Set **Max travel time** in minutes to limit suggested runs and trades, including the trip to the first purchase. Clear it for unlimited time. Manually selected routes show a warning if they exceed the limit.
 - **Trader stock lists**: for each trader, the goods it sells (with stock) and buys (with its purchase cap), and the
@@ -53,5 +53,43 @@ To rebuild the data:
 
 ```bash
 python3 scripts/data/build_data.py                 # traders + goods
-python3 scripts/road-network/build_road_network.py # road routes (downloads ~2,100 map tiles; takes ~15 minutes)
+python3 -m pip install pillow numpy scipy scikit-image requests
+python3 scripts/road-network/build_road_network.py # road routes (downloads 3,960 tiles on first run)
+python3 scripts/road-network/test_network.py
 ```
+
+## Map detail and road tracing
+
+Zoom up to 64×. The browser loads visible [MapGenie](https://mapgenie.io/crimson-desert/maps/pywel) tiles
+at levels 15–17 above the local overview. The overview remains available if tiles fail to load.
+
+The road builder caches 3,960 zoom 16 tiles in `.cache/road-network/z16`. It classifies the original
+pixels before pooling them into routing cells. It connects short breaks over land and permits water
+links only at reviewed coordinates where road markings approach both banks. The planner warns about
+possible crossings. Neither these crossings nor the short approaches to obscured pins are guaranteed
+passable in game. The river beside Grey Rock Dock has an explicit exclusion.
+
+Sandhaven, Verdant Paradise and Nightfell Expedition Camp have no connected road in this trace.
+They remain visible with prices but are excluded from wagon runs, as are the island posts.
+
+## Importing a save
+
+Open **Import save**, select or drop the version 2 `save.save` from a slot, check coverage and choose
+**Apply prices**. Import again after prices change. This runs locally on HTTPS or localhost. The
+browser stores extracted orders and import metadata separately from manual entries. Removing the
+import restores manual entries. Edits made while an import is active belong to that snapshot.
+
+The importer uses the [CrimsonSaveEditor container format](https://github.com/NattKh/CRIMSON-DESERT-SAVE-EDITOR-AND-GAME-MODS/blob/main/CrimsonSaveEditor/save_crypto.py)
+and resolves the store block from the save's schema. `app/data/saveStores.json` maps numeric store
+keys and item slots to the catalogue. Slots in the 100s are trader sales and those in the 200s are
+trader purchases. Store matches were inferred from ordered price ranges and refill quantities in
+the raw HYUN data. Only unique matches with the same slot in forward and reverse order were kept.
+Goldleaf Guildhouse and Golden Trading Post sales were checked in game. Other mappings are inferred
+and may need updating after game patches. Unknown slots and prices outside the recorded bounds
+are skipped. Estimates still apply to missing prices when enabled. Stock and caps use catalogue values.
+
+The importer recognises the Demeniss art trend for Nacre Lacquer sold at Silvermoon Tradehouse.
+The observed event (17069) and item group (17908) gave a 53% increase on the reference price
+of 400, producing the confirmed purchase price of 612. This pairing is inferred from one save.
+Only an unambiguous rate in a single-event record is applied. Other events and traders continue
+to use their stored prices. Reimport the save to refresh existing snapshots.

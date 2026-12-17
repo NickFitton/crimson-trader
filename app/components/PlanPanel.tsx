@@ -15,7 +15,7 @@ import {
 
 import { goodName } from "../data/goods";
 import { locationById, traderLabel } from "../data/traders";
-import { getDistance, METRES_PER_MAP_PIXEL } from "../lib/routing";
+import { getDistance, getRoute, METRES_PER_MAP_PIXEL } from "../lib/routing";
 import type { Opportunity, PlannedRun, PlannerSettings } from "../lib/planner";
 import { formatDistance, formatTravelTime, formatSilver, KindDot, WagonStart } from "./common";
 
@@ -170,6 +170,11 @@ export const PlanPanel = ({
                 )}{" "}
                 per km
               </span>
+              {run.stops.some((stop, i) => i > 0 && getRoute(run.stops[i - 1], stop)?.water) && (
+                <span className="w-full text-[11px] text-amber-800">
+                  Includes a possible water crossing. Check for a bridge or ford in game.
+                </span>
+              )}
               {run.cargo.some((item) => item.estimated) ? (
                 <span className="w-full text-[11px] text-amber-800">
                   ~ marks typical game-data prices. Check the live price in game before you buy.
