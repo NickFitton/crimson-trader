@@ -6,11 +6,12 @@ import { Label } from "@/components/ui/label";
 import { Switch } from "@/components/ui/switch";
 
 import { traderById, traderLabel, traders } from "../data/traders";
-import { getRoute, getItineraryRoute } from "../lib/routing";
+import { getRoute, getItineraryRoute, exceedsTimeLimit } from "../lib/routing";
 import { formatDistance, formatTravelTime, KindDot, TraderSelect, WagonStart } from "./common";
 
 type RoutePanelProps = {
   speedKmh: number;
+  maxMinutes: number;
   fromId: string;
   stops: string[];
   onStartChange: (id: string) => void;
@@ -20,6 +21,7 @@ type RoutePanelProps = {
 
 export const RoutePanel = ({
   speedKmh,
+  maxMinutes,
   fromId,
   stops,
   onStartChange,
@@ -81,6 +83,11 @@ export const RoutePanel = ({
             <span>{formatDistance(route.distance)}</span>
             <span>≈ {formatTravelTime(route.distance, speedKmh)}</span>
           </div>
+          {exceedsTimeLimit(route.distance, speedKmh, maxMinutes) && (
+            <p className="font-medium text-amber-800">
+              This route exceeds your {maxMinutes} min planning limit.
+            </p>
+          )}
           <div className="text-muted-foreground">
             {Math.round(((route.distance - route.offRoad) / Math.max(route.distance, 1)) * 100)}% on
             mapped roads

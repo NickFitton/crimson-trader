@@ -9,6 +9,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
+import { METRES_PER_MAP_PIXEL, travelMinutes } from "../lib/routing";
 import { cn } from "@/lib/utils";
 
 import { goodsByKey, priceBand } from "../data/goods";
@@ -32,12 +33,9 @@ const REGION_ORDER: Region[] = [
   "Islands",
 ];
 
-/** Metres per pixel of the 2500 px map, from the fit between game world coordinates and the map. */
-export const METRES_PER_MAP_PIXEL = 5.5;
-
 /** Use the unrounded traced length so short legs and multi-stop totals stay accurate. */
 export const formatTravelTime = (distance: number, speedKmh: number) => {
-  const minutes = (distance * METRES_PER_MAP_PIXEL * 60) / (1000 * speedKmh);
+  const minutes = travelMinutes(distance, speedKmh);
   if (minutes > 0 && minutes < 1) return "<1 min";
   return Math.round(minutes) + " min";
 };

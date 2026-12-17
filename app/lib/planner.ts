@@ -1,7 +1,7 @@
 import { goodsByKey, type GoodsKey } from "../data/goods";
 import type { StoredGoods } from "../data/orders";
 import { isWagonMaster, traderById, traders } from "../data/traders";
-import { getDistance } from "./routing";
+import { getDistance, exceedsTimeLimit } from "./routing";
 
 export type TradesByTrader = Record<string, StoredGoods>;
 
@@ -60,6 +60,8 @@ export type PlannerSettings = {
   objective: "profit" | "profitPerDistance";
   /** Optional cap on silver spent on purchases. 0 = unlimited. */
   budget: number;
+  /** Real-world driving minutes for the entire run. Zero disables the limit. */
+  maxMinutes: number;
   /** Fill traders/goods without entered prices with the game-data range midpoint. */
   useEstimates: boolean;
   /** Include the 1.16 high-value goods (10 per slot, tiny stock and buyer caps). */
@@ -184,7 +186,8 @@ export const collectOffers = (
 
 export const findOpportunities = (
   trades: TradesByTrader,
-  options: Pick<PlannerSettings, "useEstimates" | "includeHighValue">,
+  options: PlannerSettings,
+  speedKmh: number,
 ): Opportunity[] => {
   const { supply, demand } = collectOffers(trades, options);
   const demandByGood = groupBy(demand, (offer) => offer.good);
@@ -196,8 +199,9 @@ export const findOpportunities = (
         continue;
       }
 
-      const distance = getDistance(offer.traderId, want.traderId);
-      if (!Number.isFinite(distance)) {
+      const distance =
+        getDistance(options.startId, offer.traderId) + getDistance(offer.traderId, want.traderId);
+      if (!Number.isFinite(distance) || exceedsTimeLimit(distance, speedKmh, options.maxMinutes)) {
         continue;
       }
 
@@ -523,6 +527,7 @@ const evaluate = (
 export const planBestRun = (
   trades: TradesByTrader,
   settings: PlannerSettings,
+  speedKmh: number,
 ): PlannedRun | null => {
   if (!isWagonMaster(settings.startId)) return null;
   const { supply, demand } = collectOffers(trades, settings);
@@ -571,9 +576,12 @@ export const planBestRun = (
 
     for (const state of beam) {
       const last = state.stops[state.stops.length - 1];
+      const travelled = routeDistance(state.stops);
       const options = candidates
         .filter((next) => next !== last)
-        .map((next) => ({ next, distance: getDistance(last, next) }))
+        .map((next) => ({ next, distance: travelled + getDistance(last, next) }))
+        // Reject over-limit prefixes before they can displace feasible runs in the beam.
+        .filter(({ distance }) => !exceedsTimeLimit(distance, speedKmh, settings.maxMinutes))
         .sort((left, right) => left.distance - right.distance);
 
       // Prefer near stops but always consider stops that buy what we might be carrying.
@@ -600,7 +608,7 @@ export const planBestRun = (
         .slice(0, BRANCH_LIMIT);
 
       for (const entry of ranked) {
-        const distance = routeDistance(entry.stops);
+        const { distance } = entry;
         const realProfit = evaluate(entry.stops, supplyByTrader, demandByTrader, settings).reduce(
           (total, batch) => total + batch.profit,
           0,

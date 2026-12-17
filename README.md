@@ -16,7 +16,7 @@ pnpm dev
 - **11 Wagon Masters** are the only starts in Plan and Route. Select a horse pin or use the shared selector. Travel to the first purchase counts towards the run. Older trader starts fall back to Hernand.
 - **Road routes**: estimated routes follow the roads drawn on the in-game world map. Distances are in game-world
   kilometres. Routes that leave the roads are flagged as off-road.
-- **Travel time** uses an assumed average wagon speed of 20 km/h. Adjust it in Plan or Route and the browser remembers your choice. Estimates use the full traced distance divided by speed, in real-world minutes, excluding stops.
+- **Travel time** uses an assumed average wagon speed of 20 km/h. Adjust it in Plan or Route and the browser remembers your choice. Estimates use the full traced distance divided by speed, in real-world minutes, excluding stops. Set **Max travel time** in minutes to limit suggested runs and trades, including the trip to the first purchase. Clear it for unlimited time. Manually selected routes show a warning if they exceed the limit.
 - **Trader stock lists**: for each trader, the goods it sells (with stock) and buys (with its purchase cap), and the
   price range it moves within. Royal posts list the goods the court can request and the delivery limits.
 - **Goods catalogue**: all 68 packaged goods, including the 28 added in 1.16 and the 2.04 maritime goods, with

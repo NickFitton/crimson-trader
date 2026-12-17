@@ -103,6 +103,7 @@ export const loadSettings = (fallback: PlannerSettings): PlannerSettings => {
       wagonSlots: clampNumber(parsed.wagonSlots, 1, 40, fallback.wagonSlots),
       maxStops: clampNumber(parsed.maxStops, 2, 8, fallback.maxStops),
       objective: parsed.objective === "profitPerDistance" ? "profitPerDistance" : "profit",
+      maxMinutes: clampNumber(parsed.maxMinutes, 0, Number.MAX_SAFE_INTEGER, fallback.maxMinutes),
       budget: clampNumber(parsed.budget, 0, 100_000_000, fallback.budget),
       useEstimates:
         typeof parsed.useEstimates === "boolean" ? parsed.useEstimates : fallback.useEstimates,

@@ -15,16 +15,9 @@ import {
 
 import { goodName } from "../data/goods";
 import { locationById, traderLabel } from "../data/traders";
-import { getDistance } from "../lib/routing";
+import { getDistance, METRES_PER_MAP_PIXEL } from "../lib/routing";
 import type { Opportunity, PlannedRun, PlannerSettings } from "../lib/planner";
-import {
-  formatDistance,
-  formatTravelTime,
-  formatSilver,
-  KindDot,
-  METRES_PER_MAP_PIXEL,
-  WagonStart,
-} from "./common";
+import { formatDistance, formatTravelTime, formatSilver, KindDot, WagonStart } from "./common";
 
 type PlanPanelProps = {
   speedKmh: number;
@@ -244,9 +237,11 @@ export const PlanPanel = ({
           </div>
         ) : (
           <p className="text-xs text-muted-foreground">
-            {enteredTraderCount === 0
-              ? "Turn on typical prices above, or click traders on the map and enter the prices you see in game. The planner finds the most profitable road route from your start."
-              : "No profitable run yet — you need at least one trader selling a good for less than another trader buys it."}
+            {settings.maxMinutes > 0 && (settings.useEstimates || enteredTraderCount > 0)
+              ? `No profitable run found within ${settings.maxMinutes} min. Try a different Wagon Master or raise the time limit.`
+              : enteredTraderCount === 0
+                ? "Turn on typical prices above, or click traders on the map and enter the prices you see in game. The planner finds the most profitable road route from your start."
+                : "No profitable run yet — you need at least one trader selling a good for less than another trader buys it."}
           </p>
         )}
       </section>
@@ -254,7 +249,7 @@ export const PlanPanel = ({
       {opportunities.length > 0 ? (
         <section className="space-y-2">
           <h3 className="text-xs font-semibold tracking-wide text-muted-foreground uppercase">
-            Best margins per unit
+            Best margins per unit · travel from Wagon Master
           </h3>
           <ul className="divide-y divide-border border border-border text-xs">
             {opportunities.slice(0, 25).map((item) => (

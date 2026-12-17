@@ -65,6 +65,7 @@ const DEFAULT_SETTINGS: PlannerSettings = {
   maxStops: 5,
   objective: "profit",
   budget: 0,
+  maxMinutes: 0,
   useEstimates: true,
   includeHighValue: false,
 };
@@ -110,8 +111,11 @@ export default function Home() {
     setTrades((current) => ({ ...current, [traderId]: next }));
   };
 
-  const opportunities = useMemo(() => findOpportunities(trades, settings), [trades, settings]);
-  const run = useMemo(() => planBestRun(trades, settings), [trades, settings]);
+  const opportunities = useMemo(
+    () => findOpportunities(trades, settings, speedKmh),
+    [trades, settings, speedKmh],
+  );
+  const run = useMemo(() => planBestRun(trades, settings, speedKmh), [trades, settings, speedKmh]);
 
   const dataIds = useMemo(
     () =>
@@ -325,22 +329,20 @@ export default function Home() {
               <TabsTrigger value="route">Route</TabsTrigger>
             </TabsList>
             {(tab === "plan" || tab === "route") && (
-              <div className="flex items-center justify-between gap-2 border-b px-1 pb-2">
-                <div>
-                  <label htmlFor="wagon-speed" className="text-xs font-medium">
-                    Average wagon speed
-                  </label>
-                  <p className="text-[11px] text-muted-foreground">
-                    Real-time estimates exclude stops.
-                  </p>
-                </div>
-                <div className="flex items-center gap-1 text-xs">
+              <div className="grid grid-cols-2 gap-x-3 gap-y-1 border-b px-1 pb-2">
+                <label htmlFor="wagon-speed" className="text-xs font-medium">
+                  Average wagon speed
+                </label>
+                <label htmlFor="max-minutes" className="text-xs font-medium">
+                  Max travel time
+                </label>
+                <div className="flex items-center gap-2 text-xs">
                   <Input
                     id="wagon-speed"
                     type="number"
                     min={1}
                     step="any"
-                    className="w-20 text-right tabular-nums"
+                    className="min-w-0 tabular-nums"
                     defaultValue={speedKmh}
                     onChange={(e) => {
                       const speed = e.currentTarget.valueAsNumber;
@@ -354,6 +356,27 @@ export default function Home() {
                   />
                   km/h
                 </div>
+                <div className="flex items-center gap-2 text-xs">
+                  <Input
+                    id="max-minutes"
+                    type="number"
+                    min={0}
+                    step={1}
+                    placeholder="No limit"
+                    value={settings.maxMinutes || ""}
+                    onChange={(e) =>
+                      updateSettings({
+                        ...settings,
+                        maxMinutes: Math.max(0, Math.floor(e.currentTarget.valueAsNumber || 0)),
+                      })
+                    }
+                  />
+                  min
+                </div>
+                <p className="col-span-2 text-[11px] text-muted-foreground">
+                  Real-world driving time from the Wagon Master, excluding stops. Clear for no
+                  limit.
+                </p>
               </div>
             )}
           </SidebarHeader>
@@ -402,6 +425,7 @@ export default function Home() {
             </TabsContent>
             <TabsContent value="route">
               <RoutePanel
+                maxMinutes={settings.maxMinutes}
                 speedKmh={speedKmh}
                 fromId={settings.startId}
                 stops={routeStops}

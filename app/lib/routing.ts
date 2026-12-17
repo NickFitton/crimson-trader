@@ -1,6 +1,16 @@
 import { isWagonMaster } from "../data/traders";
 import network from "../data/roadNetwork.json";
 
+/** Scale fitted from game coordinates to the 2500 px world map. */
+export const METRES_PER_MAP_PIXEL = 5.5;
+
+export const travelMinutes = (distance: number, speedKmh: number) =>
+  (distance * METRES_PER_MAP_PIXEL * 60) / (1000 * speedKmh);
+
+// Allow for floating-point noise when a run lands exactly on the limit.
+export const exceedsTimeLimit = (distance: number, speedKmh: number, maxMinutes: number) =>
+  maxMinutes > 0 && travelMinutes(distance, speedKmh) - maxMinutes > 1e-9;
+
 export type MapPoint = [number, number];
 
 type NetworkEdge = {
