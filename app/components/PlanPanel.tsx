@@ -16,14 +16,19 @@ import {
 import { goodName } from "../data/goods";
 import { locationById, traderLabel } from "../data/traders";
 import { getDistance, getRoute, METRES_PER_MAP_PIXEL } from "../lib/routing";
-import type { Opportunity, PlannedRun, PlannerSettings } from "../lib/planner";
+import {
+  MAX_TRADE_STOPS,
+  type Opportunity,
+  type PlannedRun,
+  type PlannerSettings,
+} from "../lib/planner";
 import { formatDistance, formatTravelTime, formatSilver, KindDot, WagonStart } from "./common";
 
 type PlanPanelProps = {
   speedKmh: number;
   settings: PlannerSettings;
   onSettingsChange: (next: PlannerSettings) => void;
-  run: PlannedRun | null;
+  run: PlannedRun | null | undefined;
   opportunities: Opportunity[];
   enteredTraderCount: number;
   onSelect: (traderId: string) => void;
@@ -72,16 +77,21 @@ export const PlanPanel = ({
           <Label className="text-xs" htmlFor="max-stops">
             Max trade stops
           </Label>
-          <Input
-            id="max-stops"
-            type="number"
-            min={2}
-            max={8}
-            value={settings.maxStops}
-            onChange={(event) =>
-              update({ maxStops: Math.max(2, Math.min(8, Number(event.target.value) || 1)) })
-            }
-          />
+          <Select
+            value={String(settings.maxStops)}
+            onValueChange={(value) => update({ maxStops: Number(value) })}
+          >
+            <SelectTrigger id="max-stops" className="w-full">
+              <SelectValue />
+            </SelectTrigger>
+            <SelectContent position="popper">
+              {Array.from({ length: MAX_TRADE_STOPS - 1 }, (_, i) => (
+                <SelectItem key={i} value={String(i + 2)}>
+                  {i + 2}
+                </SelectItem>
+              ))}
+            </SelectContent>
+          </Select>
         </div>
         <div className="space-y-1">
           <Label className="text-xs">Optimise for</Label>
@@ -150,7 +160,11 @@ export const PlanPanel = ({
         <h3 className="text-xs font-semibold tracking-wide text-muted-foreground uppercase">
           Best run
         </h3>
-        {run ? (
+        {run === undefined ? (
+          <p role="status" className="text-xs text-muted-foreground">
+            Planning route…
+          </p>
+        ) : run ? (
           <div className="space-y-2">
             <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1 border border-border bg-emerald-50 px-3 py-2">
               <span className="text-lg font-semibold text-emerald-800">

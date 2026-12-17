@@ -92,6 +92,27 @@ CROSSINGS = {
 }
 
 
+# Pailune's pale main streets fall outside the tan road palette. Trace their
+# centres in native v5 zoom 16 pixels from the top left of tile (32645, 32597).
+# The final short spur connects the street to the rest area marker.
+PAILUNE_STREETS = (
+    ((334, 918), (346, 864), (368, 804), (384, 764), (399, 690),
+     (419, 609), (423, 542), (416, 506), (396, 486), (384, 454),
+     (385, 356), (396, 238), (412, 182), (414, 48), (421, 0)),
+    ((384, 430), (414, 430)),
+    ((412, 182), (436, 182), (486, 200), (553, 186), (592, 144)),
+)
+
+
+def trace_pailune(cost):
+    def cell(x, y):
+        return (32597 - Y.start) * 64 + y // 4, (32645 - X.start) * 64 + x // 4
+
+    for street in PAILUNE_STREETS:
+        for start, end in itertools.pairwise(street):
+            cost[line(*cell(*start), *cell(*end))] = ROAD_COST
+
+
 def classify(folder):
     # Classify at native resolution. Reduce 4x4 blocks only after classification
     # so a single thin road survives. Process one tile row at a time.
@@ -113,6 +134,7 @@ def classify(folder):
         cells.fill(LAND_COST)
         cells[votes(road) >= 3] = ROAD_COST
         cells[votes(water) >= 5] = WATER_COST
+    trace_pailune(result)
     return result
 
 

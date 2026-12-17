@@ -1,6 +1,6 @@
 import type { StoredGoods } from "../data/orders";
 import { traders, isWagonMaster } from "../data/traders";
-import type { PlannerSettings, TradesByTrader } from "./planner";
+import { MAX_TRADE_STOPS, type PlannerSettings, type TradesByTrader } from "./planner";
 
 const STORAGE_VERSION = 2;
 const SETTINGS_KEY = "crimson-trader:settings";
@@ -101,7 +101,7 @@ export const loadSettings = (fallback: PlannerSettings): PlannerSettings => {
     return {
       startId,
       wagonSlots: clampNumber(parsed.wagonSlots, 1, 40, fallback.wagonSlots),
-      maxStops: clampNumber(parsed.maxStops, 2, 8, fallback.maxStops),
+      maxStops: Math.floor(clampNumber(parsed.maxStops, 2, MAX_TRADE_STOPS, fallback.maxStops)),
       objective: parsed.objective === "profitPerDistance" ? "profitPerDistance" : "profit",
       maxMinutes: clampNumber(parsed.maxMinutes, 0, Number.MAX_SAFE_INTEGER, fallback.maxMinutes),
       budget: clampNumber(parsed.budget, 0, 100_000_000, fallback.budget),

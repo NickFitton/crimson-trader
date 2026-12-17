@@ -1,7 +1,7 @@
 "use client";
 
 import { IconSearch } from "@tabler/icons-react";
-import { useRef, useMemo, useState } from "react";
+import { useEffect, useRef, useMemo, useState } from "react";
 
 import { Input } from "@/components/ui/input";
 import {
@@ -43,6 +43,7 @@ import {
   asGoodsKey,
   findOpportunities,
   planBestRun,
+  type PlannedRun,
   type PlannerSettings,
   type TradesByTrader,
 } from "./lib/planner";
@@ -128,7 +129,34 @@ export default function Home() {
     () => findOpportunities(trades, settings, speedKmh),
     [trades, settings, speedKmh],
   );
-  const run = useMemo(() => planBestRun(trades, settings, speedKmh), [trades, settings, speedKmh]);
+  const request = useMemo(
+    () => [trades, settings, speedKmh] as const,
+    [trades, settings, speedKmh],
+  );
+  const [result, setResult] = useState<{ request: typeof request; run: PlannedRun | null }>();
+  const run = result?.request === request ? result.run : undefined;
+
+  useEffect(() => {
+    // Keep planning available if a browser policy blocks the worker script.
+    const fallback = () => setResult({ request, run: planBestRun(...request) });
+    let worker: Worker;
+    try {
+      worker = new Worker(new URL("./lib/planner.worker.ts", import.meta.url));
+    } catch {
+      fallback();
+      return;
+    }
+    worker.onerror = () => {
+      worker.terminate();
+      fallback();
+    };
+    worker.onmessage = ({ data }: MessageEvent<PlannedRun | null>) => {
+      setResult({ request, run: data });
+      worker.terminate();
+    };
+    worker.postMessage(request);
+    return () => worker.terminate();
+  }, [request]);
 
   const dataIds = useMemo(
     () =>
