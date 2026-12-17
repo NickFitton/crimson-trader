@@ -12,6 +12,20 @@ EDGES = json.loads((DATA / "roadNetwork.json").read_text())["edges"]
 
 
 class NetworkTests(unittest.TestCase):
+    def test_pailune_south_approach(self):
+        edge = next(
+            e for e in EDGES if {e["a"], e["b"]} == {"mg-943333", "mg-943294"}
+        )
+        # Cross the south gate and follow the wide avenue to the rest area.
+        for y, expected_x in [(926, 828), (910, 833), (895, 835), (882, 830)]:
+            crossings = [
+                x1 + (x2 - x1) * (y - y1) / (y2 - y1)
+                for (x1, y1), (x2, y2) in zip(edge["points"], edge["points"][1:])
+                if min(y1, y2) <= y < max(y1, y2)
+            ]
+            self.assertEqual(len(crossings), 1)
+            self.assertAlmostEqual(crossings[0], expected_x, delta=1.5)
+
     def test_grey_rock_dock(self):
         old_shortcut = [(902.9, 1276.1), (867.5, 1276.3)]
         self.assertTrue(crosses_grey_rock_dock(old_shortcut))
