@@ -110,41 +110,86 @@ function readMarket(view: DataView) {
   const count = u32(cursor + 4);
   cursor += 12;
   check(cursor + 20 * count <= view.byteLength);
+  let storesView: DataView | undefined;
+  const rates = new Set<number>();
   for (let i = 0; i < count; i++, cursor += 20) {
-    if (types[u32(cursor)] !== "StoreSaveData") continue;
+    const type = types[u32(cursor)];
+    if (type !== "StoreSaveData" && type !== "FieldSaveData") continue;
     const start = u32(cursor + 12),
-      end = start + u32(cursor + 16);
-    check(end <= view.byteLength);
-    return readStores(
-      new DataView(view.buffer, start, end - start),
-      types.indexOf("StoreDataSaveData"),
-      types.indexOf("StoreItemSaveData"),
-    );
+      size = u32(cursor + 16);
+    check(start + size <= view.byteLength);
+    const block = new DataView(view.buffer, start, size);
+    if (type === "StoreSaveData") storesView = block;
+    else collectArtTrendRates(block, types, rates);
   }
-  throw new Error("Missing stores");
+  check(storesView);
+  return readStores(
+    storesView,
+    types.indexOf("StoreDataSaveData"),
+    types.indexOf("StoreItemSaveData"),
+    rates.size === 1 ? [...rates][0] : undefined,
+  );
+}
+
+// Inline objects carry a field mask, type, two sentinels and an absolute self pointer.
+const headerSize = 22;
+function isObject(view: DataView, p: number, type: number) {
+  return (
+    p + headerSize <= view.byteLength &&
+    view.getUint16(p, true) === 1 &&
+    view.getUint16(p + 3, true) === type &&
+    view.getUint32(p + 6, true) === 0xffffffff &&
+    view.getUint32(p + 10, true) === 0xffffffff &&
+    view.getUint32(p + 14, true) === view.byteOffset + p + 18 &&
+    view.getUint32(p + 18, true) === 0
+  );
+}
+
+// Only associate a rate with an event when the same record has one rate
+// and one update. Other regions can carry a different rate for the same group.
+function collectArtTrendRates(view: DataView, types: string[], rates: Set<number>) {
+  const event = types.indexOf("GlobalGameEventSaveData");
+  const rate = types.indexOf("GlobalGameEventSaveData_TradeItemPriceRate");
+  const update = types.indexOf("GlobalGameEventUpdateSaveData");
+  const listHeader = 18; // tag, count and reserved bytes
+  const single = (p: number) => view.getUint32(p + 1, true) === 1;
+  for (let p = 0; p + headerSize <= view.byteLength; p++) {
+    if (view.getUint8(p + 2) !== 12 || !isObject(view, p, event)) continue;
+    const rateList = p + headerSize + 1;
+    const rateObject = rateList + listHeader;
+    const group = rateObject + headerSize;
+    const updateList = group + 2 + 8 + 4; // group key, signed TPercent, record length
+    const updateObject = updateList + listHeader;
+    if (
+      !isObject(view, rateObject, rate) ||
+      !isObject(view, updateObject, update) ||
+      !single(rateList) ||
+      !single(updateList) ||
+      view.getUint8(rateObject + 2) !== 3 ||
+      view.getUint16(group, true) !== 17908
+    )
+      continue;
+    const mask = view.getUint8(updateObject + 2);
+    if (mask !== 5 && mask !== 7) continue;
+    const eventKey = updateObject + headerSize + 8 + (mask === 7 ? 8 : 0);
+    if (eventKey + 2 > view.byteLength || view.getUint16(eventKey, true) !== 17069) continue;
+    const value = Number(view.getBigInt64(group + 2, true));
+    if (value > 0 && value <= 1_000_000) rates.add(value);
+  }
 }
 
 const mappings: Record<number, { storeId: string; slots: Record<number, string> }> = stores;
 const byStore = new Map(traders.map((t) => [t.storeId, t]));
-function readStores(view: DataView, storeType: number, itemType: number) {
+function readStores(view: DataView, storeType: number, itemType: number, artTrendRate?: number) {
   const trades: TradesByTrader = {};
   let mapping: (typeof mappings)[number] | undefined;
   let prices = 0,
     matched = 0;
-  // Inline objects carry a field mask, type, two sentinels and an absolute self pointer.
-  for (let p = 0; p + 22 <= view.byteLength; p++) {
-    if (view.getUint16(p, true) !== 1) continue;
+  for (let p = 0; p + headerSize <= view.byteLength; p++) {
     const type = view.getUint16(p + 3, true);
-    if (type !== storeType && type !== itemType) continue;
-    if (
-      view.getUint32(p + 6, true) !== 0xffffffff ||
-      view.getUint32(p + 10, true) !== 0xffffffff ||
-      view.getUint32(p + 14, true) !== view.byteOffset + p + 18 ||
-      view.getUint32(p + 18, true) !== 0
-    )
-      continue;
+    if ((type !== storeType && type !== itemType) || !isObject(view, p, type)) continue;
     const mask = view.getUint8(p + 2);
-    const data = p + 22;
+    const data = p + headerSize;
     if (type === storeType) {
       mapping = mask & 1 ? mappings[view.getUint16(data, true)] : undefined;
       continue;
@@ -156,9 +201,14 @@ function readStores(view: DataView, storeType: number, itemType: number) {
     if (!good || !trader) continue;
     const selling = slot < 200;
     if ((mask & 6) !== (selling ? 2 : 4)) continue;
-    const price = Number(view.getBigUint64(data + 4, true));
+    let price = Number(view.getBigUint64(data + 4, true));
     const line = (selling ? trader.sells : trader.buys).find((l) => l.good === good);
     if (!line || price < line.min || price > line.max || (selling && !line.quantity)) continue;
+    // The verified Silvermoon quote uses the reference midpoint, and can
+    // exceed the ordinary range. Validate the stored price before adjustment.
+    if (artTrendRate && mapping.storeId === "SM_Dem" && selling && good === "lacquer") {
+      price = Math.round(((line.min + line.max) / 2) * (1 + artTrendRate / 1_000_000));
+    }
     const orders: TradesByTrader[string] = (trades[trader.id] ??= { selling: [], buying: [] });
     const entry = { id: `save-${slot}`, good, price };
     if (selling) orders.selling.push({ ...entry, quantity: line.quantity });

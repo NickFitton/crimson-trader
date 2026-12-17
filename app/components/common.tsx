@@ -166,7 +166,7 @@ export const PriceHint = ({ good, price }: { good: string; price: number | null 
   return (
     <span
       className={cn(
-        "text-[10px] leading-tight text-muted-foreground",
+        "mt-1 block text-[10px] leading-tight whitespace-normal text-muted-foreground",
         band === "outside" && "font-medium text-destructive",
         band === "low" && "text-emerald-700",
         band === "high" && "text-amber-700",

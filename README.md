@@ -71,3 +71,9 @@ the raw HYUN data. Only unique matches with the same slot in forward and reverse
 Goldleaf Guildhouse and Golden Trading Post sales were checked in game. Other mappings are inferred
 and may need updating after game patches. Unknown slots and prices outside the recorded bounds
 are skipped. Estimates still apply to missing prices when enabled. Stock and caps use catalogue values.
+
+The importer recognises the Demeniss art trend for Nacre Lacquer sold at Silvermoon Tradehouse.
+The observed event (17069) and item group (17908) gave a 53% increase on the reference price
+of 400, producing the confirmed purchase price of 612. This pairing is inferred from one save.
+Only an unambiguous rate in a single-event record is applied. Other events and traders continue
+to use their stored prices. Reimport the save to refresh existing snapshots.
