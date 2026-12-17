@@ -16,6 +16,7 @@ import {
 
 import { Button } from "@/components/ui/button";
 
+import { MapTiles } from "./MapTiles";
 import { kindColors, type MapLocation, traderLabel } from "../data/traders";
 import { type MapPoint, roadEdges } from "../lib/routing";
 
@@ -23,7 +24,7 @@ export const MAP_WIDTH = 2500;
 export const MAP_HEIGHT = 2168;
 
 const MIN_ZOOM = 1;
-const MAX_ZOOM = 8;
+const MAX_ZOOM = 64;
 
 export type RouteOverlay = {
   /** One polyline per leg so each leg can be drawn and labelled separately. */
@@ -286,6 +287,7 @@ export const MapView = ({
           draggable={false}
           className="pointer-events-none absolute inset-0 h-full w-full"
         />
+        <MapTiles x={view.x} y={view.y} scale={scale} {...viewport} />
         <svg
           viewBox={`0 0 ${MAP_WIDTH} ${MAP_HEIGHT}`}
           className="pointer-events-none absolute inset-0 h-full w-full"
@@ -393,6 +395,16 @@ export const MapView = ({
         <div className="pointer-events-auto max-w-full">{children}</div>
       </div>
 
+      {scale >= 1.8 && (
+        <a
+          href="https://mapgenie.io/crimson-desert/maps/pywel"
+          target="_blank"
+          rel="noreferrer"
+          className="absolute bottom-1 left-1/2 z-50 -translate-x-1/2 bg-background/85 px-2 py-0.5 text-[10px] hover:underline"
+        >
+          Map tiles © MapGenie
+        </a>
+      )}
       <div className="absolute bottom-4 right-4 z-50 flex flex-col gap-1">
         <Button variant="outline" size="icon" onClick={() => zoomAt(1.5)} aria-label="Zoom in">
           <IconPlus />

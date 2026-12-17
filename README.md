@@ -14,7 +14,7 @@ pnpm dev
 - **153 trading locations**: the 4 royal trading posts, the guild trade managers, the camp-supply posts, the
   1.16 trading stalls, and the 3 island posts. Stalls can be hidden from the map.
 - **11 Wagon Masters** are the only starts in Plan and Route. Select a horse pin or use the shared selector. Travel to the first purchase counts towards the run. Older trader starts fall back to Hernand.
-- **Road routes**: estimated routes follow the roads drawn on the in-game world map. Distances are in game-world
+- **Road routes**: estimated routes follow roads traced from zoom 16 map tiles. Distances are in game-world
   kilometres. Routes that leave the roads are flagged as off-road.
 - **Travel time** uses an assumed average wagon speed of 20 km/h. Adjust it in Plan or Route and the browser remembers your choice. Estimates use the full traced distance divided by speed, in real-world minutes, excluding stops. Set **Max travel time** in minutes to limit suggested runs and trades, including the trip to the first purchase. Clear it for unlimited time. Manually selected routes show a warning if they exceed the limit.
 - **Trader stock lists**: for each trader, the goods it sells (with stock) and buys (with its purchase cap), and the
@@ -53,8 +53,24 @@ To rebuild the data:
 
 ```bash
 python3 scripts/data/build_data.py                 # traders + goods
-python3 scripts/road-network/build_road_network.py # road routes (downloads ~2,100 map tiles; takes ~15 minutes)
+python3 -m pip install pillow numpy scipy scikit-image requests
+python3 scripts/road-network/build_road_network.py # road routes (downloads 3,960 tiles on first run)
+python3 scripts/road-network/test_network.py
 ```
+
+## Map detail and road tracing
+
+Zoom up to 64×. The browser loads visible [MapGenie](https://mapgenie.io/crimson-desert/maps/pywel) tiles
+at levels 15–17 above the local overview. The overview remains available if tiles fail to load.
+
+The road builder caches 3,960 zoom 16 tiles in `.cache/road-network/z16`. It classifies the original
+pixels before pooling them into routing cells. It connects short breaks over land and permits water
+links only at reviewed coordinates where road markings approach both banks. The planner warns about
+possible crossings. Neither these crossings nor the short approaches to obscured pins are guaranteed
+passable in game. The river beside Grey Rock Dock has an explicit exclusion.
+
+Sandhaven, Verdant Paradise and Nightfell Expedition Camp have no connected road in this trace.
+They remain visible with prices but are excluded from wagon runs, as are the island posts.
 
 ## Importing a save
 

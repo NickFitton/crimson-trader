@@ -140,7 +140,9 @@ export const TraderPanel = ({
               : ""}
           </span>
         </button>
-      ) : null}
+      ) : (
+        <p className="text-xs text-muted-foreground">No connected wagon route found on the map.</p>
+      )}
 
       <GameDataLines
         title={
@@ -340,36 +342,38 @@ export const TraderPanel = ({
         </Button>
       </section>
 
-      <section className="space-y-2">
-        <h3 className="text-xs font-semibold tracking-wide text-muted-foreground uppercase">
-          Nearest traders by road
-        </h3>
-        <ul className="divide-y divide-border border border-border text-xs">
-          {nearest.map(({ other, route }) => (
-            <li key={other.id} className="flex items-center gap-2 px-2 py-1.5">
-              <KindDot trader={other} />
-              <button
-                type="button"
-                className="min-w-0 flex-1 truncate text-left hover:underline"
-                onClick={() => onSelect(other.id)}
-              >
-                {traderLabel(other)}
-              </button>
-              <span className="text-muted-foreground tabular-nums">
-                {formatDistance(route!.distance)} · {formatTravelTime(route!.distance, speedKmh)}
-              </span>
-              <Button
-                variant="ghost"
-                size="icon-xs"
-                aria-label="Show route"
-                onClick={() => onShowRoute(trader.id, other.id)}
-              >
-                <IconRoute />
-              </Button>
-            </li>
-          ))}
-        </ul>
-      </section>
+      {nearest.length > 0 && (
+        <section className="space-y-2">
+          <h3 className="text-xs font-semibold tracking-wide text-muted-foreground uppercase">
+            Nearest traders by road
+          </h3>
+          <ul className="divide-y divide-border border border-border text-xs">
+            {nearest.map(({ other, route }) => (
+              <li key={other.id} className="flex items-center gap-2 px-2 py-1.5">
+                <KindDot trader={other} />
+                <button
+                  type="button"
+                  className="min-w-0 flex-1 truncate text-left hover:underline"
+                  onClick={() => onSelect(other.id)}
+                >
+                  {traderLabel(other)}
+                </button>
+                <span className="text-muted-foreground tabular-nums">
+                  {formatDistance(route!.distance)} · {formatTravelTime(route!.distance, speedKmh)}
+                </span>
+                <Button
+                  variant="ghost"
+                  size="icon-xs"
+                  aria-label="Show route"
+                  onClick={() => onShowRoute(trader.id, other.id)}
+                >
+                  <IconRoute />
+                </Button>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       {trader.sources.length > 0 ? (
         <div className="text-[10px] text-muted-foreground">

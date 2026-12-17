@@ -42,3 +42,6 @@ next-env.d.ts
 
 # road-network build cache (map tiles)
 /.cache/
+
+# Python road builder modules
+__pycache__/
