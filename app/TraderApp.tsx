@@ -1,7 +1,7 @@
 "use client";
 
 import { IconSearch } from "@tabler/icons-react";
-import { useEffect, useRef, useMemo, useState } from "react";
+import { useEffect, useRef, useMemo, useState, useSyncExternalStore } from "react";
 
 import { Input } from "@/components/ui/input";
 import {
@@ -57,6 +57,7 @@ import {
   type PriceSnapshot,
   saveSettings,
   saveTrades,
+  DEFAULT_WAGON_SPEED,
   loadWagonSpeed,
   saveWagonSpeed,
 } from "./lib/storage";
@@ -90,16 +91,30 @@ const isOnMap = (trader: { position: [number, number] }) =>
   trader.position[1] >= 0 &&
   trader.position[1] <= MAP_HEIGHT;
 
-export default function Home() {
-  const [manual, setManual] = useState<TradesByTrader>(loadTrades);
-  const [snapshot, setSnapshot] = useState(loadSnapshot);
+const subscribe = () => () => {};
+
+export default function TraderApp() {
+  // Match the server HTML during hydration, then initialize once from browser storage.
+  const ready = useSyncExternalStore(
+    subscribe,
+    () => true,
+    () => false,
+  );
+  return <Planner key={ready ? "saved" : "public"} ready={ready} />;
+}
+
+function Planner({ ready }: { ready: boolean }) {
+  const [manual, setManual] = useState<TradesByTrader>(() => (ready ? loadTrades() : {}));
+  const [snapshot, setSnapshot] = useState(() => (ready ? loadSnapshot() : null));
   const trades = snapshot?.trades ?? manual;
   function applySnapshot(next: PriceSnapshot | null) {
     saveSnapshot(next);
     setSnapshot(next);
   }
-  const [speedKmh, setSpeedKmh] = useState(loadWagonSpeed);
-  const [settings, setSettings] = useState<PlannerSettings>(() => loadSettings(DEFAULT_SETTINGS));
+  const [speedKmh, setSpeedKmh] = useState(() => (ready ? loadWagonSpeed() : DEFAULT_WAGON_SPEED));
+  const [settings, setSettings] = useState<PlannerSettings>(() =>
+    ready ? loadSettings(DEFAULT_SETTINGS) : DEFAULT_SETTINGS,
+  );
   const [tab, setTab] = useState<Tab>("plan");
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [routeStops, setRouteStops] = useState<string[]>([]);
@@ -137,6 +152,7 @@ export default function Home() {
   const run = result?.request === request ? result.run : undefined;
 
   useEffect(() => {
+    if (!ready) return;
     // Keep planning available if a browser policy blocks the worker script.
     const fallback = () => setResult({ request, run: planBestRun(...request) });
     let worker: Worker;
@@ -156,7 +172,7 @@ export default function Home() {
     };
     worker.postMessage(request);
     return () => worker.terminate();
-  }, [request]);
+  }, [ready, request]);
 
   const dataIds = useMemo(
     () =>
@@ -357,7 +373,10 @@ export default function Home() {
         >
           <SidebarHeader className="gap-2 pb-0">
             <div className="flex items-center justify-between gap-2">
-              <span className="shrink-0 text-base font-semibold">Crimson Trader</span>
+              <div>
+                <div className="text-base font-semibold">Crimson Trader</div>
+                <p className="text-xs text-muted-foreground">Crimson Desert trade route planner</p>
+              </div>
               <SaveImport current={snapshot} onApply={applySnapshot} />
               <SidebarTrigger className="md:hidden" />
             </div>

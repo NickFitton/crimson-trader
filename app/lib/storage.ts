@@ -126,11 +126,12 @@ const clampNumber = (value: unknown, min: number, max: number, fallback: number)
     ? Math.min(max, Math.max(min, value))
     : fallback;
 
+export const DEFAULT_WAGON_SPEED = 20;
 const SPEED_KEY = "crimson-trader:wagon-speed-kmh";
 
 export const loadWagonSpeed = () => {
   const saved = Number(window.localStorage.getItem(SPEED_KEY));
-  return Number.isFinite(saved) && saved >= 1 ? saved : 20;
+  return Number.isFinite(saved) && saved >= 1 ? saved : DEFAULT_WAGON_SPEED;
 };
 
 export const saveWagonSpeed = (kmh: number) => {
