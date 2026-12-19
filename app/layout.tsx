@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import { Geist, Geist_Mono, Outfit } from "next/font/google";
 import "./globals.css";
 import { cn } from "@/lib/utils";
@@ -16,12 +15,6 @@ const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
 });
-
-export const metadata: Metadata = {
-  title: "Crimson Trader — Crimson Desert trade route planner",
-  description:
-    "Plan wagon trade runs across Pywel: every trading post, road distances, goods and price ranges.",
-};
 
 export default function RootLayout({
   children,
