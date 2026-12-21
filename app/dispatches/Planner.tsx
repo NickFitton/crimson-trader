@@ -16,7 +16,13 @@ import missions from "./missions.json";
 import { optimize, plan, resources, type Mission } from "./plan";
 
 const budgets = [24, 72, 168, 336, 720];
-const colors = ["#c2410c", "#7251be", "#087b80", "#568118", "#b27808"];
+const colors = [
+  "var(--chart-1)",
+  "var(--chart-2)",
+  "var(--chart-3)",
+  "var(--chart-4)",
+  "var(--chart-5)",
+];
 const number = (value: number) => value.toLocaleString("en-US");
 const describe = (values: number[]) =>
   values.flatMap((v, i) => (v ? [number(v) + " " + resources[i]] : [])).join(" · ");
@@ -67,7 +73,7 @@ export default function Planner() {
           <button
             key={title}
             aria-pressed={automatic === Boolean(i)}
-            className="cursor-pointer rounded-lg px-3 py-2 aria-pressed:bg-card aria-pressed:shadow-sm aria-pressed:text-orange-800"
+            className="cursor-pointer rounded-lg px-3 py-2 aria-pressed:bg-card aria-pressed:shadow-sm aria-pressed:text-primary"
             onClick={() => {
               setAutomatic(Boolean(i));
               setLimit(0);
@@ -124,7 +130,7 @@ export default function Planner() {
                   <h3 className="font-semibold">Mission totals</h3>
                   {[...counts].map(([m, count]) => (
                     <div key={label(m)} className="flex gap-3">
-                      <span className="font-semibold text-orange-800">{count}×</span>
+                      <span className="font-semibold text-primary">{count}×</span>
                       <span>
                         {m.name}
                         <span className="block text-xs text-muted-foreground">
@@ -167,7 +173,7 @@ export default function Planner() {
                       <option key={r}>{r}</option>
                     ))}
                   </select>
-                  <a href="#forecast" className="text-sm font-medium text-orange-800">
+                  <a href="#forecast" className="text-sm font-medium text-primary">
                     {selected.length} selected ↓
                   </a>
                 </div>
@@ -183,21 +189,21 @@ export default function Planner() {
                       key={label(m)}
                       aria-pressed={active}
                       onClick={() => toggle(m)}
-                      className="flex w-full cursor-pointer items-start gap-3 px-4 py-3 text-left hover:bg-muted aria-pressed:bg-orange-50"
+                      className="flex w-full cursor-pointer items-start gap-3 px-4 py-3 text-left hover:bg-muted aria-pressed:bg-accent"
                     >
                       <span className="grow text-sm">
                         <span className="block font-semibold">{m.name}</span>
                         <span className="block text-muted-foreground">
                           {m.site} · {m.hours}h · {m.crew} crew
                         </span>
-                        <span className="mt-1 block text-xs text-emerald-800">
+                        <span className="mt-1 block text-xs text-emerald-300">
                           {[describe(m.reward), m.bonus].filter(Boolean).join(" · ")}
                         </span>
                         <span className="block text-xs text-muted-foreground">
                           Costs {describe(m.cost)}
                         </span>
                       </span>
-                      <span className="mt-1 rounded-full border p-1 text-orange-800">
+                      <span className="mt-1 rounded-full border p-1 text-primary">
                         {active ? <IconCheck size={16} /> : <IconPlus size={16} />}
                       </span>
                     </button>
@@ -221,7 +227,7 @@ export default function Planner() {
               )}
             </div>
             {optimized && !optimized.optimal && (
-              <p role="status" className="mt-2 text-sm text-orange-800">
+              <p role="status" className="mt-2 text-sm text-primary">
                 Search limit reached. A better plan may exist.
               </p>
             )}
@@ -237,7 +243,7 @@ export default function Planner() {
                 <p className="mt-2 text-sm text-muted-foreground">
                   Select a dispatch to see the support missions and resource forecast.{" "}
                   <button
-                    className="cursor-pointer text-orange-800 hover:underline"
+                    className="cursor-pointer text-primary hover:underline"
                     onClick={() => toggle(example)}
                   >
                     Try an example →
@@ -247,7 +253,7 @@ export default function Planner() {
             ) : (
               <>
                 {optimized ? (
-                  <p className="my-2 text-2xl font-semibold text-orange-800">
+                  <p className="my-2 text-2xl font-semibold text-primary">
                     +{number(optimized.gain)} {provision}{" "}
                     <span className="text-sm font-normal text-muted-foreground">
                       in {hour} of {budget}h
@@ -257,7 +263,7 @@ export default function Planner() {
                   <div className="my-3 flex flex-wrap gap-2">
                     {selected.map((m) => (
                       <button
-                        className="flex items-center gap-2 rounded-lg bg-orange-50 px-2 py-1 text-left text-sm text-orange-900 cursor-pointer"
+                        className="flex items-center gap-2 rounded-lg bg-accent px-2 py-1 text-left text-sm text-accent-foreground cursor-pointer"
                         key={label(m)}
                         onClick={() => toggle(m)}
                         aria-label={"Remove " + label(m)}
@@ -334,8 +340,13 @@ export default function Planner() {
                 <div className="h-60">
                   <ResponsiveContainer width="100%" height="100%">
                     <LineChart data={visible} margin={{ right: 18, top: 6 }}>
-                      <CartesianGrid vertical={false} strokeDasharray="4 4" />
+                      <CartesianGrid
+                        stroke="var(--border)"
+                        vertical={false}
+                        strokeDasharray="4 4"
+                      />
                       <XAxis
+                        stroke="var(--muted-foreground)"
                         dataKey="hour"
                         type="number"
                         domain={[0, end]}
@@ -345,6 +356,7 @@ export default function Planner() {
                         minTickGap={15}
                       />
                       <YAxis
+                        stroke="var(--muted-foreground)"
                         width={48}
                         fontSize={12}
                         tickLine={false}
@@ -352,7 +364,13 @@ export default function Planner() {
                         tickFormatter={(v) => (Math.abs(v) >= 1000 ? v / 1000 + "k" : v)}
                       />
                       <ReferenceLine y={0} stroke="#aaa" />
-                      <Tooltip labelFormatter={(v) => "Hour " + v} />
+                      <Tooltip
+                        contentStyle={{
+                          background: "var(--popover)",
+                          borderColor: "var(--border)",
+                        }}
+                        labelFormatter={(v) => "Hour " + v}
+                      />
                       {resources.map(
                         (r, i) =>
                           !hidden.includes(i) && (
@@ -391,16 +409,14 @@ export default function Planner() {
                     <li key={i} className="flex gap-3 px-4 py-3 text-sm">
                       <span className="w-24 shrink-0 tabular-nums text-muted-foreground">
                         {start}–{end}h
-                        <span
-                          className={support ? "block text-xs" : "block text-xs text-orange-800"}
-                        >
+                        <span className={support ? "block text-xs" : "block text-xs text-primary"}>
                           {support ? "Support" : optimized ? "Production" : "Intended"}
                         </span>
                       </span>
                       <div>
                         <strong>{label(m)}</strong> · {m.crew} crew
                         <p className="text-xs text-muted-foreground">Costs {describe(m.cost)}</p>
-                        <p className="text-xs text-emerald-800">
+                        <p className="text-xs text-emerald-300">
                           {[describe(m.reward), m.bonus].filter(Boolean).join(" · ")}
                         </p>
                       </div>

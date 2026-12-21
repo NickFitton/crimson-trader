@@ -1,8 +1,5 @@
-import { cn } from "@/lib/utils";
 import Link from "next/link";
 import { IconArrowRight, IconNorthStar } from "@tabler/icons-react";
-import { buttonVariants } from "@/components/ui/button";
-import { Separator } from "@/components/ui/separator";
 import { siteUrl } from "./site";
 import { tools } from "./tools";
 
@@ -15,56 +12,54 @@ export const metadata = {
 
 export default function Home() {
   return (
-    <main className="mx-auto w-full max-w-7xl px-4 py-5 sm:px-8 sm:py-10">
-      <div className="relative isolate overflow-hidden rounded-2xl bg-stone-900 px-6 py-6 text-white sm:px-12 sm:py-16">
-        <div className="absolute inset-0 -z-10 bg-[url('/cdfullsizemap.webp')] bg-cover bg-position-[center_68%] opacity-75 sepia-50" />
-        <div className="absolute inset-0 -z-10 bg-linear-to-r from-stone-950 via-stone-950/65 to-stone-950/30" />
-        <div className="flex items-center gap-2 text-xs font-semibold tracking-[.2em] text-orange-200 uppercase">
-          <IconNorthStar size={18} />
-          Crimson Desert
+    <main className="relative isolate flex-1">
+      <div className="absolute inset-x-0 top-0 -z-10 h-[310px] bg-[url('/pywel.webp')] bg-cover bg-[position:95%_center] mask-b-from-32% max-md:mask-b-to-85% md:h-[36vw] md:min-h-96 md:bg-center md:mask-b-from-60%" />
+      <div className="mx-auto max-w-7xl px-4 pb-10 sm:px-8">
+        <div className="pt-40 pb-6 text-center text-shadow-lg text-shadow-black md:flex md:h-[clamp(310px,27vw,510px)] md:flex-col md:justify-center md:py-0 md:text-left">
+          <div className="flex items-center justify-center gap-3 text-xs font-semibold tracking-[.28em] text-primary uppercase md:justify-start md:text-sm">
+            <IconNorthStar size={19} />
+            Crimson Desert
+            <span className="h-px w-16 bg-linear-to-r from-primary to-transparent max-md:hidden" />
+          </div>
+          <h1 className="mt-3 text-[clamp(1.85rem,8vw,3rem)] leading-tight font-semibold md:text-[5vw] xl:text-7xl">
+            Crimson Trader
+          </h1>
+          <p className="mt-2 text-balance text-stone-200 md:text-lg lg:text-xl">
+            Plan your routes, stock your facilities and send out crews.
+          </p>
         </div>
-        <h1 className="mt-4 text-4xl font-semibold tracking-tight sm:text-6xl">Crimson Trader</h1>
-        <p className="mt-3 text-stone-100 sm:text-lg">
-          Plan your routes, stock your facilities and send out crews.
-        </p>
-      </div>
-      <div className="mt-5 grid gap-3 md:gap-5 md:grid-cols-3 sm:mt-7">
-        {tools.map(({ href, icon: Icon, name, description, details, action }) => (
-          <Link
-            key={href}
-            href={href}
-            className="group flex flex-col rounded-2xl border bg-card p-4 md:p-6 shadow-xs transition hover:border-primary/50 hover:shadow-md focus-visible:ring-2 focus-visible:ring-primary lg:p-8"
-          >
-            <div className="flex items-center gap-3 md:flex-col md:items-start lg:flex-row lg:items-center">
-              <span className="rounded-xl bg-orange-50 p-2 md:p-3 text-primary">
-                <Icon size={26} stroke={1.7} />
-              </span>
-              <h2 className="text-xl md:text-2xl font-semibold tracking-tight">{name}</h2>
-              <IconArrowRight className="ml-auto text-primary md:hidden" />
-            </div>
-            <p className="mt-2 text-sm md:text-base md:mt-4 grow text-muted-foreground">
-              {description}
-            </p>
-            <Separator className="my-5 hidden md:block" />
-            <ul className="hidden md:block mb-7 space-y-2 text-sm">
-              {details.map((item) => (
-                <li key={item} className="flex items-center gap-3">
-                  <span className="size-1.5 shrink-0 rotate-45 bg-primary/70" />
-                  {item}
-                </li>
-              ))}
-            </ul>
-            <span
-              className={cn(
-                buttonVariants(),
-                "hidden md:inline-flex h-11 justify-between rounded-lg px-4 text-sm group-hover:bg-orange-900",
-              )}
+        <div className="grid gap-4 md:grid-cols-3 lg:gap-6">
+          {tools.map(({ href, icon: Icon, name, description, details, action }) => (
+            <Link
+              key={href}
+              href={href}
+              className="group relative flex flex-col border border-primary/45 bg-linear-to-br from-[#282924] via-card to-[#161819] p-5 shadow-xl outline outline-primary/10 -outline-offset-5 transition hover:border-primary focus-visible:ring-2 focus-visible:ring-primary lg:p-8"
             >
-              {action}
-              <IconArrowRight />
-            </span>
-          </Link>
-        ))}
+              <div className="flex items-center gap-4">
+                <span className="grid size-10 shrink-0 place-items-center border border-primary/60 bg-black/20 text-primary rotate-45 mx-2 lg:size-12">
+                  <Icon className="-rotate-45 size-6 lg:size-7" stroke={1.5} />
+                </span>
+                <h2 className="text-xl font-semibold lg:text-2xl">{name}</h2>
+                <IconArrowRight className="ml-auto text-primary md:hidden" />
+              </div>
+              <p className="mt-4 grow text-muted-foreground md:mt-6 lg:text-lg lg:leading-6">
+                {description}
+              </p>
+              <ul className="my-6 hidden space-y-2 border-t border-primary/25 pt-5 text-stone-300 md:block">
+                {details.map((item) => (
+                  <li key={item} className="flex items-center gap-3">
+                    <span className="size-1.5 shrink-0 rotate-45 bg-primary" />
+                    {item}
+                  </li>
+                ))}
+              </ul>
+              <span className="hidden items-center justify-between border border-[#ad7050] bg-linear-to-b from-[#852f28] to-[#571b19] px-4 py-3 font-heading text-sm font-semibold tracking-wide shadow-md transition group-hover:brightness-125 md:flex">
+                {action}
+                <IconArrowRight size={18} className="text-primary" />
+              </span>
+            </Link>
+          ))}
+        </div>
       </div>
     </main>
   );

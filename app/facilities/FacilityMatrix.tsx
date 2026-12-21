@@ -39,7 +39,7 @@ export function FacilityMatrix() {
               type="button"
               aria-pressed={limit === slot}
               onClick={() => setLimit(slot)}
-              className="h-9 flex-1 cursor-pointer border border-r-0 text-sm last:border-r hover:bg-muted aria-pressed:border-orange-800 aria-pressed:bg-orange-800 aria-pressed:text-white"
+              className="h-9 flex-1 cursor-pointer border border-r-0 text-sm last:border-r hover:bg-muted aria-pressed:border-primary aria-pressed:bg-primary aria-pressed:text-primary-foreground"
             >
               {slot}
             </button>
@@ -114,7 +114,7 @@ function Matrix({
                 <span
                   className={
                     slot <= limit
-                      ? "inline-grid size-6 place-items-center rounded-full bg-orange-100 text-orange-900"
+                      ? "inline-grid size-6 place-items-center rounded-full bg-accent text-accent-foreground"
                       : ""
                   }
                 >
@@ -135,7 +135,7 @@ function Matrix({
             </tr>
           ))}
         </tbody>
-        <tfoot className="bg-orange-50 text-orange-950">
+        <tfoot className="bg-accent text-accent-foreground">
           <tr>
             <th scope="row" className="text-center text-xs font-medium">
               All 8<br />

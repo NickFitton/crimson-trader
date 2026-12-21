@@ -114,7 +114,7 @@ export const TraderPanel = ({
             </div>
           ) : null}
           {trader.unlock ? (
-            <div className="text-xs text-amber-700">Unlock: {trader.unlock}</div>
+            <div className="text-xs text-amber-300">Unlock: {trader.unlock}</div>
           ) : null}
           {trader.notes ? (
             <div className="text-xs text-muted-foreground">{trader.notes}</div>
@@ -426,7 +426,7 @@ const GameDataLines = ({
               {goodName(line.good)}
               {goodsByKey.get(line.good)?.tier === "high-value" ? (
                 <span
-                  className="text-[10px] text-amber-700"
+                  className="text-[10px] text-amber-300"
                   title="High-value good: 10 per cargo slot"
                 >
                   ◆

@@ -6,7 +6,7 @@ export default function DispatchesPage() {
   return (
     <main className="mx-auto min-w-0 w-full max-w-7xl px-4 py-6 sm:px-8 sm:py-10">
       <h1 className="flex items-center gap-3 text-3xl font-semibold tracking-tight">
-        <IconFlag className="size-10 rounded-xl bg-orange-50 p-2 text-primary" />
+        <IconFlag className="size-10 rounded-xl bg-accent p-2 text-primary" />
         Dispatches
       </h1>
       <p className="mt-3 mb-6 text-sm text-muted-foreground">

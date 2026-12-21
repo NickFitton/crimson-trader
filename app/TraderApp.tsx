@@ -379,7 +379,7 @@ function Planner({ ready }: { ready: boolean }) {
         >
           <SidebarHeader className="gap-2 pb-0">
             <div className="flex items-center justify-between gap-2">
-              <div className="text-xl font-semibold tracking-tight">Trade routes</div>
+              <div className="font-heading text-xl font-semibold">Trade routes</div>
               <SaveImport current={snapshot} onApply={applySnapshot} />
               <SidebarTrigger className="md:hidden" />
             </div>
