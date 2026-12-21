@@ -43,6 +43,7 @@ type MapViewProps = {
   highlightedIds: Set<string>;
   dataIds: Set<string>;
   showRoadNetwork: boolean;
+  activeLeg: number | null;
   route: RouteOverlay | null;
   onSelect: (traderId: string) => void;
   ref: Ref<MapHandle>;
@@ -71,6 +72,7 @@ export const MapView = ({
   highlightedIds,
   dataIds,
   showRoadNetwork,
+  activeLeg,
   route,
   onSelect,
   ref,
@@ -311,7 +313,7 @@ export const MapView = ({
             : null}
           {route
             ? route.legs.map((leg, index) => (
-                <g key={index}>
+                <g key={index} opacity={activeLeg === null || index === activeLeg ? 1 : 0.23}>
                   <polyline
                     points={leg.map(([x, y]) => `${x},${y}`).join(" ")}
                     fill="none"
@@ -325,8 +327,8 @@ export const MapView = ({
                   <polyline
                     points={leg.map(([x, y]) => `${x},${y}`).join(" ")}
                     fill="none"
-                    stroke={route.color}
-                    strokeWidth={3 / scale}
+                    stroke={index === activeLeg ? "#be3315" : route.color}
+                    strokeWidth={(index === activeLeg ? 5 : 3) / scale}
                     strokeLinecap="round"
                     strokeLinejoin="round"
                     vectorEffect="non-scaling-stroke"

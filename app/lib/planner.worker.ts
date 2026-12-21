@@ -1,5 +1,5 @@
-import { planBestRun } from "./planner";
+import { planRuns } from "./planner";
 
-self.onmessage = ({ data }: MessageEvent<Parameters<typeof planBestRun>>) => {
-  self.postMessage(planBestRun(...data));
+self.onmessage = ({ data }: MessageEvent<Parameters<typeof planRuns>>) => {
+  self.postMessage(planRuns(...data));
 };

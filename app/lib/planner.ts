@@ -503,14 +503,6 @@ const routeDistance = (stops: string[]) => {
   return total;
 };
 
-const score = (
-  run: { profit: number; distance: number },
-  objective: PlannerSettings["objective"],
-) =>
-  objective === "profit"
-    ? run.profit - run.distance * 1e-6
-    : run.profit / Math.max(run.distance, 50);
-
 const groupBy = <T>(items: T[], key: (item: T) => string) => {
   const map = new Map<string, T[]>();
   for (const item of items) {
@@ -535,15 +527,17 @@ const evaluate = (
   return packWagon(stops.length + (virtualDemand ? 1 : 0), batches, settings.wagonSlots);
 };
 
+export type RunOptions = Record<"profit" | "quickest" | "profitPerDistance", PlannedRun>;
+
 /**
  * Beam search over stop sequences. Partial routes are ranked by real profit plus an optimistic
  * value for cargo still on board, so the search can look past routes that have only bought.
  */
-export const planBestRun = (
+export const planRuns = (
   trades: TradesByTrader,
   settings: PlannerSettings,
   speedKmh: number,
-): PlannedRun | null => {
+): RunOptions | null => {
   if (!isWagonMaster(settings.startId)) return null;
   const { supply, demand } = collectOffers(trades, settings);
   if (supply.length === 0 || demand.length === 0) {
@@ -583,7 +577,40 @@ export const planBestRun = (
   let beam: Array<{ stops: string[]; heuristic: number; distance: number }> = [
     { stops: [settings.startId], heuristic: 0, distance: 0 },
   ];
-  let best: { stops: string[]; profit: number; distance: number } | null = null;
+  type Candidate = { stops: string[]; profit: number; distance: number };
+  const best: Partial<Record<keyof RunOptions, Candidate>> = {};
+  const efficiency = (run: Candidate) => run.profit / run.distance;
+  function consider(stops: string[], distance: number) {
+    const profit = evaluate(stops, supplyByTrader, demandByTrader, settings).reduce(
+      (total, batch) => total + batch.profit,
+      0,
+    );
+    if (profit <= 0) return;
+    const run = { stops, profit, distance };
+    if (
+      !best.profit ||
+      profit > best.profit.profit ||
+      (profit === best.profit.profit && distance < best.profit.distance)
+    )
+      best.profit = run;
+    if (
+      !best.quickest ||
+      distance < best.quickest.distance ||
+      (distance === best.quickest.distance && profit > best.quickest.profit)
+    )
+      best.quickest = run;
+    if (!best.profitPerDistance || efficiency(run) > efficiency(best.profitPerDistance))
+      best.profitPerDistance = run;
+  }
+
+  // Short profitable trips can be pruned before their first sale by the beam.
+  const pairs = new Set<string>();
+  for (const { supply, demand, distance } of findOpportunities(trades, settings, speedKmh)) {
+    const key = supply.traderId + ":" + demand.traderId;
+    if (pairs.has(key)) continue;
+    pairs.add(key);
+    consider([settings.startId, supply.traderId, demand.traderId], distance);
+  }
 
   for (let depth = 0; depth < Math.min(settings.maxStops, MAX_TRADE_STOPS); depth += 1) {
     const expanded: Array<{ stops: string[]; heuristic: number; distance: number }> = [];
@@ -623,50 +650,52 @@ export const planBestRun = (
         expanded.push({
           stops: entry.stops,
           distance,
-          heuristic: score({ profit: entry.optimistic, distance }, settings.objective),
+          heuristic: entry.optimistic,
         });
         // Without a possible sale, the completed run cannot improve on its prefix.
         if (!demandByTrader.get(entry.next)?.some((want) => stocked.has(want.good))) continue;
-        const realProfit = evaluate(entry.stops, supplyByTrader, demandByTrader, settings).reduce(
-          (total, batch) => total + batch.profit,
-          0,
-        );
-        if (
-          realProfit > 0 &&
-          (!best ||
-            score({ profit: realProfit, distance }, settings.objective) >
-              score(best, settings.objective))
-        ) {
-          best = { stops: entry.stops, profit: realProfit, distance };
-        }
+        if (depth > 1) consider(entry.stops, distance);
       }
     }
 
     if (expanded.length === 0) {
       break;
     }
-    beam = expanded.sort((left, right) => right.heuristic - left.heuristic).slice(0, BEAM_WIDTH);
+    // Keep promising prefixes for both goals, sharing work when the rankings overlap.
+    const profitable = expanded
+      .sort((a, b) => b.heuristic - a.heuristic || a.distance - b.distance)
+      .slice(0, BEAM_WIDTH);
+    const efficient = expanded
+      .sort(
+        (a, b) => b.heuristic / Math.max(b.distance, 50) - a.heuristic / Math.max(a.distance, 50),
+      )
+      .slice(0, BEAM_WIDTH);
+    beam = [...new Set([...profitable, ...efficient])];
   }
 
-  if (!best) {
-    return null;
-  }
+  if (!best.profit || !best.quickest || !best.profitPerDistance) return null;
 
-  let stops = (best as { stops: string[] }).stops;
-  let cargo = summarise(evaluate(stops, supplyByTrader, demandByTrader, settings));
-  // Drop trailing stops where nothing happens.
-  while (
-    stops.length > 1 &&
-    !cargo.some((item) => item.buyStep === stops.length - 1 || item.sellStep === stops.length - 1)
-  ) {
-    stops = stops.slice(0, -1);
-    cargo = summarise(evaluate(stops, supplyByTrader, demandByTrader, settings));
-  }
+  function finish({ stops }: Candidate): PlannedRun {
+    let cargo = summarise(evaluate(stops, supplyByTrader, demandByTrader, settings));
+    // Drop trailing stops where nothing happens.
+    while (
+      stops.length > 1 &&
+      !cargo.some((item) => item.buyStep === stops.length - 1 || item.sellStep === stops.length - 1)
+    ) {
+      stops = stops.slice(0, -1);
+      cargo = summarise(evaluate(stops, supplyByTrader, demandByTrader, settings));
+    }
 
+    return {
+      stops,
+      cargo,
+      profit: cargo.reduce((total, item) => total + item.profit, 0),
+      distance: routeDistance(stops),
+    };
+  }
   return {
-    stops,
-    cargo,
-    profit: cargo.reduce((total, item) => total + item.profit, 0),
-    distance: routeDistance(stops),
+    profit: finish(best.profit),
+    quickest: finish(best.quickest),
+    profitPerDistance: finish(best.profitPerDistance),
   };
 };
