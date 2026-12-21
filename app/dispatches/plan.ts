@@ -133,3 +133,61 @@ export function optimize(provision: string, hours: number, catalog: Mission[]) {
   const gain = resultPlan.points.at(-1)!.net[index];
   return { ...resultPlan, gain, optimal: result.status === "optimal" };
 }
+
+// All crews depart together and immediately restart after each payout.
+export function repeatPlan(selected: Mission[]) {
+  const crew = selected.reduce((sum, m) => sum + m.crew, 0);
+  const rows = resources.map((name, i) => {
+    const launch = selected.reduce((sum, m) => sum + m.cost[i], 0);
+    const flows = selected
+      .map((m) => ({ hours: m.hours, net: m.reward[i] - m.cost[i] }))
+      .filter((f) => f.net);
+    const rate = flows.reduce((sum, f) => sum + f.net / f.hours, 0);
+    const daily = Math.abs(rate) < 1e-9 ? 0 : rate * 24;
+    if (daily < 0) return { name, daily, launch, reserve: null };
+    // After t hours the balance changes by sum(net * floor(t / hours)).
+    // Beyond the first week, rounding down can lose at most one positive
+    // payout per producer relative to continuous production.
+    let buffer = 0;
+    for (let t = 1; t <= 168; t++) {
+      const change = flows.reduce((sum, f) => sum + f.net * Math.floor(t / f.hours), 0);
+      buffer = Math.max(buffer, -change);
+    }
+    const rounding = flows.reduce((sum, f) => sum + Math.max(0, f.net), 0);
+    if (flows.some((f) => f.net < 0)) buffer = Math.max(buffer, Math.ceil(rounding - daily * 7));
+    return { name, daily, launch, reserve: launch + buffer };
+  });
+  return { crew, rows, balanced: rows.every((r) => r.reserve !== null) };
+}
+
+export function supportFor(selected: Mission[], catalog: Mission[], capacity: number) {
+  const { crew, rows } = repeatPlan(selected);
+  const variables = new Map<Mission, Record<string, number>>();
+  for (const m of catalog) {
+    if (!m.reward.some(Boolean) || selected.some((s) => s.site === m.site)) continue;
+    const coefficients: Record<string, number> = {
+      crew: m.crew,
+      score: m.crew * (catalog.length + 1) + 1,
+      ["site:" + m.site]: 1,
+    };
+    resources.forEach((r, i) => (coefficients[r] = (24 * (m.reward[i] - m.cost[i])) / m.hours));
+    variables.set(m, coefficients);
+  }
+  const result = solve<Mission, string>(
+    {
+      direction: "minimize",
+      objective: "score",
+      binaries: true,
+      variables,
+      constraints: {
+        crew: { max: capacity - crew },
+        ...Object.fromEntries(rows.map((r) => [r.name, { min: -r.daily }])),
+        ...Object.fromEntries([...variables.keys()].map((m) => ["site:" + m.site, { max: 1 }])),
+      },
+    },
+    { timeout: 300 },
+  );
+  const extra = result.variables.filter(([, x]) => x > 0.5).map(([m]) => m);
+  const check = repeatPlan([...selected, ...extra]);
+  return check.balanced && check.crew <= capacity ? extra : [];
+}

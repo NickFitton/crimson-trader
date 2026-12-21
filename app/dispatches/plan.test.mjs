@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import missions from "./missions.json" with { type: "json" };
-import { optimize, plan, resources } from "./plan.ts";
+import { optimize, plan, resources, repeatPlan, supportFor } from "./plan.ts";
 
 test("every mission and the combined plan can be funded from the quoted starting stock", () => {
   for (const selected of [...missions.map((m) => [m]), missions]) {
@@ -72,5 +72,38 @@ test("every provision plan stays funded and restores its starting stock", () => 
         provision,
       );
     }
+  }
+});
+
+test("support covers recurring deficits while respecting crew and occupied sites", () => {
+  const guard = missions.find((m) => m.name === "Food Storage Security");
+  assert.equal(repeatPlan([guard]).rows[3].reserve, null);
+  assert.deepEqual(supportFor([guard], missions, 5), []);
+  const support = supportFor([guard], missions, 7);
+  assert.equal(support.length, 1);
+  assert.equal(repeatPlan([guard, ...support]).balanced, true);
+  assert.deepEqual(supportFor([guard], [{ ...support[0], site: guard.site }], 7), []);
+});
+
+test("starting stock covers restarts before a slower producer returns", () => {
+  const selected = missions.filter(
+    (m) =>
+      m.name === "Food Storage Security" ||
+      (m.site === "Nas River Fishing Dock" && m.name === "Freshwater Fishing"),
+  );
+  const { rows, crew, balanced } = repeatPlan(selected);
+  assert.equal(crew, 7);
+  assert.equal(balanced, true);
+  assert.equal(rows[4].daily, 6300);
+  assert.equal(rows[4].launch, 600);
+  assert.equal(rows[4].reserve, 1200);
+  for (let t = 0; t <= 1000; t++) {
+    rows.forEach(({ reserve }, i) => {
+      const left = selected.reduce(
+        (n, m) => n - m.cost[i] + Math.floor(t / m.hours) * (m.reward[i] - m.cost[i]),
+        reserve,
+      );
+      assert.ok(left >= 0);
+    });
   }
 });
