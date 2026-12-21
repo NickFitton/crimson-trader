@@ -29,8 +29,8 @@ export const tools = [
     href: "/dispatches",
     name: "Dispatches",
     icon: IconFlag,
-    description: "Pick missions and find the supporting jobs that cover their costs.",
-    details: ["Mission and skill search", "Resource forecast", "Recommended dispatch order"],
+    description: "Balance repeating missions so your crews can keep working.",
+    details: ["Repeat setups", "Daily provision balance", "Support missions"],
     action: "Plan dispatches",
   },
 ];

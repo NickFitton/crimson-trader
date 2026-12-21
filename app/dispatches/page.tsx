@@ -1,5 +1,5 @@
 import { IconFlag } from "@tabler/icons-react";
-import Planner from "./Planner";
+import Planner from "./RepeatPlanner";
 export const metadata = { title: "Dispatches | Crimson Trader" };
 
 export default function DispatchesPage() {
@@ -10,8 +10,8 @@ export default function DispatchesPage() {
         Dispatches
       </h1>
       <p className="mt-3 mb-6 text-sm text-muted-foreground">
-        Choose missions or maximize your net gain in one provision. Support runs cover your resource
-        costs.
+        Build a setup that runs continuously. Check your crew and starting stock, then choose Repeat
+        Mission in game for each eligible dispatch.
       </p>
       <Planner />
       <p className="mt-5 text-xs text-muted-foreground">
