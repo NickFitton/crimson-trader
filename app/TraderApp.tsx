@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { IconSearch } from "@tabler/icons-react";
 import { useEffect, useRef, useMemo, useState, useSyncExternalStore } from "react";
 
@@ -375,7 +376,12 @@ function Planner({ ready }: { ready: boolean }) {
             <div className="flex items-center justify-between gap-2">
               <div>
                 <div className="text-base font-semibold">Crimson Trader</div>
-                <p className="text-xs text-muted-foreground">Crimson Desert trade route planner</p>
+                <Link
+                  href="/facilities"
+                  className="text-xs font-medium text-orange-800 hover:underline"
+                >
+                  Facilities →
+                </Link>
               </div>
               <SaveImport current={snapshot} onApply={applySnapshot} />
               <SidebarTrigger className="md:hidden" />
