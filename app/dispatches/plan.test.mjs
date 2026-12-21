@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import missions from "./missions.json" with { type: "json" };
-import { plan, resources } from "./plan.ts";
+import { optimize, output, plan, resources } from "./plan.ts";
 
 test("every mission and the combined plan can be funded from the quoted starting stock", () => {
   for (const selected of [...missions.map((m) => [m]), missions]) {
@@ -39,4 +39,38 @@ test("a guard shift pays out on completion and spends food at departure", () => 
   assert.deepEqual(points[0].net, [0, 0, 0, -210, 0]);
   assert.equal(points[1].hour, 17);
   assert.deepEqual(points[1].gross, [0, 0, 0, 0, 5100]);
+});
+
+test("maximizes output and breaks ties by shortest funded route", () => {
+  const silk = optimize("Silk", 168, missions);
+  assert.equal(silk.optimal, true);
+  assert.equal(silk.units, 210);
+  assert.equal(silk.hour, 165);
+  assert.equal(optimize("Silk", 24, missions).steps.length, 0);
+  assert.equal(optimize("Wine", 168, missions).units, 75);
+});
+
+test("all quantified goods can be repeated without drawing down stock", () => {
+  const goods = new Set(missions.map((m) => output(m)?.good).filter(Boolean));
+  for (const good of goods) {
+    const { steps, hour, stock, units } = optimize(good, 168, missions);
+    assert.ok(hour <= 168 && units > 0, good);
+    let produced = 0;
+    const balance = stock.slice();
+    for (const { mission, support } of steps) {
+      const item = output(mission);
+      assert.equal(support, item?.good !== good);
+      if (!support) produced += item.units;
+      resources.forEach((r, i) => {
+        balance[i] -= mission.cost[i];
+        assert.ok(balance[i] >= 0, good + " needs more " + r);
+        balance[i] += mission.reward[i];
+      });
+    }
+    assert.equal(units, produced);
+    assert.ok(
+      balance.every((v, i) => v >= stock[i]),
+      good,
+    );
+  }
 });

@@ -10,7 +10,7 @@ export default function DispatchesPage() {
         Dispatches
       </h1>
       <p className="mt-3 mb-6 text-sm text-muted-foreground">
-        Choose your intended dispatches. We’ll add missions to cover their resource costs.
+        Choose missions or maximize production of a good. Support runs cover your resource costs.
       </p>
       <Planner />
       <p className="mt-5 text-xs text-muted-foreground">
