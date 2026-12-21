@@ -71,7 +71,7 @@ export const GoodsPanel = ({ trades, focusedGood, onFocusGood, onSelect }: Goods
                 onClick={() => onFocusGood(open ? null : item.key)}
                 className={cn(
                   "grid w-full grid-cols-[1fr_1.5fr_1.5fr] md:grid-cols-[1fr_3.5rem_6.5rem_6.5rem] items-center gap-x-2 border-b border-border px-2 py-1.5 text-left text-xs hover:bg-muted/60",
-                  open && "bg-amber-50",
+                  open && "bg-amber-950/60",
                 )}
               >
                 <span className="col-span-3 flex min-w-0 items-center gap-1.5 md:col-span-1">
@@ -144,7 +144,7 @@ const GoodDetail = ({
   );
 
   return (
-    <div className="space-y-3 border-b border-border bg-amber-50/40 px-3 py-2 text-xs">
+    <div className="space-y-3 border-b border-border bg-amber-950/40 px-3 py-2 text-xs">
       <div className="text-muted-foreground">
         {tierLabels[item.tier]} · {item.stackSize} per cargo slot
         {item.addedIn && item.addedIn !== "unknown" ? ` · added ${item.addedIn}` : ""} · data
@@ -224,7 +224,7 @@ const GoodDetail = ({
           {demand.map((offer) => (
             <div
               key={`d-${offer.traderId}-${offer.price}`}
-              className="flex justify-between gap-2 text-emerald-700"
+              className="flex justify-between gap-2 text-emerald-300"
             >
               <button
                 type="button"

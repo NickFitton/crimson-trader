@@ -84,7 +84,7 @@ export const RoutePanel = ({
             <span>≈ {formatTravelTime(route.distance, speedKmh)}</span>
           </div>
           {exceedsTimeLimit(route.distance, speedKmh, maxMinutes) && (
-            <p className="font-medium text-amber-800">
+            <p className="font-medium text-amber-300">
               This route exceeds your {maxMinutes} min planning limit.
             </p>
           )}
@@ -93,7 +93,7 @@ export const RoutePanel = ({
             mapped roads
           </div>
           {route.water > 0 && (
-            <p className="text-amber-800">
+            <p className="text-amber-300">
               Includes a possible water crossing. Check for a bridge or ford in game.
             </p>
           )}

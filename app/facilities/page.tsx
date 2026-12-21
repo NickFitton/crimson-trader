@@ -7,7 +7,7 @@ export default function FacilitiesPage() {
   return (
     <main className="mx-auto w-full max-w-7xl px-4 py-6 sm:px-8 sm:py-10">
       <h1 className="flex items-center gap-3 text-3xl font-semibold tracking-tight">
-        <IconBuildingStore className="size-10 rounded-xl bg-orange-50 p-2 text-primary" />
+        <IconBuildingStore className="size-10 rounded-xl bg-accent p-2 text-primary" />
         Facilities
       </h1>
       <p className="mt-3 mb-6 text-sm text-muted-foreground">

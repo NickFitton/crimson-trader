@@ -166,14 +166,14 @@ export const PlanPanel = ({
           </p>
         ) : run ? (
           <div className="space-y-2">
-            <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1 border border-border bg-emerald-50 px-3 py-2">
-              <span className="text-lg font-semibold text-emerald-800">
+            <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1 border border-border bg-emerald-950 px-3 py-2">
+              <span className="text-lg font-semibold text-emerald-300">
                 +{formatSilver(run.profit)}
               </span>
               <span className="text-xs text-muted-foreground">
                 {run.stops.length - 1} leg{run.stops.length === 2 ? "" : "s"} ·{" "}
                 {formatDistance(run.distance)} ·{" "}
-                <strong className="text-emerald-900">
+                <strong className="text-emerald-300">
                   ≈ {formatTravelTime(run.distance, speedKmh)}
                 </strong>{" "}
                 ·{" "}
@@ -185,12 +185,12 @@ export const PlanPanel = ({
                 per km
               </span>
               {run.stops.some((stop, i) => i > 0 && getRoute(run.stops[i - 1], stop)?.water) && (
-                <span className="w-full text-[11px] text-amber-800">
+                <span className="w-full text-[11px] text-amber-300">
                   Includes a possible water crossing. Check for a bridge or ford in game.
                 </span>
               )}
               {run.cargo.some((item) => item.estimated) ? (
-                <span className="w-full text-[11px] text-amber-800">
+                <span className="w-full text-[11px] text-amber-300">
                   ~ marks typical game-data prices. Check the live price in game before you buy.
                 </span>
               ) : null}
@@ -228,7 +228,7 @@ export const PlanPanel = ({
                         </div>
                       ))}
                       {sells.map((item) => (
-                        <div key={`sell-${item.good}-${item.buyStep}`} className="text-emerald-700">
+                        <div key={`sell-${item.good}-${item.buyStep}`} className="text-emerald-300">
                           Sell {item.units} {goodName(item.good)} @ {item.estimated ? "~" : ""}
                           {formatSilver(item.sellPrice)} → +{formatSilver(item.profit)}
                         </div>
@@ -278,7 +278,7 @@ export const PlanPanel = ({
               >
                 <div className="flex items-center justify-between gap-2">
                   <span className="font-medium">{goodName(item.good)}</span>
-                  <span className="text-emerald-700 tabular-nums">
+                  <span className="text-emerald-300 tabular-nums">
                     {item.supply.estimated || item.demand.estimated ? "~" : ""}+
                     {formatSilver(item.marginPerUnit)}/unit
                   </span>

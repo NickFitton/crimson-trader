@@ -1,20 +1,9 @@
-import { Geist, Geist_Mono, Outfit } from "next/font/google";
+import "@fontsource-variable/cinzel";
+import "@fontsource-variable/source-sans-3";
 import "./globals.css";
-import { cn } from "@/lib/utils";
+
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { Navigation } from "./Navigation";
-
-const outfit = Outfit({ subsets: ["latin"], variable: "--font-sans" });
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
 
 export default function RootLayout({
   children,
@@ -22,17 +11,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      className={cn(
-        "h-full",
-        "antialiased",
-        geistSans.variable,
-        geistMono.variable,
-        "font-sans",
-        outfit.variable,
-      )}
-    >
+    <html lang="en" className="dark h-full antialiased">
       <body className="min-h-full flex flex-col [--header-height:5.5rem] md:[--header-height:4.5rem]">
         <Navigation />
         <TooltipProvider>{children}</TooltipProvider>
