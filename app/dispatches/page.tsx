@@ -1,19 +1,15 @@
-import Link from "next/link";
-import { IconArrowLeft } from "@tabler/icons-react";
+import { IconFlag } from "@tabler/icons-react";
 import Planner from "./Planner";
 export const metadata = { title: "Dispatches | Crimson Trader" };
 
 export default function DispatchesPage() {
   return (
     <main className="mx-auto min-w-0 w-full max-w-7xl px-4 py-6 sm:px-8 sm:py-10">
-      <Link
-        href="/"
-        className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground"
-      >
-        <IconArrowLeft size={16} /> Crimson Trader
-      </Link>
-      <h1 className="mt-5 text-3xl font-semibold tracking-tight">Dispatches</h1>
-      <p className="mt-1 mb-6 text-sm text-muted-foreground">
+      <h1 className="flex items-center gap-3 text-3xl font-semibold tracking-tight">
+        <IconFlag className="size-10 rounded-xl bg-orange-50 p-2 text-primary" />
+        Dispatches
+      </h1>
+      <p className="mt-3 mb-6 text-sm text-muted-foreground">
         Choose your intended dispatches. We’ll add missions to cover their resource costs.
       </p>
       <Planner />

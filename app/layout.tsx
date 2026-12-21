@@ -2,7 +2,7 @@ import { Geist, Geist_Mono, Outfit } from "next/font/google";
 import "./globals.css";
 import { cn } from "@/lib/utils";
 import { TooltipProvider } from "@/components/ui/tooltip";
-import { SidebarProvider } from "@/components/ui/sidebar";
+import { Navigation } from "./Navigation";
 
 const outfit = Outfit({ subsets: ["latin"], variable: "--font-sans" });
 
@@ -33,10 +33,9 @@ export default function RootLayout({
         outfit.variable,
       )}
     >
-      <body className="min-h-full flex flex-col">
-        <SidebarProvider>
-          <TooltipProvider>{children}</TooltipProvider>
-        </SidebarProvider>
+      <body className="min-h-full flex flex-col [--header-height:5.5rem] md:[--header-height:4.5rem]">
+        <Navigation />
+        <TooltipProvider>{children}</TooltipProvider>
       </body>
     </html>
   );
