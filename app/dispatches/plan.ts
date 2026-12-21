@@ -1,3 +1,4 @@
+import { solve } from "yalps";
 export const resources = ["Weapons", "Stone", "Wood", "Food", "Money"];
 export type Mission = {
   site: string;
@@ -51,7 +52,10 @@ export function plan(intended: Mission[], catalog: Mission[]) {
     money += m.reward[4] - m.cost[4];
   }
   for (const i of [1, 2, 0]) support.push(...Array<Mission>(counts[i]).fill(producers[i]));
-  const route = [...support, ...intended];
+  return forecast([...support, ...intended], (_, index) => index < support.length);
+}
+
+function forecast(route: Mission[], isSupport: (mission: Mission, index: number) => boolean) {
   const stock = reserve(route);
   let hour = 0;
   const gross = zeros(),
@@ -67,7 +71,65 @@ export function plan(intended: Mission[], catalog: Mission[]) {
       net[i] += mission.reward[i];
     });
     points.push({ hour, gross: [...gross], net: [...net] });
-    return { mission, start, end: hour, support: index < support.length };
+    return { mission, start, end: hour, support: isSupport(mission, index) };
   });
-  return { steps, points, hour, stock, support };
+  return { steps, points, hour, stock, support: route.filter(isSupport) };
+}
+
+export function optimize(provision: string, hours: number, catalog: Mission[]) {
+  const index = resources.indexOf(provision);
+  if (index < 0) throw new Error("Unknown provision");
+  const target = (m: Mission) => m.reward[index] > m.cost[index];
+  // Only include producers of inputs the target or its suppliers need.
+  const candidates = new Set(catalog.filter(target));
+  for (const m of candidates) {
+    for (const producer of catalog) {
+      if (m.cost.some((cost, i) => cost && producer.reward[i])) candidates.add(producer);
+    }
+  }
+  const variables = new Map<Mission, Record<string, number>>();
+  for (const m of candidates) {
+    const gain = m.reward[index] - m.cost[index];
+
+    // One extra unit outweighs even the entire time budget.
+    const coefficients: Record<string, number> = {
+      hours: m.hours,
+      score: gain * (hours + 1) - m.hours,
+    };
+    resources.forEach((r, i) => (coefficients[r] = m.reward[i] - m.cost[i]));
+    if (
+      !Array.from(variables.values()).some((other) =>
+        Object.keys(coefficients).every((k) => other[k] === coefficients[k]),
+      )
+    )
+      variables.set(m, coefficients);
+  }
+  const result = solve<Mission, string>(
+    {
+      objective: "score",
+      integers: true,
+      variables,
+      constraints: {
+        hours: { max: hours },
+        ...Object.fromEntries(resources.map((r) => [r, { min: 0 }])),
+      },
+    },
+    { timeout: 250 },
+  );
+  const runs = result.variables.flatMap(([m, n]) => Array<Mission>(Math.round(n)).fill(m));
+  // Fund food producers with guard shifts, then make materials before crafting.
+  const farms = runs.filter((m) => m.reward[3]);
+  const guards = runs.filter((m) => m.reward[4]);
+  const route: Mission[] = [];
+  let money = 0;
+  while (farms.length || guards.length) {
+    const farm = farms.findIndex((m) => m.cost[4] <= money);
+    const m = farm >= 0 ? farms.splice(farm, 1)[0] : (guards.pop() ?? farms.pop()!);
+    route.push(m);
+    money += m.reward[4] - m.cost[4];
+  }
+  for (const i of [1, 2, 0]) route.push(...runs.filter((m) => m.reward[i]));
+  const resultPlan = forecast(route, (m) => !target(m));
+  const gain = resultPlan.points.at(-1)!.net[index];
+  return { ...resultPlan, gain, optimal: result.status === "optimal" };
 }
