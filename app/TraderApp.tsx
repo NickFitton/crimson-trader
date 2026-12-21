@@ -43,7 +43,8 @@ import {
 import {
   asGoodsKey,
   findOpportunities,
-  planBestRun,
+  planRuns,
+  type RunOptions,
   type PlannedRun,
   type PlannerSettings,
   type TradesByTrader,
@@ -149,13 +150,19 @@ function Planner({ ready }: { ready: boolean }) {
     () => [trades, settings, speedKmh] as const,
     [trades, settings, speedKmh],
   );
-  const [result, setResult] = useState<{ request: typeof request; run: PlannedRun | null }>();
-  const run = result?.request === request ? result.run : undefined;
+  const [result, setResult] = useState<{ request: typeof request; run: RunOptions | null }>();
+  const [choice, setChoice] = useState<keyof RunOptions>(settings.objective);
+  const [leg, setLeg] = useState<number | null>(null);
+  const [journey, setJourney] = useState<{ run: PlannedRun; speed: number; done: number[] } | null>(
+    null,
+  );
+  const options = result?.request === request ? result.run : undefined;
+  const run = journey?.run ?? (options && options[choice]);
 
   useEffect(() => {
     if (!ready) return;
     // Keep planning available if a browser policy blocks the worker script.
-    const fallback = () => setResult({ request, run: planBestRun(...request) });
+    const fallback = () => setResult({ request, run: planRuns(...request) });
     let worker: Worker;
     try {
       worker = new Worker(new URL("./lib/planner.worker.ts", import.meta.url));
@@ -167,7 +174,7 @@ function Planner({ ready }: { ready: boolean }) {
       worker.terminate();
       fallback();
     };
-    worker.onmessage = ({ data }: MessageEvent<PlannedRun | null>) => {
+    worker.onmessage = ({ data }: MessageEvent<RunOptions | null>) => {
       setResult({ request, run: data });
       worker.terminate();
     };
@@ -246,6 +253,7 @@ function Planner({ ready }: { ready: boolean }) {
   }, [snapshot, dataIds, search, selectedId, showStalls, routeOverlay]);
 
   const selectTrader = (traderId: string, pan = false) => {
+    setLeg(null);
     if (isWagonMaster(traderId)) {
       updateSettings({ ...settings, startId: traderId });
       setSelectedId(null);
@@ -292,24 +300,87 @@ function Planner({ ready }: { ready: boolean }) {
         .slice(0, 8)
     : [];
 
+  const travelControls = (
+    <div className="grid grid-cols-2 gap-x-3 gap-y-1 border-b px-1 pb-2">
+      <label htmlFor="wagon-speed" className="text-xs font-medium">
+        Average wagon speed
+      </label>
+      <label htmlFor="max-minutes" className="text-xs font-medium">
+        Max travel time
+      </label>
+      <div className="flex items-center gap-2 text-xs">
+        <Input
+          id="wagon-speed"
+          type="number"
+          min={1}
+          step="any"
+          className="min-w-0 tabular-nums"
+          defaultValue={speedKmh}
+          onChange={(e) => {
+            const speed = e.currentTarget.valueAsNumber;
+            if (!e.currentTarget.validity.valid || !Number.isFinite(speed)) return;
+            setSpeedKmh(speed);
+            saveWagonSpeed(speed);
+          }}
+          onBlur={(e) => {
+            e.currentTarget.value = String(speedKmh);
+          }}
+        />
+        km/h
+      </div>
+      <div className="flex items-center gap-2 text-xs">
+        <Input
+          id="max-minutes"
+          type="number"
+          min={0}
+          step={1}
+          placeholder="No limit"
+          value={settings.maxMinutes || ""}
+          onChange={(e) =>
+            updateSettings({
+              ...settings,
+              maxMinutes: Math.max(0, Math.floor(e.currentTarget.valueAsNumber || 0)),
+            })
+          }
+        />
+        min
+      </div>
+      <p className="col-span-2 text-[11px] text-muted-foreground">
+        Real-world driving time from the Wagon Master, excluding stops. Clear for no limit.
+      </p>
+    </div>
+  );
   return (
     <>
       <GoodsDatalist />
       <div className="h-full min-w-0 flex-1 overflow-hidden bg-[#c9ccc4]">
         <MapView
           traders={visibleTraders}
-          selectedId={tab === "plan" || tab === "route" ? settings.startId : selectedId}
+          selectedId={
+            tab === "plan" && journey
+              ? journey.run.stops[0]
+              : tab === "plan" || tab === "route"
+                ? settings.startId
+                : selectedId
+          }
           highlightedIds={highlightedIds}
           dataIds={dataIds}
           showRoadNetwork={showRoads}
           route={routeOverlay}
+          activeLeg={tab === "plan" ? leg : null}
           onSelect={selectTrader}
           ref={map}
         >
           <div className="w-72 max-w-full space-y-2 border border-border rounded-xl bg-card/95 p-2 shadow-md backdrop-blur">
             <div className="flex items-center gap-2 md:hidden">
-              <Button className="w-full rounded-lg" onClick={() => setOpenMobile(true)}>
-                Open route planner
+              <Button
+                className="w-full rounded-lg"
+                onClick={() => {
+                  if (journey) setTab("plan");
+                  setOpenMobile(true);
+                }}
+              >
+                {journey ? "Resume journey" : "Open route planner"}
               </Button>
             </div>
             <div className="relative">
@@ -374,7 +445,10 @@ function Planner({ ready }: { ready: boolean }) {
       >
         <Tabs
           value={tab}
-          onValueChange={(value) => setTab(value as Tab)}
+          onValueChange={(value) => {
+            setLeg(null);
+            setTab(value as Tab);
+          }}
           className="flex h-full min-h-0 flex-col gap-0"
         >
           <SidebarHeader className="gap-2 pb-0">
@@ -389,62 +463,28 @@ function Planner({ ready }: { ready: boolean }) {
               <TabsTrigger value="goods">Goods</TabsTrigger>
               <TabsTrigger value="route">Route</TabsTrigger>
             </TabsList>
-            {(tab === "plan" || tab === "route") && (
-              <div className="grid grid-cols-2 gap-x-3 gap-y-1 border-b px-1 pb-2">
-                <label htmlFor="wagon-speed" className="text-xs font-medium">
-                  Average wagon speed
-                </label>
-                <label htmlFor="max-minutes" className="text-xs font-medium">
-                  Max travel time
-                </label>
-                <div className="flex items-center gap-2 text-xs">
-                  <Input
-                    id="wagon-speed"
-                    type="number"
-                    min={1}
-                    step="any"
-                    className="min-w-0 tabular-nums"
-                    defaultValue={speedKmh}
-                    onChange={(e) => {
-                      const speed = e.currentTarget.valueAsNumber;
-                      if (!e.currentTarget.validity.valid || !Number.isFinite(speed)) return;
-                      setSpeedKmh(speed);
-                      saveWagonSpeed(speed);
-                    }}
-                    onBlur={(e) => {
-                      e.currentTarget.value = String(speedKmh);
-                    }}
-                  />
-                  km/h
-                </div>
-                <div className="flex items-center gap-2 text-xs">
-                  <Input
-                    id="max-minutes"
-                    type="number"
-                    min={0}
-                    step={1}
-                    placeholder="No limit"
-                    value={settings.maxMinutes || ""}
-                    onChange={(e) =>
-                      updateSettings({
-                        ...settings,
-                        maxMinutes: Math.max(0, Math.floor(e.currentTarget.valueAsNumber || 0)),
-                      })
-                    }
-                  />
-                  min
-                </div>
-                <p className="col-span-2 text-[11px] text-muted-foreground">
-                  Real-world driving time from the Wagon Master, excluding stops. Clear for no
-                  limit.
-                </p>
-              </div>
-            )}
+            {tab === "route" && travelControls}
           </SidebarHeader>
           <SidebarContent className="px-3 py-3" key={tab + selectedId}>
             <TabsContent value="plan">
               <PlanPanel
-                speedKmh={speedKmh}
+                speedKmh={journey?.speed ?? speedKmh}
+                travelControls={travelControls}
+                options={options}
+                choice={choice}
+                onChoice={(key) => {
+                  setChoice(key);
+                  setLeg(null);
+                  if (options)
+                    map.current?.fitRoute(
+                      getItineraryRoute(options[key].stops).legs.flatMap((leg) => leg.points),
+                    );
+                }}
+                onLeg={setLeg}
+                done={journey?.done}
+                onJourney={(done) =>
+                  setJourney(done && run ? { run, speed: journey?.speed ?? speedKmh, done } : null)
+                }
                 settings={settings}
                 onSettingsChange={updateSettings}
                 run={run}
