@@ -76,13 +76,10 @@ function forecast(route: Mission[], isSupport: (mission: Mission, index: number)
   return { steps, points, hour, stock, support: route.filter(isSupport) };
 }
 
-export function output(m: Mission) {
-  const match = /^(.+) x(\d+)$/.exec(m.bonus);
-  return match ? { good: match[1], units: Number(match[2]) } : null;
-}
-
-export function optimize(good: string, hours: number, catalog: Mission[]) {
-  const target = (m: Mission) => output(m)?.good === good;
+export function optimize(provision: string, hours: number, catalog: Mission[]) {
+  const index = resources.indexOf(provision);
+  if (index < 0) throw new Error("Unknown provision");
+  const target = (m: Mission) => m.reward[index] > m.cost[index];
   // Only include producers of inputs the target or its suppliers need.
   const candidates = new Set(catalog.filter(target));
   for (const m of candidates) {
@@ -92,13 +89,12 @@ export function optimize(good: string, hours: number, catalog: Mission[]) {
   }
   const variables = new Map<Mission, Record<string, number>>();
   for (const m of candidates) {
-    const item = output(m);
-    const units = item?.good === good ? item.units : 0;
+    const gain = m.reward[index] - m.cost[index];
 
     // One extra unit outweighs even the entire time budget.
     const coefficients: Record<string, number> = {
       hours: m.hours,
-      score: units * (hours + 1) - m.hours,
+      score: gain * (hours + 1) - m.hours,
     };
     resources.forEach((r, i) => (coefficients[r] = m.reward[i] - m.cost[i]));
     if (
@@ -121,7 +117,6 @@ export function optimize(good: string, hours: number, catalog: Mission[]) {
     { timeout: 250 },
   );
   const runs = result.variables.flatMap(([m, n]) => Array<Mission>(Math.round(n)).fill(m));
-  const units = runs.reduce((sum, m) => sum + (target(m) ? output(m)!.units : 0), 0);
   // Fund food producers with guard shifts, then make materials before crafting.
   const farms = runs.filter((m) => m.reward[3]);
   const guards = runs.filter((m) => m.reward[4]);
@@ -134,6 +129,7 @@ export function optimize(good: string, hours: number, catalog: Mission[]) {
     money += m.reward[4] - m.cost[4];
   }
   for (const i of [1, 2, 0]) route.push(...runs.filter((m) => m.reward[i]));
-  route.push(...runs.filter((m) => !m.reward.some(Boolean)));
-  return { ...forecast(route, (m) => !target(m)), units, optimal: result.status === "optimal" };
+  const resultPlan = forecast(route, (m) => !target(m));
+  const gain = resultPlan.points.at(-1)!.net[index];
+  return { ...resultPlan, gain, optimal: result.status === "optimal" };
 }

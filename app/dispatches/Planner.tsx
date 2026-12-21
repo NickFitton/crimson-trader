@@ -13,26 +13,8 @@ import {
 } from "recharts";
 import { Input } from "@/components/ui/input";
 import missions from "./missions.json";
-import { optimize, output, plan, resources, type Mission } from "./plan";
+import { optimize, plan, resources, type Mission } from "./plan";
 
-const tradeGoods = [
-  "Ceremonial Armor",
-  "Ceremonial Sword",
-  "Fragrant Fruit Wine",
-  "Gun",
-  "Honey",
-  "Pelt",
-  "Silk",
-  "Wine",
-];
-const otherGoods = [
-  ...new Set(
-    missions.flatMap((m) => {
-      const item = output(m);
-      return item && !tradeGoods.includes(item.good) ? [item.good] : [];
-    }),
-  ),
-].sort();
 const budgets = [24, 72, 168, 336, 720];
 const colors = ["#c2410c", "#7251be", "#087b80", "#568118", "#b27808"];
 const number = (value: number) => value.toLocaleString("en-US");
@@ -51,11 +33,11 @@ export default function Planner() {
   const [hidden, setHidden] = useState<number[]>([]);
   const [limit, setLimit] = useState(0);
   const [automatic, setAutomatic] = useState(false);
-  const [good, setGood] = useState("Silk");
+  const [provision, setProvision] = useState("Food");
   const [budget, setBudget] = useState(168);
   const optimized = useMemo(
-    () => (automatic ? optimize(good, budget, missions) : null),
-    [automatic, good, budget],
+    () => (automatic ? optimize(provision, budget, missions) : null),
+    [automatic, provision, budget],
   );
   const manual = useMemo(() => plan(selected, missions), [selected]);
   const { steps, points, stock, support, hour } = optimized ?? manual;
@@ -81,7 +63,7 @@ export default function Planner() {
   return (
     <>
       <div className="mb-4 inline-flex rounded-xl bg-muted p-1 text-sm font-medium">
-        {["Choose missions", "Optimize a good"].map((title, i) => (
+        {["Choose missions", "Optimize provisions"].map((title, i) => (
           <button
             key={title}
             aria-pressed={automatic === Boolean(i)}
@@ -102,25 +84,18 @@ export default function Planner() {
             <div className="p-5 space-y-4">
               <h2 className="font-semibold">Production goal</h2>
               <label className="block text-sm font-medium">
-                Trade good
+                Provision
                 <select
                   className={selectStyle + " mt-1.5 w-full"}
-                  value={good}
+                  value={provision}
                   onChange={(e) => {
-                    setGood(e.target.value);
+                    setProvision(e.target.value);
                     setLimit(0);
                   }}
                 >
-                  <optgroup label="Trade goods">
-                    {tradeGoods.map((g) => (
-                      <option key={g}>{g}</option>
-                    ))}
-                  </optgroup>
-                  <optgroup label="Other dispatch items">
-                    {otherGoods.map((g) => (
-                      <option key={g}>{g}</option>
-                    ))}
-                  </optgroup>
+                  {resources.map((r) => (
+                    <option key={r}>{r}</option>
+                  ))}
                 </select>
               </label>
               <label className="block text-sm font-medium">
@@ -141,7 +116,7 @@ export default function Planner() {
                 </select>
               </label>
               <p className="text-sm text-muted-foreground">
-                Maximize output, then finish as early as possible. Each resource must end at or
+                Maximize net gain, then finish as early as possible. Each resource must end at or
                 above its starting stock.
               </p>
               {steps.length > 0 && (
@@ -273,7 +248,7 @@ export default function Planner() {
               <>
                 {optimized ? (
                   <p className="my-2 text-2xl font-semibold text-orange-800">
-                    {number(optimized.units)} {good}{" "}
+                    +{number(optimized.gain)} {provision}{" "}
                     <span className="text-sm font-normal text-muted-foreground">
                       in {hour} of {budget}h
                     </span>

@@ -10,7 +10,8 @@ export default function DispatchesPage() {
         Dispatches
       </h1>
       <p className="mt-3 mb-6 text-sm text-muted-foreground">
-        Choose missions or maximize production of a good. Support runs cover your resource costs.
+        Choose missions or maximize your net gain in one provision. Support runs cover your resource
+        costs.
       </p>
       <Planner />
       <p className="mt-5 text-xs text-muted-foreground">

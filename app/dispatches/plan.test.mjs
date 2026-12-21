@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import missions from "./missions.json" with { type: "json" };
-import { optimize, output, plan, resources } from "./plan.ts";
+import { optimize, plan, resources } from "./plan.ts";
 
 test("every mission and the combined plan can be funded from the quoted starting stock", () => {
   for (const selected of [...missions.map((m) => [m]), missions]) {
@@ -41,36 +41,36 @@ test("a guard shift pays out on completion and spends food at departure", () => 
   assert.deepEqual(points[1].gross, [0, 0, 0, 0, 5100]);
 });
 
-test("maximizes output and breaks ties by shortest funded route", () => {
-  const silk = optimize("Silk", 168, missions);
-  assert.equal(silk.optimal, true);
-  assert.equal(silk.units, 210);
-  assert.equal(silk.hour, 165);
-  assert.equal(optimize("Silk", 24, missions).steps.length, 0);
-  assert.equal(optimize("Wine", 168, missions).units, 75);
+test("maximizes net provisions after paying support costs, then minimizes time", () => {
+  const food = optimize("Food", 168, missions);
+  assert.equal(food.optimal, true);
+  assert.equal(food.gain, 29760);
+  assert.equal(food.hour, 166);
+  assert.ok(food.points.at(-1).gross[3] > food.gain);
+  assert.equal(optimize("Money", 72, missions).gain, 15500);
 });
 
-test("all quantified goods can be repeated without drawing down stock", () => {
-  const goods = new Set(missions.map((m) => output(m)?.good).filter(Boolean));
-  for (const good of goods) {
-    const { steps, hour, stock, units } = optimize(good, 168, missions);
-    assert.ok(hour <= 168 && units > 0, good);
-    let produced = 0;
-    const balance = stock.slice();
-    for (const { mission, support } of steps) {
-      const item = output(mission);
-      assert.equal(support, item?.good !== good);
-      if (!support) produced += item.units;
-      resources.forEach((r, i) => {
-        balance[i] -= mission.cost[i];
-        assert.ok(balance[i] >= 0, good + " needs more " + r);
-        balance[i] += mission.reward[i];
-      });
+test("every provision plan stays funded and restores its starting stock", () => {
+  for (const [target, provision] of resources.entries()) {
+    for (const budget of [24, 72, 168, 336, 720]) {
+      const { steps, hour, stock, gain } = optimize(provision, budget, missions);
+      assert.ok(hour <= budget);
+      if (budget === 24) assert.equal(steps.length, 0);
+      else assert.ok(gain > 0, provision);
+      const balance = stock.slice();
+      for (const { mission, support } of steps) {
+        assert.equal(support, mission.reward[target] === 0);
+        resources.forEach((r, i) => {
+          balance[i] -= mission.cost[i];
+          assert.ok(balance[i] >= 0, provision + " needs more " + r);
+          balance[i] += mission.reward[i];
+        });
+      }
+      assert.equal(gain, balance[target] - stock[target]);
+      assert.ok(
+        balance.every((v, i) => v >= stock[i]),
+        provision,
+      );
     }
-    assert.equal(units, produced);
-    assert.ok(
-      balance.every((v, i) => v >= stock[i]),
-      good,
-    );
   }
 });
