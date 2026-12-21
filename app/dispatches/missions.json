@@ -1,0 +1,1602 @@
+[
+  {
+    "site": "Abyss Debris",
+    "name": "Fallen Abyss Exploration",
+    "cost": [11000, 17000, 17000, 24000, 30000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 10,
+    "hours": 96,
+    "bonus": "Abyss Gear",
+    "skill": "Exploration"
+  },
+  {
+    "site": "Aeronautical Research Base",
+    "name": "A.T.A.G. Thrusterpack Mk II",
+    "cost": [7500, 0, 0, 2500, 30000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 4,
+    "bonus": "A.T.A.G. Thrusterpack Mk II",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Aeronautical Research Base",
+    "name": "A.T.A.G. Thrusterpack Mk III",
+    "cost": [14000, 0, 0, 7500, 90000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 8,
+    "bonus": "A.T.A.G. Thrusterpack Mk III",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Aeronautical Research Base",
+    "name": "Shotgun Shield Production",
+    "cost": [2500, 0, 0, 2500, 10000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 4,
+    "bonus": "Shotgun Shield",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Aeronautical Research Base",
+    "name": "Small Battery Production",
+    "cost": [300, 0, 0, 1000, 1500],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 3,
+    "hours": 18,
+    "bonus": "Small Battery x60",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Arboria Craftshop",
+    "name": "Pororin Fishing Rod Production",
+    "cost": [3000, 0, 0, 2500, 7000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 4,
+    "bonus": "Pororin Fishing Rod",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Arboria Craftshop",
+    "name": "Silk Crafting",
+    "cost": [0, 0, 110, 240, 0],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 5,
+    "hours": 8,
+    "bonus": "Silk x15",
+    "skill": "Weaving"
+  },
+  {
+    "site": "Arboria Craftshop",
+    "name": "Spider Web Collecting",
+    "cost": [0, 0, 0, 0, 450],
+    "reward": [0, 0, 0, 300, 0],
+    "crew": 2,
+    "hours": 18,
+    "bonus": "Spider Web x30",
+    "skill": "Handler"
+  },
+  {
+    "site": "Arcosa",
+    "name": "Village Defense",
+    "cost": [0, 0, 0, 550, 0],
+    "reward": [0, 0, 0, 0, 1120],
+    "crew": 8,
+    "hours": 20,
+    "bonus": "",
+    "skill": "Escort"
+  },
+  {
+    "site": "Ashclaw Keep",
+    "name": "Flame Spear Production",
+    "cost": [1500, 0, 0, 2500, 10000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 4,
+    "bonus": "Flame Spear",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Azerian Manor",
+    "name": "Estate Security",
+    "cost": [0, 0, 0, 240, 0],
+    "reward": [0, 0, 0, 0, 5500],
+    "crew": 5,
+    "hours": 20,
+    "bonus": "",
+    "skill": "Escort"
+  },
+  {
+    "site": "Beighen",
+    "name": "Small-Scale Logging",
+    "cost": [0, 0, 0, 225, 2300],
+    "reward": [0, 0, 2400, 0, 0],
+    "crew": 5,
+    "hours": 18,
+    "bonus": "",
+    "skill": "Logger"
+  },
+  {
+    "site": "Beighen Weavery",
+    "name": "Flower Basket Crafting",
+    "cost": [0, 0, 0, 0, 300],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 3,
+    "hours": 12,
+    "bonus": "Flower Basket x?",
+    "skill": "Crafting"
+  },
+  {
+    "site": "Bloomwood Ranch",
+    "name": "Cow Milking",
+    "cost": [0, 0, 0, 0, 1200],
+    "reward": [0, 0, 0, 1200, 0],
+    "crew": 2,
+    "hours": 17,
+    "bonus": "Milk x5",
+    "skill": "Handler"
+  },
+  {
+    "site": "Bloomwood Ranch",
+    "name": "Ranching",
+    "cost": [0, 0, 0, 0, 900],
+    "reward": [0, 0, 0, 1100, 0],
+    "crew": 2,
+    "hours": 18,
+    "bonus": "",
+    "skill": "Handler"
+  },
+  {
+    "site": "Bluebell Farm",
+    "name": "Grape Harvesting",
+    "cost": [0, 0, 0, 0, 3400],
+    "reward": [0, 0, 0, 3400, 0],
+    "crew": 5,
+    "hours": 18,
+    "bonus": "Grape x16",
+    "skill": "Farmer"
+  },
+  {
+    "site": "Bluemont Cask House",
+    "name": "Wine Production",
+    "cost": [0, 0, 0, 0, 1100],
+    "reward": [0, 0, 0, 1100, 0],
+    "crew": 2,
+    "hours": 17,
+    "bonus": "Wine x5",
+    "skill": "Wine"
+  },
+  {
+    "site": "Bounty's Net",
+    "name": "Saltwater Fishing",
+    "cost": [0, 0, 0, 0, 300],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 8,
+    "bonus": "Fish x?",
+    "skill": "Fisherman"
+  },
+  {
+    "site": "Burnhand Quarry",
+    "name": "Small-Scale Mining",
+    "cost": [0, 0, 0, 270, 2500],
+    "reward": [0, 3000, 0, 0, 0],
+    "crew": 5,
+    "hours": 22,
+    "bonus": "",
+    "skill": "Miner"
+  },
+  {
+    "site": "Cacao Farm",
+    "name": "Cacao Harvesting",
+    "cost": [0, 0, 0, 0, 7100],
+    "reward": [0, 0, 0, 7100, 0],
+    "crew": 8,
+    "hours": 20,
+    "bonus": "Cacao x30",
+    "skill": "Farmer"
+  },
+  {
+    "site": "Calphade Farmhouse",
+    "name": "Parsley Harvesting",
+    "cost": [0, 0, 0, 0, 3400],
+    "reward": [0, 0, 0, 3400, 0],
+    "crew": 5,
+    "hours": 17,
+    "bonus": "Parsley x18",
+    "skill": "Farmer"
+  },
+  {
+    "site": "Calphade Farmhouse",
+    "name": "Wheat Harvesting",
+    "cost": [0, 0, 0, 0, 3200],
+    "reward": [0, 0, 0, 3200, 0],
+    "crew": 5,
+    "hours": 18,
+    "bonus": "Wheat x18",
+    "skill": "Farmer"
+  },
+  {
+    "site": "Calphade Gunpowder Mill",
+    "name": "Bullet Production",
+    "cost": [250, 0, 0, 250, 250],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 14,
+    "bonus": "Bullet x30",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Calphade Gunpowder Mill",
+    "name": "Small Cannonball Production",
+    "cost": [250, 0, 0, 250, 250],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 14,
+    "bonus": "Small Cannonball x20",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Calphade Logging Camp",
+    "name": "Logging Camp",
+    "cost": [0, 0, 0, 200, 2000],
+    "reward": [0, 0, 2100, 0, 0],
+    "crew": 5,
+    "hours": 16,
+    "bonus": "",
+    "skill": "Logger"
+  },
+  {
+    "site": "Calphade Siege Armory",
+    "name": "Arrow Production",
+    "cost": [150, 0, 0, 150, 150],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 12,
+    "bonus": "Arrow x30",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Canalside Farm",
+    "name": "Pea Harvesting",
+    "cost": [0, 0, 0, 0, 3100],
+    "reward": [0, 0, 0, 3100, 0],
+    "crew": 5,
+    "hours": 17,
+    "bonus": "Peas x14",
+    "skill": "Farmer"
+  },
+  {
+    "site": "Capra Pasture",
+    "name": "Cabbage Harvesting",
+    "cost": [0, 0, 0, 0, 1000],
+    "reward": [0, 0, 0, 1000, 0],
+    "crew": 2,
+    "hours": 16,
+    "bonus": "Cabbage x6",
+    "skill": "Farmer"
+  },
+  {
+    "site": "Cattleford Ranch",
+    "name": "Cow Milking",
+    "cost": [0, 0, 0, 0, 3700],
+    "reward": [0, 0, 0, 3700, 0],
+    "crew": 5,
+    "hours": 18,
+    "bonus": "Milk x16",
+    "skill": "Handler"
+  },
+  {
+    "site": "Cornfield Farmhouse",
+    "name": "Elderberry Harvesting",
+    "cost": [0, 0, 0, 0, 6700],
+    "reward": [0, 0, 0, 6700, 0],
+    "crew": 8,
+    "hours": 18,
+    "bonus": "Elderberry x48",
+    "skill": "Farmer"
+  },
+  {
+    "site": "Cowbell Ranch",
+    "name": "Fleece Gathering",
+    "cost": [0, 0, 0, 0, 450],
+    "reward": [0, 0, 0, 300, 0],
+    "crew": 2,
+    "hours": 18,
+    "bonus": "Fleece x15",
+    "skill": "Handler"
+  },
+  {
+    "site": "Crescent Lake",
+    "name": "Freshwater Fishing",
+    "cost": [0, 0, 0, 0, 450],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 13,
+    "bonus": "Fish x?",
+    "skill": "Fisherman"
+  },
+  {
+    "site": "Demeniss Armory",
+    "name": "Explosive Arrow Mass Production",
+    "cost": [1100, 0, 0, 1200, 1400],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 18,
+    "bonus": "Explosive Arrow x10",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Demeniss Armory",
+    "name": "Explosive Arrow Production",
+    "cost": [680, 0, 0, 700, 640],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 12,
+    "bonus": "Explosive Arrow x3",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Demeniss Armory",
+    "name": "Trade Goods: Ceremonial Sword",
+    "cost": [0, 0, 120, 240, 0],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 5,
+    "hours": 8,
+    "bonus": "Ceremonial Sword x15",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Dewhaven Logging Camp",
+    "name": "Large-Scale Logging",
+    "cost": [0, 0, 0, 520, 5200],
+    "reward": [0, 0, 5300, 0, 0],
+    "crew": 8,
+    "hours": 22,
+    "bonus": "",
+    "skill": "Logger"
+  },
+  {
+    "site": "Elderglen Plantation",
+    "name": "Elderberry Harvesting",
+    "cost": [0, 0, 0, 0, 6700],
+    "reward": [0, 0, 0, 6700, 0],
+    "crew": 8,
+    "hours": 18,
+    "bonus": "Elderberry x48",
+    "skill": "Farmer"
+  },
+  {
+    "site": "Emberwind Workshop",
+    "name": "Cloudcart",
+    "cost": [0, 75, 75, 150, 2500],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 5,
+    "hours": 8,
+    "bonus": "Cloudcart",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Emberwind Workshop",
+    "name": "Cloudcruiser",
+    "cost": [0, 90, 90, 180, 3000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 6,
+    "hours": 4,
+    "bonus": "Cloudcruiser",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Emberwind Workshop",
+    "name": "Skystreaker",
+    "cost": [0, 105, 105, 210, 3500],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 7,
+    "hours": 36,
+    "bonus": "???Skystreaker???",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Estuary Dock",
+    "name": "Freshwater Fishing",
+    "cost": [0, 0, 0, 0, 600],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 21,
+    "bonus": "Fish x?",
+    "skill": "Fisherman"
+  },
+  {
+    "site": "Fisher's Haven",
+    "name": "Saltwater Fishing",
+    "cost": [0, 0, 0, 0, 300],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 10,
+    "bonus": "Fish x?",
+    "skill": "Fisherman"
+  },
+  {
+    "site": "Florindale",
+    "name": "Magic Scythe Production",
+    "cost": [2500, 0, 0, 2500, 10000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 4,
+    "bonus": "Magic Scythe",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Florindale",
+    "name": "Slim Water Bottle Crafting",
+    "cost": [0, 0, 0, 0, 300],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 3,
+    "hours": 12,
+    "bonus": "Slim Water Bottle x?",
+    "skill": "Crafting"
+  },
+  {
+    "site": "Fort Manub",
+    "name": "Large-Scale Mining",
+    "cost": [0, 0, 0, 450, 4500],
+    "reward": [0, 4600, 0, 0, 0],
+    "crew": 8,
+    "hours": 18,
+    "bonus": "",
+    "skill": "Miner"
+  },
+  {
+    "site": "Fort Perwin",
+    "name": "Poison Arrow Production",
+    "cost": [490, 0, 0, 470, 530],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 16,
+    "bonus": "Poison Arrow x20",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Fort Windridge",
+    "name": "Air Blaster Production",
+    "cost": [2500, 0, 0, 2500, 10000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 4,
+    "bonus": "Air Blaster",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Fullharvest Farm",
+    "name": "Large-Scale Farming",
+    "cost": [0, 0, 0, 0, 4500],
+    "reward": [0, 0, 0, 6800, 0],
+    "crew": 8,
+    "hours": 20,
+    "bonus": "",
+    "skill": "Farmer"
+  },
+  {
+    "site": "Fullharvest Farm",
+    "name": "Lavender Gathering",
+    "cost": [0, 0, 0, 0, 6900],
+    "reward": [0, 0, 0, 6900, 0],
+    "crew": 8,
+    "hours": 19,
+    "bonus": "Lavender x42",
+    "skill": "Farmer"
+  },
+  {
+    "site": "Furlington Farm",
+    "name": "Small-Scale Farming",
+    "cost": [0, 0, 0, 0, 2200],
+    "reward": [0, 0, 0, 3400, 0],
+    "crew": 5,
+    "hours": 18,
+    "bonus": "",
+    "skill": "Farmer"
+  },
+  {
+    "site": "Furlington Farm",
+    "name": "Tomato Harvesting",
+    "cost": [0, 0, 0, 0, 3400],
+    "reward": [0, 0, 0, 3400, 0],
+    "crew": 5,
+    "hours": 17,
+    "bonus": "Tomato x18",
+    "skill": "Farmer"
+  },
+  {
+    "site": "Gearmelt Trading Post",
+    "name": "Trade Goods: Wine Production",
+    "cost": [0, 0, 0, 330, 0],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 5,
+    "hours": 8,
+    "bonus": "Fragrant Fruit Wine x15",
+    "skill": "Wine"
+  },
+  {
+    "site": "Glenbright Farm",
+    "name": "Apple Harvesting",
+    "cost": [0, 0, 0, 0, 900],
+    "reward": [0, 0, 0, 900, 0],
+    "crew": 2,
+    "hours": 16,
+    "bonus": "Apple x8",
+    "skill": "Farmer"
+  },
+  {
+    "site": "Glenbright Farm",
+    "name": "Simple Farming",
+    "cost": [0, 0, 0, 0, 900],
+    "reward": [0, 0, 0, 1100, 0],
+    "crew": 2,
+    "hours": 16,
+    "bonus": "",
+    "skill": "Farmer"
+  },
+  {
+    "site": "Gorthak Ironworks",
+    "name": "A.T.A.G. Cannon",
+    "cost": [7500, 0, 0, 2500, 30000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 4,
+    "bonus": "A.T.A.G. Cannon",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Gorthak Ironworks",
+    "name": "A.T.A.G. Laser",
+    "cost": [7500, 0, 0, 2500, 30000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 4,
+    "bonus": "A.T.A.G. Laser",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Gorthak Ironworks",
+    "name": "Electromagnetic Flamespitter Production",
+    "cost": [2500, 0, 0, 2500, 10000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 4,
+    "bonus": "Electromagnetic Flamespitter",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Gorthak Ironworks",
+    "name": "Flame Spear Production",
+    "cost": [1500, 0, 0, 2500, 10000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 4,
+    "bonus": "Flame Spear",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Gorthak Logging Camp",
+    "name": "Large-Scale Logging",
+    "cost": [0, 0, 0, 450, 4500],
+    "reward": [0, 0, 4700, 0, 0],
+    "crew": 8,
+    "hours": 18,
+    "bonus": "",
+    "skill": "Logger"
+  },
+  {
+    "site": "Gorthak Logging Camp",
+    "name": "Machines Production",
+    "cost": [300, 0, 0, 1000, 1500],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 3,
+    "hours": 18,
+    "bonus": "Clockwork Insect x30",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Greenfield Farm",
+    "name": "Small-Scale Farming",
+    "cost": [0, 0, 0, 0, 2400],
+    "reward": [0, 0, 0, 3400, 0],
+    "crew": 5,
+    "hours": 21,
+    "bonus": "",
+    "skill": "Farmer"
+  },
+  {
+    "site": "Greenfield Farm",
+    "name": "Turnip Harvesting",
+    "cost": [0, 0, 0, 0, 3200],
+    "reward": [0, 0, 0, 3200, 0],
+    "crew": 5,
+    "hours": 20,
+    "bonus": "Turnip x15",
+    "skill": "Farmer"
+  },
+  {
+    "site": "Greenpond Farm",
+    "name": "Wheat Harvesting",
+    "cost": [0, 0, 0, 0, 3200],
+    "reward": [0, 0, 0, 3200, 0],
+    "crew": 5,
+    "hours": 17,
+    "bonus": "Wheat x18",
+    "skill": "Farmer"
+  },
+  {
+    "site": "Halbert Harpoonery",
+    "name": "White Mountains Logging",
+    "cost": [0, 0, 0, 360, 3600],
+    "reward": [0, 0, 3800, 0, 0],
+    "crew": 8,
+    "hours": 15,
+    "bonus": "",
+    "skill": "Logger"
+  },
+  {
+    "site": "Hayroof Farm",
+    "name": "Apple Harvesting",
+    "cost": [0, 0, 0, 0, 3100],
+    "reward": [0, 0, 0, 3100, 0],
+    "crew": 5,
+    "hours": 17,
+    "bonus": "Apple x20",
+    "skill": "Farmer"
+  },
+  {
+    "site": "Hayroof Farm",
+    "name": "Hasty Farming",
+    "cost": [0, 0, 0, 0, 1200],
+    "reward": [0, 0, 0, 1700, 0],
+    "crew": 5,
+    "hours": 12,
+    "bonus": "",
+    "skill": "Farmer"
+  },
+  {
+    "site": "Hayscent Farm",
+    "name": "Tomato Harvesting",
+    "cost": [0, 0, 0, 0, 3400],
+    "reward": [0, 0, 0, 3400, 0],
+    "crew": 5,
+    "hours": 17,
+    "bonus": "Tomato x18",
+    "skill": "Farmer"
+  },
+  {
+    "site": "Helmara",
+    "name": "Gale Shield Production",
+    "cost": [1500, 0, 0, 2500, 10000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 4,
+    "bonus": "Gale Shield",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Helmara",
+    "name": "Propeller Spear Production",
+    "cost": [1500, 0, 0, 2500, 10000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 4,
+    "bonus": "Propeller Spear",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Hillside Manor",
+    "name": "Estate Security",
+    "cost": [0, 0, 0, 100, 0],
+    "reward": [0, 0, 0, 0, 1800],
+    "crew": 2,
+    "hours": 17,
+    "bonus": "",
+    "skill": "Escort"
+  },
+  {
+    "site": "Honeywood Apiary",
+    "name": "Honey Gathering",
+    "cost": [0, 0, 0, 0, 3300],
+    "reward": [0, 0, 0, 3300, 0],
+    "crew": 5,
+    "hours": 18,
+    "bonus": "Honey x17",
+    "skill": "Handler"
+  },
+  {
+    "site": "Horseshoe Lake Perch",
+    "name": "Freshwater Fishing",
+    "cost": [0, 0, 0, 0, 450],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 14,
+    "bonus": "Fish x?",
+    "skill": "Fisherman"
+  },
+  {
+    "site": "Ironwood Farm",
+    "name": "Beet Harvesting",
+    "cost": [0, 0, 0, 0, 3400],
+    "reward": [0, 0, 0, 3400, 0],
+    "crew": 5,
+    "hours": 20,
+    "bonus": "Beet x15",
+    "skill": "Farmer"
+  },
+  {
+    "site": "Karin Quarry",
+    "name": "Mining Drill Production",
+    "cost": [2500, 0, 0, 2500, 10000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 4,
+    "bonus": "Mining Knuckledrill",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Karin Quarry",
+    "name": "Simple Mining",
+    "cost": [0, 0, 0, 80, 850],
+    "reward": [0, 780, 0, 0, 0],
+    "crew": 2,
+    "hours": 16,
+    "bonus": "",
+    "skill": "Miner"
+  },
+  {
+    "site": "Kilnden Workshop",
+    "name": "Kuku Pot Production",
+    "cost": [15, 75, 105, 60, 2500],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 5,
+    "hours": 18,
+    "bonus": "Kuku Pot",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Kinden Workshop",
+    "name": "Kuku Pot Production",
+    "cost": [15, 105, 75, 60, 2500],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 5,
+    "hours": 18,
+    "bonus": "Kuku Pot",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Lacus Farm",
+    "name": "Barley Harvesting",
+    "cost": [0, 0, 0, 0, 3400],
+    "reward": [0, 0, 0, 3400, 0],
+    "crew": 5,
+    "hours": 18,
+    "bonus": "Barley x16",
+    "skill": "Farmer"
+  },
+  {
+    "site": "Lake Mistwood",
+    "name": "Freshwater Fishing",
+    "cost": [0, 0, 0, 0, 600],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 20,
+    "bonus": "Fish x?",
+    "skill": "Fisherman"
+  },
+  {
+    "site": "Longleaf",
+    "name": "Sleep Arrow Production",
+    "cost": [520, 0, 0, 510, 480],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 16,
+    "bonus": "Sleep Arrow x20",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Marni's Masterium",
+    "name": "A.T.A.G. Plating Mk II",
+    "cost": [7500, 0, 0, 2500, 30000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 4,
+    "bonus": "A.T.A.G. Plating Mk II",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Marni's Masterium",
+    "name": "A.T.A.G. Plating Mk III",
+    "cost": [14000, 0, 0, 7500, 90000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 4,
+    "bonus": "A.T.A.G. Plating Mk III",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Marni's Masterium",
+    "name": "Cogwheel Production",
+    "cost": [300, 0, 0, 1000, 1500],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 3,
+    "hours": 18,
+    "bonus": "Cogwheel x60",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Marni's Masterium",
+    "name": "Electrical Component Production",
+    "cost": [1000, 0, 0, 1500, 5000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 3,
+    "hours": 18,
+    "bonus": "Electrical Component",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Marni's Masterium",
+    "name": "Emergency Power Device Production",
+    "cost": [3100, 4900, 4900, 6800, 8600],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 8,
+    "hours": 24,
+    "bonus": "A.T.A.G. Emergency Power Device",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Marni's Masterium",
+    "name": "Laser Cannon Spear Production",
+    "cost": [2500, 0, 0, 2500, 10000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 4,
+    "bonus": "Laser Cannon Spear",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Marni's Steel Armory",
+    "name": "A.T.A.G. Boots Mk II",
+    "cost": [7500, 0, 0, 2500, 30000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 4,
+    "bonus": "A.T.A.G. Boots Mk II",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Marni's Steel Armory",
+    "name": "A.T.A.G. Boots Mk III",
+    "cost": [14000, 0, 0, 7500, 90000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 4,
+    "bonus": "A.T.A.G. Boots Mk III",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Marni's Steel Armory",
+    "name": "Craft Mecha Worker",
+    "cost": [5000, 1000, 0, 2000, 10000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 4,
+    "bonus": "???Cat Plate Helmet???",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Marni's Steel Armory",
+    "name": "Disruptor Spear Production",
+    "cost": [1500, 0, 0, 2500, 10000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 4,
+    "bonus": "Disruptor Spear",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Marni's Steel Armory",
+    "name": "Produce Electromagnetic Frostspitter",
+    "cost": [2500, 0, 0, 2500, 10000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 4,
+    "bonus": "Electromagnetic Frostspitter",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Meadowlark Ranch",
+    "name": "Bird Meat Butchering",
+    "cost": [0, 0, 0, 0, 3600],
+    "reward": [0, 0, 0, 3600, 0],
+    "crew": 5,
+    "hours": 18,
+    "bonus": "Lean Bird Meat x18",
+    "skill": "Handler"
+  },
+  {
+    "site": "Meadowlark Ranch",
+    "name": "Cow Milking",
+    "cost": [0, 0, 0, 0, 3700],
+    "reward": [0, 0, 0, 3700, 0],
+    "crew": 5,
+    "hours": 18,
+    "bonus": "Milk x16",
+    "skill": "Handler"
+  },
+  {
+    "site": "Muckroot Ranch",
+    "name": "Egg Harvesting",
+    "cost": [0, 0, 0, 0, 1300],
+    "reward": [0, 0, 0, 1300, 0],
+    "crew": 2,
+    "hours": 18,
+    "bonus": "Egg x7",
+    "skill": "Handler"
+  },
+  {
+    "site": "Nas River Fishing Dock",
+    "name": "Freshwater Fishing",
+    "cost": [0, 0, 0, 0, 600],
+    "reward": [0, 0, 0, 1300, 0],
+    "crew": 2,
+    "hours": 16,
+    "bonus": "Fish x?",
+    "skill": "Fisherman"
+  },
+  {
+    "site": "Nas River Shrine",
+    "name": "Ritual",
+    "cost": [0, 0, 0, 20, 0],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 3,
+    "hours": 18,
+    "bonus": "100 exp",
+    "skill": "Ritual"
+  },
+  {
+    "site": "North Harnand Fishing Dock",
+    "name": "Freshwater Fishing",
+    "cost": [0, 0, 0, 0, 450],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 12,
+    "bonus": "Fish x?",
+    "skill": "Fisherman"
+  },
+  {
+    "site": "Oakenshield Manor",
+    "name": "Estate Security",
+    "cost": [0, 0, 0, 120, 0],
+    "reward": [0, 0, 0, 0, 1900],
+    "crew": 2,
+    "hours": 18,
+    "bonus": "",
+    "skill": "Escort"
+  },
+  {
+    "site": "Odeck Pier",
+    "name": "Saltwater Fishing",
+    "cost": [0, 0, 0, 0, 450],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 13,
+    "bonus": "Fish x?",
+    "skill": "Fisherman"
+  },
+  {
+    "site": "Pecus Ranch",
+    "name": "Cow Milking",
+    "cost": [0, 0, 0, 0, 3700],
+    "reward": [0, 0, 0, 3700, 0],
+    "crew": 5,
+    "hours": 18,
+    "bonus": "Milk x16",
+    "skill": "Handler"
+  },
+  {
+    "site": "Pecus Ranch",
+    "name": "Egg Harvesting",
+    "cost": [0, 0, 0, 0, 3700],
+    "reward": [0, 0, 0, 3700, 0],
+    "crew": 5,
+    "hours": 19,
+    "bonus": "Egg x20",
+    "skill": "Handler"
+  },
+  {
+    "site": "Perwin Quarry",
+    "name": "Small-Scale Mining",
+    "cost": [0, 0, 0, 225, 2300],
+    "reward": [0, 2400, 0, 0, 0],
+    "crew": 5,
+    "hours": 18,
+    "bonus": "",
+    "skill": "Miner"
+  },
+  {
+    "site": "Pollengarth Apiary",
+    "name": "Wild Rock Honey Harvesting",
+    "cost": [0, 0, 0, 0, 3500],
+    "reward": [0, 0, 0, 3500, 0],
+    "crew": 5,
+    "hours": 19,
+    "bonus": "Wild Rock Honey x14",
+    "skill": "Handler"
+  },
+  {
+    "site": "Port Delesyia",
+    "name": "Saltwater Fishing",
+    "cost": [0, 0, 0, 0, 300],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 10,
+    "bonus": "Fish x?",
+    "skill": "Fisherman"
+  },
+  {
+    "site": "Reachwood Ruins",
+    "name": "Reachwood Ruins Dispatch",
+    "cost": [3100, 4900, 4900, 6800, 8600],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 8,
+    "hours": 48,
+    "bonus": "Herbs x?",
+    "skill": "Exploration"
+  },
+  {
+    "site": "Redsand Farm",
+    "name": "Desert Melon Harvesting",
+    "cost": [0, 0, 0, 0, 6800],
+    "reward": [0, 0, 0, 6800, 0],
+    "crew": 8,
+    "hours": 19,
+    "bonus": "Desert Melon x30",
+    "skill": "Farmer"
+  },
+  {
+    "site": "Redtree Forest",
+    "name": "Begonia Farming",
+    "cost": [0, 0, 0, 0, 7000],
+    "reward": [0, 0, 0, 7000, 0],
+    "crew": 8,
+    "hours": 20,
+    "bonus": "Begonia x46",
+    "skill": "Farmer"
+  },
+  {
+    "site": "Redtree Forest",
+    "name": "Rosebay Gathering",
+    "cost": [0, 0, 0, 0, 7200],
+    "reward": [0, 0, 0, 7200, 0],
+    "crew": 8,
+    "hours": 20,
+    "bonus": "Rosebay x48",
+    "skill": "Farmer"
+  },
+  {
+    "site": "Reventine Winery",
+    "name": "Wine Production Mission",
+    "cost": [0, 0, 0, 0, 3500],
+    "reward": [0, 0, 0, 3500, 0],
+    "crew": 5,
+    "hours": 17,
+    "bonus": "Wine x15",
+    "skill": "Wine"
+  },
+  {
+    "site": "Ridgehunter Tannery",
+    "name": "Trade Goods: Pelt Weaving",
+    "cost": [0, 55, 0, 115, 0],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 5,
+    "hours": 8,
+    "bonus": "Pelt x15",
+    "skill": "Weaving"
+  },
+  {
+    "site": "Rodbel Fishing Dock",
+    "name": "Freshwater Fishing",
+    "cost": [0, 0, 0, 0, 600],
+    "reward": [0, 0, 0, 1400, 0],
+    "crew": 2,
+    "hours": 17,
+    "bonus": "Fish x?",
+    "skill": "Fisherman"
+  },
+  {
+    "site": "Rustfield Scrapyard",
+    "name": "A.T.A.G. Fist",
+    "cost": [7500, 0, 0, 2500, 30000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 4,
+    "bonus": "A.T.A.G. Fist",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Rustfield Scrapyard",
+    "name": "A.T.A.G. Pincers",
+    "cost": [7500, 0, 0, 2500, 30000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 4,
+    "bonus": "A.T.A.G. Pincers",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Rustfield Scrapyard",
+    "name": "A.T.A.G. Welder",
+    "cost": [7500, 0, 0, 2500, 30000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 4,
+    "bonus": "A.T.A.G. Welder",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Rustfield Scrapyard",
+    "name": "Disruptor Production",
+    "cost": [2500, 0, 0, 2500, 10000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 4,
+    "bonus": "Disruptor",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Rustleleaf Farm",
+    "name": "Tomato Harvesting",
+    "cost": [0, 0, 0, 0, 3400],
+    "reward": [0, 0, 0, 3400, 0],
+    "crew": 5,
+    "hours": 17,
+    "bonus": "Tomato x18",
+    "skill": "Farmer"
+  },
+  {
+    "site": "Seedrow Farm",
+    "name": "Grape Harvesting",
+    "cost": [0, 0, 0, 0, 3400],
+    "reward": [0, 0, 0, 3400, 0],
+    "crew": 5,
+    "hours": 18,
+    "bonus": "Grape x16",
+    "skill": "Farmer"
+  },
+  {
+    "site": "Senia",
+    "name": "Lift Repair Support",
+    "cost": [0, 2900, 2900, 1300, 2200],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 7,
+    "hours": 24,
+    "bonus": "Meal x?",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Sequoia Forest",
+    "name": "Sequoia Forest Logging",
+    "cost": [0, 0, 0, 240, 2200],
+    "reward": [0, 0, 2300, 0, 0],
+    "crew": 8,
+    "hours": 10,
+    "bonus": "",
+    "skill": "Logger"
+  },
+  {
+    "site": "Serpent Shrine",
+    "name": "Serpent Shrine Exploration",
+    "cost": [7800, 12000, 12000, 17000, 22000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 9,
+    "hours": 72,
+    "bonus": "Aeserion's Scale/Ore/Blueprints",
+    "skill": "Exploration"
+  },
+  {
+    "site": "Silvermoon Tradehouse",
+    "name": "Saltwater Fishing",
+    "cost": [0, 0, 0, 0, 300],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 9,
+    "bonus": "Fish x?",
+    "skill": "Fisherman"
+  },
+  {
+    "site": "Skallcove",
+    "name": "Freshwater Fishing",
+    "cost": [0, 0, 0, 0, 600],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 19,
+    "bonus": "Fish x?",
+    "skill": "Fisherman"
+  },
+  {
+    "site": "Skoghorn Dock",
+    "name": "Freshwater Fishing",
+    "cost": [0, 0, 0, 0, 600],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 18,
+    "bonus": "Fish x?",
+    "skill": "Fisherman"
+  },
+  {
+    "site": "Skoghorn Farm",
+    "name": "Wold Garlic Gathering",
+    "cost": [0, 0, 0, 0, 6900],
+    "reward": [0, 0, 0, 6900, 0],
+    "crew": 8,
+    "hours": 20,
+    "bonus": "Wild Garlic x52",
+    "skill": "Farmer"
+  },
+  {
+    "site": "Skoghorn Ranch",
+    "name": "Cow Milking",
+    "cost": [0, 0, 0, 0, 6400],
+    "reward": [0, 0, 0, 6400, 0],
+    "crew": 8,
+    "hours": 18,
+    "bonus": "Milk x56",
+    "skill": "Handler"
+  },
+  {
+    "site": "Slopeseed Farm",
+    "name": "Wheat Harvesting",
+    "cost": [0, 0, 0, 0, 3200],
+    "reward": [0, 0, 0, 3200, 0],
+    "crew": 5,
+    "hours": 19,
+    "bonus": "Wheat x18",
+    "skill": "Farmer"
+  },
+  {
+    "site": "Smugglers' Dock",
+    "name": "Saltwater Fishing",
+    "cost": [0, 0, 0, 0, 450],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 15,
+    "bonus": "Fish x?",
+    "skill": "Fisherman"
+  },
+  {
+    "site": "Southern Quary",
+    "name": "Hasty Mining",
+    "cost": [0, 0, 0, 140, 1300],
+    "reward": [0, 1400, 0, 0, 0],
+    "crew": 5,
+    "hours": 12,
+    "bonus": "",
+    "skill": "Miner"
+  },
+  {
+    "site": "Springdale Farm",
+    "name": "Fig Harvesting",
+    "cost": [0, 0, 0, 0, 3600],
+    "reward": [0, 0, 0, 3600, 0],
+    "crew": 5,
+    "hours": 20,
+    "bonus": "Fish x?",
+    "skill": "Farmer"
+  },
+  {
+    "site": "Steelspike Armory",
+    "name": "Chainsaw Production",
+    "cost": [2500, 0, 0, 2500, 10000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 4,
+    "bonus": "Demenissian Chainsaw",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Steelspike Armory",
+    "name": "Electromagnetic Boltspitter Production",
+    "cost": [2500, 0, 0, 2500, 10000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 4,
+    "bonus": "Electromagnetic Boltspitter",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Steelspike Armory",
+    "name": "Lightning Spear Production",
+    "cost": [1500, 0, 0, 2500, 10000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 4,
+    "bonus": "Lightning Spear",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Steelspike Armory",
+    "name": "Mining Drill Production",
+    "cost": [2500, 0, 0, 2500, 10000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 4,
+    "bonus": "Mining Knuckledrill",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Stoneward Harbor",
+    "name": "Saltwater Fishing",
+    "cost": [0, 0, 0, 0, 300],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 11,
+    "bonus": "Fish x?",
+    "skill": "Fisherman"
+  },
+  {
+    "site": "Stonewell Farm",
+    "name": "Pumpkin Harvesting",
+    "cost": [0, 0, 0, 0, 3300],
+    "reward": [0, 0, 0, 3300, 0],
+    "crew": 5,
+    "hours": 18,
+    "bonus": "Pumpkin x17",
+    "skill": "Farmer"
+  },
+  {
+    "site": "Sundell Farm",
+    "name": "Barley Harvesting",
+    "cost": [0, 0, 0, 0, 3400],
+    "reward": [0, 0, 0, 3400, 0],
+    "crew": 5,
+    "hours": 18,
+    "bonus": "Barley x16",
+    "skill": "Farmer"
+  },
+  {
+    "site": "Sungrove Manor",
+    "name": "Estate Security",
+    "cost": [0, 0, 0, 225, 0],
+    "reward": [0, 0, 0, 0, 5300],
+    "crew": 5,
+    "hours": 18,
+    "bonus": "",
+    "skill": "Escort"
+  },
+  {
+    "site": "Svinholt Ranch",
+    "name": "Marbled Meat Butchering",
+    "cost": [0, 0, 0, 0, 7000],
+    "reward": [0, 0, 0, 7000, 0],
+    "crew": 8,
+    "hours": 18,
+    "bonus": "Marbled Meat x50",
+    "skill": "Handler"
+  },
+  {
+    "site": "Sweetbloom Plantation",
+    "name": "Orange Harvesting",
+    "cost": [0, 0, 0, 0, 6600],
+    "reward": [0, 0, 0, 6600, 0],
+    "crew": 8,
+    "hours": 18,
+    "bonus": "Orange x55",
+    "skill": "Farmer"
+  },
+  {
+    "site": "The Kingshield Dig Site",
+    "name": "Kingshield Dig Site Exploration",
+    "cost": [7800, 12000, 12000, 17000, 22000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 9,
+    "hours": 72,
+    "bonus": "Abyss Cell/Abyss Artifact/Blueprints",
+    "skill": "Exploration"
+  },
+  {
+    "site": "Thornbriar Food Storage",
+    "name": "Food Storage Security",
+    "cost": [0, 0, 0, 210, 0],
+    "reward": [0, 0, 0, 0, 5100],
+    "crew": 5,
+    "hours": 17,
+    "bonus": "",
+    "skill": "Escort"
+  },
+  {
+    "site": "Timberham Sawmill",
+    "name": "Small-Scale Logging",
+    "cost": [0, 0, 0, 90, 900],
+    "reward": [0, 0, 790, 0, 0],
+    "crew": 2,
+    "hours": 18,
+    "bonus": "",
+    "skill": "Logger"
+  },
+  {
+    "site": "Timberturner Wainwright",
+    "name": "Freight Wagon Production",
+    "cost": [0, 0, 320, 200, 4800],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 8,
+    "hours": 10,
+    "bonus": "Freight Wagon",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Timberturner Wainwright",
+    "name": "Old Wagon Production",
+    "cost": [0, 0, 120, 60, 900],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 6,
+    "hours": 4,
+    "bonus": "Old Wagon",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Timberturner Wainwright",
+    "name": "Trading Wagon Production",
+    "cost": [0, 0, 400, 450, 8000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 10,
+    "hours": 18,
+    "bonus": "Trading Wagon",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Tinkerton Dig Site",
+    "name": "Excavation Site Security",
+    "cost": [0, 0, 0, 450, 0],
+    "reward": [0, 0, 0, 0, 450],
+    "crew": 8,
+    "hours": 19,
+    "bonus": "",
+    "skill": "Escort"
+  },
+  {
+    "site": "Vannstein Lake",
+    "name": "Freshwater Fishing",
+    "cost": [0, 0, 0, 0, 600],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 19,
+    "bonus": "Fish x?",
+    "skill": "Fisherman"
+  },
+  {
+    "site": "Vellua",
+    "name": "Saltwater Fishing",
+    "cost": [0, 0, 0, 0, 300],
+    "reward": [0, 0, 0, 480, 0],
+    "crew": 2,
+    "hours": 8,
+    "bonus": "Fish x?",
+    "skill": "Fisherman"
+  },
+  {
+    "site": "Verheim Ruins",
+    "name": "Verheim Ruins Exploration",
+    "cost": [6200, 9900, 9900, 14000, 17000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 8,
+    "hours": 48,
+    "bonus": "Skyroot/Hidden Treasure Map Piece/Blueprints",
+    "skill": "Exploration"
+  },
+  {
+    "site": "Volwork Armory",
+    "name": "Chainsaw Production",
+    "cost": [2500, 0, 0, 2500, 10000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 4,
+    "bonus": "Demenissian Chainsaw",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Volwork Armory",
+    "name": "Trade Goods: Ceremonial Armor",
+    "cost": [0, 135, 0, 270, 0],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 5,
+    "hours": 8,
+    "bonus": "Ceremonial Armor x15",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Warspike Spearmaker",
+    "name": "Simple Crafting",
+    "cost": [0, 140, 0, 140, 1400],
+    "reward": [720, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 16,
+    "bonus": "",
+    "skill": "Smith"
+  },
+  {
+    "site": "Well of Enlightenment",
+    "name": "Bismuth Spear Production",
+    "cost": [1500, 0, 0, 2500, 10000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 4,
+    "bonus": "Bismuth Spear",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Whitemill Farm",
+    "name": "Pomegranate Harvesting",
+    "cost": [0, 0, 0, 0, 3400],
+    "reward": [0, 0, 0, 3400, 0],
+    "crew": 5,
+    "hours": 19,
+    "bonus": "Pomegranate x15",
+    "skill": "Farmer"
+  },
+  {
+    "site": "Windrose Farm",
+    "name": "Elderberry Harvesting",
+    "cost": [0, 0, 0, 0, 6700],
+    "reward": [0, 0, 0, 6700, 0],
+    "crew": 8,
+    "hours": 18,
+    "bonus": "Elderberry x48",
+    "skill": "Farmer"
+  },
+  {
+    "site": "Windsong Peaks",
+    "name": "Lightning Spear Production",
+    "cost": [1500, 0, 0, 2500, 10000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 4,
+    "bonus": "Lightning Spear",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Zargan Tankworks",
+    "name": "A.T.A.G. Flamespitter",
+    "cost": [7500, 0, 0, 2500, 30000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 4,
+    "bonus": "A.T.A.G. Flamespitter",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Zargan Tankworks",
+    "name": "A.T.A.G. Machine Gun",
+    "cost": [7500, 0, 0, 2500, 30000],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 2,
+    "hours": 4,
+    "bonus": "A.T.A.G. Machine Gun",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Zargan Tankworks",
+    "name": "Lubricant Production",
+    "cost": [300, 0, 0, 1000, 1500],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 3,
+    "hours": 18,
+    "bonus": "Lubricant x15",
+    "skill": "Engineering"
+  },
+  {
+    "site": "Zargan Tankworks",
+    "name": "Trade Goods: Gun Crafting",
+    "cost": [0, 0, 125, 260, 0],
+    "reward": [0, 0, 0, 0, 0],
+    "crew": 5,
+    "hours": 8,
+    "bonus": "Gun x15",
+    "skill": "Engineering"
+  }
+]

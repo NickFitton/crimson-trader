@@ -382,6 +382,12 @@ function Planner({ ready }: { ready: boolean }) {
                 >
                   Facilities →
                 </Link>
+                <Link
+                  href="/dispatches"
+                  className="ml-3 text-xs font-medium text-orange-800 hover:underline"
+                >
+                  Dispatches →
+                </Link>
               </div>
               <SaveImport current={snapshot} onApply={applySnapshot} />
               <SidebarTrigger className="md:hidden" />
