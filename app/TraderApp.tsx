@@ -1,9 +1,9 @@
 "use client";
 
-import Link from "next/link";
 import { IconSearch } from "@tabler/icons-react";
 import { useEffect, useRef, useMemo, useState, useSyncExternalStore } from "react";
 
+import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import {
   Sidebar,
@@ -295,7 +295,7 @@ function Planner({ ready }: { ready: boolean }) {
   return (
     <>
       <GoodsDatalist />
-      <div className="h-dvh w-screen overflow-hidden bg-[#c9ccc4] md:w-[calc(100vw-33rem)]">
+      <div className="h-full min-w-0 flex-1 overflow-hidden bg-[#c9ccc4]">
         <MapView
           traders={visibleTraders}
           selectedId={tab === "plan" || tab === "route" ? settings.startId : selectedId}
@@ -306,10 +306,11 @@ function Planner({ ready }: { ready: boolean }) {
           onSelect={selectTrader}
           ref={map}
         >
-          <div className="w-72 max-w-full space-y-2 border border-border bg-background/95 p-2 shadow-md backdrop-blur">
+          <div className="w-72 max-w-full space-y-2 border border-border rounded-xl bg-card/95 p-2 shadow-md backdrop-blur">
             <div className="flex items-center gap-2 md:hidden">
-              <SidebarTrigger />
-              <span className="text-sm font-semibold">Crimson Trader</span>
+              <Button className="w-full rounded-lg" onClick={() => setOpenMobile(true)}>
+                Open route planner
+              </Button>
             </div>
             <div className="relative">
               <IconSearch className="pointer-events-none absolute top-1/2 left-2 size-4 -translate-y-1/2 text-muted-foreground" />
@@ -366,7 +367,11 @@ function Planner({ ready }: { ready: boolean }) {
         </MapView>
       </div>
 
-      <Sidebar side="right" variant="floating">
+      <Sidebar
+        className="top-[var(--header-height)] h-auto [&_[data-slot=sidebar-inner]]:rounded-xl"
+        side="right"
+        variant="floating"
+      >
         <Tabs
           value={tab}
           onValueChange={(value) => setTab(value as Tab)}
@@ -374,21 +379,7 @@ function Planner({ ready }: { ready: boolean }) {
         >
           <SidebarHeader className="gap-2 pb-0">
             <div className="flex items-center justify-between gap-2">
-              <div>
-                <div className="text-base font-semibold">Crimson Trader</div>
-                <Link
-                  href="/facilities"
-                  className="text-xs font-medium text-orange-800 hover:underline"
-                >
-                  Facilities →
-                </Link>
-                <Link
-                  href="/dispatches"
-                  className="ml-3 text-xs font-medium text-orange-800 hover:underline"
-                >
-                  Dispatches →
-                </Link>
-              </div>
+              <div className="text-xl font-semibold tracking-tight">Trade routes</div>
               <SaveImport current={snapshot} onApply={applySnapshot} />
               <SidebarTrigger className="md:hidden" />
             </div>
