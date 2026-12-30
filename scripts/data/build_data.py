@@ -5,6 +5,7 @@ Inputs (scripts/data/raw):
   - mapgenie-landmarks.json           MapGenie strongholds/settlements, already in site pixels
   - hyun-trade-map.json               HYUN-0619/Crimson-Desert-TRADE-MAP game-file data:
                                       stores (world x/z metres) with per-good price ranges
+  - dlcTradeListings.json             sea goods bought by mainland stalls, island asking prices
   - transforms.json                   affine fits between coordinate systems
   - ../../research/goods.json         goods catalogue research (names, tiers, notes)
 
@@ -45,6 +46,7 @@ transforms = load("transforms.json")
 mapgenie = load("mapgenie-trading-locations.json")
 landmarks = load("mapgenie-landmarks.json")
 hyun = load("hyun-trade-map.json")
+dlc = load("dlcTradeListings.json")
 with open(os.path.join(ROOT, "research", "goods.json")) as handle:
     research_goods = json.load(handle)
 
@@ -226,6 +228,7 @@ with open(os.path.join(ROOT, "research", "traders.json")) as handle:
     research_traders = json.load(handle)
 ALIASES = {"Red Sea Algae Bundle": "Red Seaweed Bundle"}
 key_by_name = {good["name"]: good["key"] for good in goods}
+name_by_key = {good["key"]: good["name"] for good in goods}
 for entry in research_traders:
     target = by_mapgenie.get(entry.get("mapgenieId"))
     # HYUN-0619/Crimson-Desert-TRADE-MAP index.html lists the scene coordinates
@@ -250,17 +253,52 @@ for entry in research_traders:
         line = observed.setdefault((side, key), {"good": key, "min": obs["price"], "max": obs["price"], "quantity": obs.get("quantity"), "observed": True})
         line["min"] = min(line["min"], obs["price"])
         line["max"] = max(line["max"], obs["price"])
-    for (side, _key), line in sorted(observed.items()):
+    for (side, key), line in sorted(observed.items()):
+        # Published asking prices replace the single capture; its stock count still applies.
+        # Every high-value sale in the game data spans 0.8-1.2x base.
+        ask = dlc["islandAsks"].get(name_by_key[key])
+        if side == "sells" and ask:
+            line = {"good": key, "min": ask, "max": round(ask * 1.5), "quantity": line["quantity"]}
         target[side].append(line)
     if entry.get("npc"):
         target["npc"] = entry["npc"]
 
-# Maritime goods have no game-data prices; summarise the island observations instead.
+# The DLC added goods to mainland traders that the HYUN export predates or omits. Purchase prices
+# are unpublished, so they stay null unless a capture shows one.
+by_store = {trader["storeId"]: trader for trader in traders if trader["storeId"]}
+
+
+def add_line(trader, side, name, price=None, quantity=None):
+    key = key_by_name[name]
+    if any(line["good"] == key for line in trader[side]):
+        return
+    line = {"good": key, "min": price, "max": price, "quantity": quantity}
+    if price is not None:
+        line["observed"] = True
+    trader[side].append(line)
+
+
+# Post-DLC captures in research/traders.json: Vellua and "Upper Denn River" (store 118, the only
+# stall whose stock and four other purchases match).
+VELLUA, DENN_RIVER = by_store["18"], by_store["118"]
+for good, price, quantity in (("Ceramic", 114, 4200), ("Red Ginseng", 253, 3600), ("Horseshoe", 166, 3000)):
+    add_line(VELLUA, "sells", good, price, quantity)
+add_line(VELLUA, "buys", "Premium Mussels", 6281, 64)
+add_line(DENN_RIVER, "buys", "Pearl Remembrance Lamp", 667513, 5)
+
+for store_id, name in dlc["stallSeaGoods"].items():
+    add_line(by_store[store_id], "buys", name)
+for store_id, names in dlc["extraBuys"].items():
+    target = by_mapgenie[1061564] if store_id == "Satyros" else by_store[store_id]
+    for name in names:
+        add_line(target, "buys", name)
+
+# Summarise maritime prices from the lines above.
 for good in goods:
     if good["tier"] != "maritime":
         continue
     sells = [line for t in traders for line in t["sells"] if line["good"] == good["key"]]
-    buys = [line for t in traders for line in t["buys"] if line["good"] == good["key"]]
+    buys = [line for t in traders for line in t["buys"] if line["good"] == good["key"] and line["min"] is not None]
     if sells:
         good["buyFromPost"] = {"min": min(l["min"] for l in sells), "max": max(l["max"] for l in sells), "posts": len(sells), "qtyPerRefresh": None}
 

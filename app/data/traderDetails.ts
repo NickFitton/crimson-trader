@@ -52,11 +52,11 @@ export const traderDetails: Record<number, TraderDetail> = {
   1061564: {
     name: "Satyros Island Trading Post",
     notes:
-      "Ship trading post (2.04 DLC), not reachable by wagon. Prices are single in-game captures, not ranges.",
+      "Ship trading post (2.04 DLC), not reachable by wagon. Purchase prices are single in-game captures. The top of each asking range is inferred.",
   },
   1062842: {
     name: "Samora Island Trading Post",
     notes:
-      "Ship trading post (2.04 DLC), not reachable by wagon. Prices are single in-game captures, not ranges.",
+      "Ship trading post (2.04 DLC), not reachable by wagon. Purchase prices are single in-game captures. The top of each asking range is inferred.",
   },
 };

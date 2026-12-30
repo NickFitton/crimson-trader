@@ -19,6 +19,7 @@ import {
   kindColors,
   kindLabels,
   type Region,
+  type TradeLine,
   type Trader,
   traderLabel,
   traders,
@@ -49,6 +50,12 @@ export const formatDistance = (distance: number) => {
 };
 
 export const formatSilver = (value: number) => Math.round(value).toLocaleString();
+
+/** A trader's price range. `*` marks a single in-game capture. */
+export const formatLinePrice = ({ min, max, observed }: TradeLine) =>
+  min === null || max === null
+    ? "No price yet"
+    : `${min.toLocaleString()}${max === min ? "" : `–${max.toLocaleString()}`}${observed ? "*" : ""}`;
 
 export const formatRange = (key: string) => {
   const info = goodsByKey.get(key);

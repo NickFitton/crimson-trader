@@ -1,6 +1,6 @@
 "use client";
 
-import { IconHorse, IconFocus2, IconMinus, IconPlus } from "@tabler/icons-react";
+import { IconHorse, IconFocus2, IconMinus, IconPlus, IconWorld } from "@tabler/icons-react";
 import Image from "next/image";
 import {
   type PointerEvent as ReactPointerEvent,
@@ -9,6 +9,7 @@ import {
   useEffect,
   useLayoutEffect,
   useImperativeHandle,
+  useMemo,
   type Ref,
   useRef,
   useState,
@@ -17,13 +18,16 @@ import {
 import { Button } from "@/components/ui/button";
 
 import { MapTiles } from "./MapTiles";
+import { islands } from "../data/islands";
 import { kindColors, type MapLocation, traderLabel } from "../data/traders";
 import { type MapPoint, roadEdges } from "../lib/routing";
 
-export const MAP_WIDTH = 2500;
-export const MAP_HEIGHT = 2168;
+const MAP_WIDTH = 4000;
+const MAP_HEIGHT = 4200;
+/** The mainland fills the viewport at zoom 1. The Great Ocean extends south and east of it. */
+const MAINLAND_WIDTH = 2500;
+const MAINLAND_HEIGHT = 2168;
 
-const MIN_ZOOM = 1;
 const MAX_ZOOM = 64;
 
 export type RouteOverlay = {
@@ -60,6 +64,7 @@ const markerSize = (trader: MapLocation) => {
     case "center":
     case "specialist":
     case "manager":
+    case "island":
       return 14;
     default:
       return 9;
@@ -80,7 +85,7 @@ export const MapView = ({
 }: MapViewProps) => {
   const viewportRef = useRef<HTMLDivElement>(null);
   const [viewport, setViewport] = useState({ width: 0, height: 0 });
-  const [rawView, setView] = useState<View>({ x: 0, y: 0, zoom: 1 });
+  const [rawView, setView] = useState<View | null>(null);
   const drag = useRef<{
     pointerId: number;
     startX: number;
@@ -105,12 +110,16 @@ export const MapView = ({
 
   const baseScale =
     viewport.width && viewport.height
-      ? Math.min(viewport.width / MAP_WIDTH, viewport.height / MAP_HEIGHT)
+      ? Math.min(viewport.width / MAINLAND_WIDTH, viewport.height / MAINLAND_HEIGHT)
       : 0.3;
+  const minZoom =
+    viewport.width && viewport.height
+      ? Math.min(viewport.width / MAP_WIDTH, viewport.height / MAP_HEIGHT) / baseScale
+      : 0.5;
 
   const clampView = useCallback(
     (next: View): View => {
-      const zoom = Math.min(MAX_ZOOM, Math.max(MIN_ZOOM, next.zoom));
+      const zoom = Math.min(MAX_ZOOM, Math.max(minZoom, next.zoom));
       const nextScale = baseScale * zoom;
       const width = MAP_WIDTH * nextScale;
       const height = MAP_HEIGHT * nextScale;
@@ -127,10 +136,18 @@ export const MapView = ({
         y: clampAxis(next.y, height, viewport.height),
       };
     },
+    [baseScale, minZoom, viewport.height, viewport.width],
+  );
+  const mainlandView = useMemo<View>(
+    () => ({
+      zoom: 1,
+      x: (viewport.width - MAINLAND_WIDTH * baseScale) / 2,
+      y: (viewport.height - MAINLAND_HEIGHT * baseScale) / 2,
+    }),
     [baseScale, viewport.height, viewport.width],
   );
 
-  const view = clampView(rawView);
+  const view = clampView(rawView ?? mainlandView);
   const scale = baseScale * view.zoom;
   useImperativeHandle(
     ref,
@@ -161,17 +178,17 @@ export const MapView = ({
         );
       },
       focusOn([x, y]) {
-        setView((current) => {
-          const zoom = Math.max(current.zoom, 2.5);
-          return clampView({
+        const zoom = Math.max(view.zoom, 2.5);
+        setView(
+          clampView({
             zoom,
             x: viewport.width / 2 - x * baseScale * zoom,
             y: viewport.height / 2 - y * baseScale * zoom,
-          });
-        });
+          }),
+        );
       },
     }),
-    [baseScale, clampView, viewport],
+    [baseScale, clampView, view.zoom, viewport],
   );
 
   const zoomAt = useCallback(
@@ -185,8 +202,8 @@ export const MapView = ({
       const anchorY = (clientY ?? rect.top + rect.height / 2) - rect.top;
 
       setView((previous) => {
-        const current = clampView(previous);
-        const zoom = Math.min(MAX_ZOOM, Math.max(MIN_ZOOM, current.zoom * factor));
+        const current = clampView(previous ?? mainlandView);
+        const zoom = Math.min(MAX_ZOOM, Math.max(minZoom, current.zoom * factor));
         const ratio = zoom / current.zoom;
         return clampView({
           zoom,
@@ -195,7 +212,7 @@ export const MapView = ({
         });
       });
     },
-    [clampView],
+    [clampView, mainlandView, minZoom],
   );
 
   useEffect(() => {
@@ -237,7 +254,7 @@ export const MapView = ({
       event.currentTarget.setPointerCapture(event.pointerId);
     }
     if (state.moved) {
-      setView((current) => clampView({ ...current, x: state.viewX + dx, y: state.viewY + dy }));
+      setView(clampView({ zoom: view.zoom, x: state.viewX + dx, y: state.viewY + dy }));
     }
   };
 
@@ -280,8 +297,8 @@ export const MapView = ({
         }}
       >
         <Image
-          src="/cdfullsizemap.webp"
-          alt="Map of Pywel with trading locations"
+          src="/pywel-ocean-map.webp"
+          alt="Map of Pywel and the Great Ocean with trading locations"
           width={MAP_WIDTH}
           height={MAP_HEIGHT}
           priority
@@ -337,6 +354,22 @@ export const MapView = ({
               ))
             : null}
         </svg>
+        {/* Closer in, the labels drawn on the map itself become readable. */}
+        {scale < 0.7 &&
+          islands.map(({ name, position: [x, y] }) => (
+            <span
+              key={name}
+              aria-hidden
+              className="pointer-events-none absolute font-heading text-[11px] font-semibold whitespace-nowrap text-white [text-shadow:0_0_3px_#17323d,0_0_3px_#17323d,0_1px_2px_#17323d]"
+              style={{
+                left: x,
+                top: y,
+                transform: `translate(-50%, -50%) scale(${inverse}) translateY(-18px)`,
+              }}
+            >
+              {name}
+            </span>
+          ))}
         {ordered.map((trader) => {
           const size = markerSize(trader);
           const selected = trader.id === selectedId;
@@ -417,10 +450,20 @@ export const MapView = ({
         <Button
           variant="outline"
           size="icon"
-          onClick={() => setView(clampView({ x: 0, y: 0, zoom: 1 }))}
-          aria-label="Reset view"
+          onClick={() => setView(null)}
+          aria-label="Show mainland"
+          title="Show mainland"
         >
           <IconFocus2 />
+        </Button>
+        <Button
+          variant="outline"
+          size="icon"
+          onClick={() => setView(clampView({ x: 0, y: 0, zoom: minZoom }))}
+          aria-label="Show mainland and Great Ocean"
+          title="Show mainland and Great Ocean"
+        >
+          <IconWorld />
         </Button>
       </div>
     </div>

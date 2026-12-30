@@ -1710,170 +1710,180 @@
   "name": "Red Seaweed Bundle",
   "tier": "maritime",
   "addedIn": "unknown",
-  "stackSize": 100,
-  "basePrice": null,
-  "minPrice": null,
+  "stackSize": 10,
+  "basePrice": 1611,
+  "minPrice": 1289,
   "maxPrice": null,
   "buyFromPost": {
-   "min": 1514,
-   "max": 1514,
+   "min": 1289,
+   "max": 1934,
    "posts": 1,
    "qtyPerRefresh": null
   },
   "sellToPost": null,
   "royalNote": null,
-  "confidence": "low"
+  "confidence": "medium"
  },
  {
   "key": "premiumMussels",
   "name": "Premium Mussels",
   "tier": "maritime",
   "addedIn": "unknown",
-  "stackSize": 100,
-  "basePrice": null,
-  "minPrice": null,
+  "stackSize": 10,
+  "basePrice": 1651,
+  "minPrice": 1321,
   "maxPrice": null,
   "buyFromPost": {
-   "min": 1866,
-   "max": 1866,
+   "min": 1321,
+   "max": 1982,
    "posts": 1,
    "qtyPerRefresh": null
   },
-  "sellToPost": null,
+  "sellToPost": {
+   "min": 6281,
+   "max": 6281,
+   "posts": 1,
+   "qtyPerRefresh": null
+  },
   "royalNote": null,
-  "confidence": "low"
+  "confidence": "medium"
  },
  {
   "key": "kelpBundle",
   "name": "Kelp Bundle",
   "tier": "maritime",
   "addedIn": "unknown",
-  "stackSize": 100,
-  "basePrice": null,
-  "minPrice": null,
+  "stackSize": 10,
+  "basePrice": 1901,
+  "minPrice": 1521,
   "maxPrice": null,
   "buyFromPost": {
-   "min": 2186,
-   "max": 2186,
+   "min": 1521,
+   "max": 2282,
    "posts": 1,
    "qtyPerRefresh": null
   },
   "sellToPost": null,
   "royalNote": null,
-  "confidence": "low"
+  "confidence": "medium"
  },
  {
   "key": "premiumSeaPineapples",
   "name": "Premium Sea Pineapples",
   "tier": "maritime",
   "addedIn": "unknown",
-  "stackSize": 100,
-  "basePrice": null,
-  "minPrice": null,
+  "stackSize": 10,
+  "basePrice": 1992,
+  "minPrice": 1594,
   "maxPrice": null,
   "buyFromPost": {
-   "min": 2033,
-   "max": 2033,
+   "min": 1594,
+   "max": 2391,
    "posts": 1,
    "qtyPerRefresh": null
   },
   "sellToPost": null,
   "royalNote": null,
-  "confidence": "low"
+  "confidence": "medium"
  },
  {
   "key": "premiumScallops",
   "name": "Premium Scallops",
   "tier": "maritime",
   "addedIn": "unknown",
-  "stackSize": 100,
-  "basePrice": null,
-  "minPrice": null,
+  "stackSize": 10,
+  "basePrice": 2028,
+  "minPrice": 1622,
   "maxPrice": null,
   "buyFromPost": {
-   "min": 2352,
-   "max": 2352,
+   "min": 1622,
+   "max": 2433,
    "posts": 1,
    "qtyPerRefresh": null
   },
   "sellToPost": null,
   "royalNote": null,
-  "confidence": "low"
+  "confidence": "medium"
  },
  {
   "key": "specialAbalone",
   "name": "Special Abalone",
   "tier": "maritime",
   "addedIn": "unknown",
-  "stackSize": 100,
-  "basePrice": null,
-  "minPrice": null,
+  "stackSize": 10,
+  "basePrice": 3951,
+  "minPrice": 3161,
   "maxPrice": null,
   "buyFromPost": {
-   "min": 3398,
-   "max": 3398,
+   "min": 3161,
+   "max": 4742,
    "posts": 1,
    "qtyPerRefresh": null
   },
   "sellToPost": null,
   "royalNote": null,
-  "confidence": "low"
+  "confidence": "medium"
  },
  {
   "key": "octopusleggedCandlestick",
   "name": "Octopus-legged Candlestick",
   "tier": "maritime",
   "addedIn": "unknown",
-  "stackSize": 100,
-  "basePrice": null,
-  "minPrice": null,
+  "stackSize": 10,
+  "basePrice": 12996,
+  "minPrice": 10397,
   "maxPrice": null,
   "buyFromPost": {
-   "min": 12606,
-   "max": 12606,
+   "min": 10397,
+   "max": 15596,
    "posts": 1,
    "qtyPerRefresh": null
   },
   "sellToPost": null,
   "royalNote": null,
-  "confidence": "low"
+  "confidence": "medium"
  },
  {
   "key": "blueCoralLamp",
   "name": "Blue Coral Lamp",
   "tier": "maritime",
   "addedIn": "unknown",
-  "stackSize": 100,
-  "basePrice": null,
-  "minPrice": null,
+  "stackSize": 10,
+  "basePrice": 15988,
+  "minPrice": 12790,
   "maxPrice": null,
   "buyFromPost": {
-   "min": 18386,
-   "max": 18386,
+   "min": 12790,
+   "max": 19185,
    "posts": 1,
    "qtyPerRefresh": null
   },
   "sellToPost": null,
   "royalNote": null,
-  "confidence": "low"
+  "confidence": "medium"
  },
  {
   "key": "pearlRemembranceLamp",
   "name": "Pearl Remembrance Lamp",
   "tier": "maritime",
   "addedIn": "unknown",
-  "stackSize": 100,
-  "basePrice": null,
-  "minPrice": null,
+  "stackSize": 10,
+  "basePrice": 39990,
+  "minPrice": 31992,
   "maxPrice": null,
   "buyFromPost": {
-   "min": 41190,
-   "max": 41190,
+   "min": 31992,
+   "max": 47988,
    "posts": 1,
    "qtyPerRefresh": null
   },
-  "sellToPost": null,
+  "sellToPost": {
+   "min": 667513,
+   "max": 667513,
+   "posts": 1,
+   "qtyPerRefresh": null
+  },
   "royalNote": null,
-  "confidence": "low"
+  "confidence": "medium"
  }
 ]

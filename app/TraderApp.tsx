@@ -18,13 +18,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { KindDot } from "./components/common";
 import { SaveImport } from "./components/SaveImport";
 import { GoodsPanel } from "./components/GoodsPanel";
-import {
-  MAP_HEIGHT,
-  MAP_WIDTH,
-  MapView,
-  type MapHandle,
-  type RouteOverlay,
-} from "./components/MapView";
+import { MapView, type MapHandle, type RouteOverlay } from "./components/MapView";
 import { PlanPanel } from "./components/PlanPanel";
 import { RoutePanel } from "./components/RoutePanel";
 import { GoodsDatalist, TraderPanel } from "./components/TraderPanel";
@@ -84,14 +78,8 @@ const LEGEND_KINDS: MapLocation["kind"][] = [
   "specialist",
   "manager",
   "stall",
+  "island",
 ];
-
-/** The island posts sit far outside the mainland map image; they are listed but not drawn. */
-const isOnMap = (trader: { position: [number, number] }) =>
-  trader.position[0] >= 0 &&
-  trader.position[0] <= MAP_WIDTH &&
-  trader.position[1] >= 0 &&
-  trader.position[1] <= MAP_HEIGHT;
 
 const subscribe = () => () => {};
 
@@ -231,9 +219,6 @@ function Planner({ ready }: { ready: boolean }) {
   const visibleTraders = useMemo(() => {
     const query = search.trim().toLowerCase();
     return locationsOnMap.filter((trader) => {
-      if (!isOnMap(trader)) {
-        return false;
-      }
       if (routeOverlay?.stops.includes(trader.id) && !query) return true;
       if (
         !showStalls &&
@@ -270,7 +255,7 @@ function Planner({ ready }: { ready: boolean }) {
       setOpenMobile(true);
     }
     const trader = traderById.get(traderId);
-    if (pan && trader && isOnMap(trader)) {
+    if (pan && trader) {
       map.current?.focusOn(trader.position);
     }
   };

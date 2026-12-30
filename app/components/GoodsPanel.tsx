@@ -11,7 +11,7 @@ import { cn } from "@/lib/utils";
 import { goods, tierLabels } from "../data/goods";
 import { type TradeLine, traderById, traderLabel, traders } from "../data/traders";
 import { collectOffers, type TradesByTrader } from "../lib/planner";
-import { formatSilver, KindDot } from "./common";
+import { formatLinePrice, formatSilver, KindDot } from "./common";
 
 type GoodsPanelProps = {
   trades: TradesByTrader;
@@ -19,6 +19,9 @@ type GoodsPanelProps = {
   onFocusGood: (key: string | null) => void;
   onSelect: (traderId: string) => void;
 };
+
+const fmtRange = ({ min, max }: { min: number; max: number }) =>
+  min === max ? fmt(min) : `${fmt(min)}–${fmt(max)}`;
 
 const fmt = (value: number | null | undefined) =>
   value === null || value === undefined ? "—" : value.toLocaleString();
@@ -52,8 +55,8 @@ export const GoodsPanel = ({ trades, focusedGood, onFocusGood, onSelect }: Goods
         <strong>Sell</strong> = lowest to highest price a regular post pays you. Royal posts pay a
         premium for the good they request (2–8× base seen in game). Each post moves within its own
         slice of these ranges; the in-game “reference price” is the midpoint of that post’s range.
-        Select a good to highlight traders. Island prices are observations (*). Dashes indicate
-        missing data.
+        Select a good to highlight traders. An asterisk (*) marks a single price seen in game.
+        Dashes indicate missing data.
       </p>
       <div className="border border-border">
         <div className="grid grid-cols-[1fr_1.5fr_1.5fr] md:grid-cols-[1fr_3.5rem_6.5rem_6.5rem] gap-x-2 border-b border-border bg-muted/50 px-2 py-1 text-[11px] font-medium text-muted-foreground">
@@ -89,16 +92,10 @@ export const GoodsPanel = ({ trades, focusedGood, onFocusGood, onSelect }: Goods
                 </span>
                 <span className="text-right tabular-nums">{fmt(item.basePrice)}</span>
                 <span className="text-right tabular-nums">
-                  {item.buyFromPost
-                    ? item.tier === "maritime"
-                      ? fmt(item.buyFromPost.min)
-                      : `${fmt(item.buyFromPost.min)}–${fmt(item.buyFromPost.max)}`
-                    : "—"}
+                  {item.buyFromPost ? fmtRange(item.buyFromPost) : "—"}
                 </span>
                 <span className="text-right tabular-nums">
-                  {item.sellToPost
-                    ? `${fmt(item.sellToPost.min)}–${fmt(item.sellToPost.max)}`
-                    : "—"}
+                  {item.sellToPost ? fmtRange(item.sellToPost) : "—"}
                 </span>
               </button>
               {open ? (
@@ -133,12 +130,12 @@ const GoodDetail = ({
     .flatMap((trader) =>
       trader.sells.filter((line) => line.good === goodKey).map((line) => ({ trader, line })),
     )
-    .sort((left, right) => left.line.min - right.line.min);
+    .sort((left, right) => (left.line.min ?? Infinity) - (right.line.min ?? Infinity));
   const buyers = traders
     .flatMap((trader) =>
       trader.buys.filter((line) => line.good === goodKey).map((line) => ({ trader, line })),
     )
-    .sort((left, right) => right.line.max - left.line.max);
+    .sort((left, right) => (right.line.max ?? 0) - (left.line.max ?? 0));
   const royal = traders.filter((trader) =>
     trader.royalRequests.some((request) => request.good === goodKey),
   );
@@ -200,8 +197,8 @@ const GoodDetail = ({
       ) : null}
       {item.tier === "maritime" ? (
         <div className="text-muted-foreground">
-          Maritime goods (2.04 DLC) trade at island posts by ship. Prices shown are single in-game
-          captures.
+          Buy at island posts by ship, then sell at mainland stalls. Most stall prices are
+          unpublished, so check the live price before you sail.
         </div>
       ) : null}
       {supply.length + demand.length > 0 ? (
@@ -277,11 +274,7 @@ const LineTable = ({
               <KindDot trader={trader} />
               <span className="truncate">{traderLabel(trader)}</span>
             </span>
-            <span className="tabular-nums">
-              {line.min.toLocaleString()}
-              {line.max !== line.min && "–" + line.max.toLocaleString()}
-              {line.observed ? "*" : ""}
-            </span>
+            <span className="tabular-nums">{formatLinePrice(line)}</span>
             <span className="text-right text-muted-foreground tabular-nums" title={quantityLabel}>
               {line.quantity ?? "—"}
             </span>

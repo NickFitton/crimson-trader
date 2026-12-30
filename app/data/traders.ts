@@ -9,13 +9,14 @@ export type TraderKind = "royal" | "center" | "specialist" | "manager" | "stall"
 /** One good on a trader's list, with the price range the trader moves within (game data). */
 export type TradeLine = {
   good: string;
-  min: number;
-  max: number;
+  /** Null when the trader is known to trade the good but no price has been published. */
+  min: number | null;
+  max: number | null;
   /** Stock per refresh when the trader sells; purchase cap when the trader buys. */
   quantity: number | null;
   /** The range sits far below base price and conflicts with in-game captures; not used for estimates. */
   suspect?: boolean;
-  /** Prices captured in game (island posts) rather than game-data ranges. */
+  /** A price captured in game rather than a game-data range. */
   observed?: boolean;
 };
 
@@ -38,7 +39,7 @@ export type Trader = {
   place: string;
   region: Region;
   kind: TraderKind;
-  /** Pixel position on public/cdfullsizemap.webp (2500 × 2168). */
+  /** Pixel position on public/pywel-ocean-map.webp (4000 × 4200). */
   position: [number, number];
   npc: string | null;
   faction: string | null;
@@ -107,7 +108,9 @@ export const traders: Trader[] = (locations as RawTrader[]).map((raw) => {
     unlock: stripMarkdownLinks(raw.unlock),
     notes:
       detail.notes ??
-      (raw.kind === "island" ? "Ship only. Prices are observations from in-game footage." : null),
+      (raw.kind === "island"
+        ? "Reached by ship. Purchase prices are single in-game captures. The top of each asking range is inferred."
+        : null),
     sources: [
       ...(raw.mapgenieId !== null ? BASE_SOURCES : []),
       ...(raw.storeId !== null ? [GAME_DATA_SOURCE] : []),

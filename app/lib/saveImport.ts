@@ -203,7 +203,8 @@ function readStores(view: DataView, storeType: number, itemType: number, artTren
     if ((mask & 6) !== (selling ? 2 : 4)) continue;
     let price = Number(view.getBigUint64(data + 4, true));
     const line = (selling ? trader.sells : trader.buys).find((l) => l.good === good);
-    if (!line || price < line.min || price > line.max || (selling && !line.quantity)) continue;
+    if (!line || line.min === null || line.max === null || (selling && !line.quantity)) continue;
+    if (price < line.min || price > line.max) continue;
     // The verified Silvermoon quote uses the reference midpoint, and can
     // exceed the ordinary range. Validate the stored price before adjustment.
     if (artTrendRate && mapping.storeId === "SM_Dem" && selling && good === "lacquer") {
