@@ -1,6 +1,6 @@
 import { goodsByKey, type GoodsKey } from "../data/goods";
 import type { StoredGoods } from "../data/orders";
-import { isWagonMaster, traderById, traders } from "../data/traders";
+import { isWagonMaster, type TradeLine, traderById, traders } from "../data/traders";
 import { getDistance, exceedsTimeLimit } from "./routing";
 
 export type TradesByTrader = Record<string, StoredGoods>;
@@ -89,6 +89,10 @@ export const asGoodsKey = (value: string): GoodsKey | null => {
   return null;
 };
 
+/** Estimates need a game-data range; unpriced goods and single captures have none. */
+const hasRange = (line: TradeLine): line is TradeLine & { min: number; max: number } =>
+  line.min !== null && line.max !== null && !line.observed;
+
 const midpoint = (min: number, max: number) => Math.round((min + max) / 2);
 
 export const collectOffers = (
@@ -154,6 +158,7 @@ export const collectOffers = (
         if (
           allowed(line.good) &&
           !enteredSupply.has(`${trader.id}|${line.good}`) &&
+          hasRange(line) &&
           line.quantity
         ) {
           supply.push({
@@ -169,6 +174,7 @@ export const collectOffers = (
         if (
           allowed(line.good) &&
           !line.suspect &&
+          hasRange(line) &&
           !enteredDemand.has(`${trader.id}|${line.good}`)
         ) {
           demand.push({

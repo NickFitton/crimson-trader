@@ -10,7 +10,7 @@ Research date: December 2026. The game is on patch 2.07.x. The data is in `resea
 | 1.16 regular goods | 4 | base, min and max | high |
 | 1.16 high-value goods | 24 | base, min and max | high |
 | Camp supplies (Arms, Provisions, Stone, Timber) | 4 | base only, from a wiki item list | low |
-| Maritime goods (2.04 DLC) | 9 | no reliable prices | low |
+| Maritime goods (2.04 DLC) | 9 | 1,611 to 39,990 (derived) | medium |
 
 The 28 goods added in 1.16 are listed below. The split matches the official patch note exactly ("24 new types of high-value trade goods and 4 new types of regular trade goods"):
 
@@ -54,7 +54,7 @@ The 2.04 "Charting the Unknown" DLC added 9 maritime goods for ship trading:
 - Blue Coral Lamp
 - Pearl Remembrance Lamp
 
-The app does not have these yet. Their prices are unverified (see open gaps).
+Island asking prices are known; what mainland stalls pay is mostly not. See "Sea goods" in the README.
 
 ## Fields in `goods.json`
 
@@ -148,11 +148,11 @@ The requested schema is kept. Some fields were added:
 
 ## Open gaps
 
-- **Maritime goods (9):** there are no verified base prices or ranges. crimsondb values are 161 to 3,999 in its ÷10 unit, so the real base is probably ×10, but this is unverified. The directions (buy or sell) at the 12 trade posts and 3 island posts are also unknown. HYUN's map says there are no verified ranges.
+- **Maritime goods (9):** 108 mainland stalls buy one each, but only two purchase prices have been captured. Base prices are derived from the island asking prices (0.8× base).
   - The "Golden Striped Marlin" trade good (2.04.08 patch note) may be a further sea cargo item and is not catalogued.
 - **Camp supplies:** there are no per-post ranges, and the base prices are only from a wiki item list. Their stack size after 1.16 is unknown.
 - **Royal multiplier:** 8× rests on one observation. Varnia Cheese at 1,000 suggests some variance, or a different factor at that post.
 - **Oversell price drop:** the formula and per-post threshold are not public. erikem's mod reads a per-stock threshold counter from game memory, but the formula is not documented.
 - **Post-2.04 stacks:** the 10/100 stacks may have changed with the 2.04 "stack size increased overall" note.
-- **Sea goods:** HYUN's data does not have them. crimsondb shows 12 "Trade Manager" shops each for them, but not whether those shops buy or sell.
+- **Sea goods:** HYUN's data does not have them. crimsondb's 12 shops per good are buyers.
 - **HYUN data version:** the map was last updated 2026-12-12, on 2.07.x. Ranges could change in later patches.

@@ -173,6 +173,12 @@
     "min": 538,
     "max": 998,
     "quantity": 30
+   },
+   {
+    "good": "octopusleggedCandlestick",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -229,6 +235,12 @@
     "min": 273,
     "max": 499,
     "quantity": 200
+   },
+   {
+    "good": "premiumSeaPineapples",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -285,6 +297,12 @@
     "min": 634,
     "max": 1190,
     "quantity": 20
+   },
+   {
+    "good": "redSeaweedBundle",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -463,6 +481,12 @@
     "min": 302,
     "max": 562,
     "quantity": 150
+   },
+   {
+    "good": "pearlRemembranceLamp",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -787,6 +811,12 @@
     "min": 374,
     "max": 720,
     "quantity": 30
+   },
+   {
+    "good": "octopusleggedCandlestick",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -1096,6 +1126,12 @@
     "min": 673,
     "max": 1117,
     "quantity": 200
+   },
+   {
+    "good": "redSeaweedBundle",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -1152,6 +1188,12 @@
     "min": 273,
     "max": 499,
     "quantity": 200
+   },
+   {
+    "good": "redSeaweedBundle",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -1220,6 +1262,12 @@
     "min": 403,
     "max": 749,
     "quantity": 30
+   },
+   {
+    "good": "blueCoralLamp",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -1288,6 +1336,12 @@
     "min": 883,
     "max": 1574,
     "quantity": 20
+   },
+   {
+    "good": "specialAbalone",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -1344,6 +1398,12 @@
     "min": 460,
     "max": 820,
     "quantity": 150
+   },
+   {
+    "good": "premiumMussels",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -1400,6 +1460,12 @@
     "min": 607,
     "max": 1082,
     "quantity": 50
+   },
+   {
+    "good": "redSeaweedBundle",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -1456,6 +1522,12 @@
     "min": 445,
     "max": 764,
     "quantity": 200
+   },
+   {
+    "good": "premiumSeaPineapples",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -1518,6 +1590,12 @@
     "min": 450,
     "max": 800,
     "quantity": 150
+   },
+   {
+    "good": "pearlRemembranceLamp",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -1580,6 +1658,12 @@
     "min": 158400,
     "max": 266400,
     "quantity": 1
+   },
+   {
+    "good": "premiumSeaPineapples",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -1636,6 +1720,12 @@
     "min": 436,
     "max": 818,
     "quantity": 50
+   },
+   {
+    "good": "redSeaweedBundle",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -1698,6 +1788,12 @@
     "min": 462,
     "max": 845,
     "quantity": 50
+   },
+   {
+    "good": "premiumMussels",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -1754,6 +1850,12 @@
     "min": 840,
     "max": 1536,
     "quantity": 20
+   },
+   {
+    "good": "premiumScallops",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -1810,6 +1912,12 @@
     "min": 607,
     "max": 1082,
     "quantity": 50
+   },
+   {
+    "good": "premiumScallops",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -1866,6 +1974,12 @@
     "min": 553,
     "max": 951,
     "quantity": 150
+   },
+   {
+    "good": "kelpBundle",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -1928,6 +2042,12 @@
     "min": 378,
     "max": 691,
     "quantity": 150
+   },
+   {
+    "good": "kelpBundle",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -1990,6 +2110,12 @@
     "min": 554,
     "max": 1042,
     "quantity": 60
+   },
+   {
+    "good": "specialAbalone",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -2046,6 +2172,12 @@
     "min": 257,
     "max": 484,
     "quantity": 200
+   },
+   {
+    "good": "premiumScallops",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -2102,6 +2234,12 @@
     "min": 513,
     "max": 912,
     "quantity": 150
+   },
+   {
+    "good": "blueCoralLamp",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -2170,6 +2308,12 @@
     "min": 798,
     "max": 1459,
     "quantity": 20
+   },
+   {
+    "good": "kelpBundle",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -2226,6 +2370,12 @@
     "min": 351,
     "max": 624,
     "quantity": 200
+   },
+   {
+    "good": "premiumMussels",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -2300,6 +2450,12 @@
     "min": 673,
     "max": 1117,
     "quantity": 150
+   },
+   {
+    "good": "pearlRemembranceLamp",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -2356,6 +2512,12 @@
     "min": 1208,
     "max": 2143,
     "quantity": 30
+   },
+   {
+    "good": "kelpBundle",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -2412,6 +2574,12 @@
     "min": 389,
     "max": 734,
     "quantity": 150
+   },
+   {
+    "good": "octopusleggedCandlestick",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -2474,6 +2642,12 @@
     "min": 487,
     "max": 905,
     "quantity": 30
+   },
+   {
+    "good": "premiumSeaPineapples",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -2530,6 +2704,12 @@
     "min": 607,
     "max": 1082,
     "quantity": 50
+   },
+   {
+    "good": "octopusleggedCandlestick",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -2586,6 +2766,12 @@
     "min": 273,
     "max": 499,
     "quantity": 200
+   },
+   {
+    "good": "premiumMussels",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -2642,6 +2828,12 @@
     "min": 382,
     "max": 677,
     "quantity": 250
+   },
+   {
+    "good": "specialAbalone",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -2871,6 +3063,36 @@
     "min": 218,
     "max": 406,
     "quantity": 1000
+   },
+   {
+    "good": "ceramic",
+    "min": null,
+    "max": null,
+    "quantity": null
+   },
+   {
+    "good": "chainmail",
+    "min": null,
+    "max": null,
+    "quantity": null
+   },
+   {
+    "good": "gunpowder",
+    "min": null,
+    "max": null,
+    "quantity": null
+   },
+   {
+    "good": "horseshoe",
+    "min": null,
+    "max": null,
+    "quantity": null
+   },
+   {
+    "good": "ginseng",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -2963,6 +3185,12 @@
     "min": 42240,
     "max": 71040,
     "quantity": 3
+   },
+   {
+    "good": "brimstone",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -3536,6 +3764,12 @@
     "min": 672,
     "max": 1229,
     "quantity": 20
+   },
+   {
+    "good": "specialAbalone",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -3592,6 +3826,12 @@
     "min": 1060,
     "max": 1823,
     "quantity": 20
+   },
+   {
+    "good": "premiumScallops",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -3648,6 +3888,12 @@
     "min": 218,
     "max": 406,
     "quantity": 200
+   },
+   {
+    "good": "kelpBundle",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -3817,6 +4063,12 @@
     "min": 399,
     "max": 730,
     "quantity": 150
+   },
+   {
+    "good": "blueCoralLamp",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -3999,6 +4251,12 @@
     "max": 72,
     "quantity": 200,
     "suspect": true
+   },
+   {
+    "good": "premiumSeaPineapples",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -4275,6 +4533,12 @@
     "min": 864,
     "max": 1536,
     "quantity": 30
+   },
+   {
+    "good": "octopusleggedCandlestick",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -4682,6 +4946,12 @@
     "min": 609,
     "max": 1114,
     "quantity": 30
+   },
+   {
+    "good": "premiumMussels",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -4744,6 +5014,12 @@
     "min": 605,
     "max": 1094,
     "quantity": 30
+   },
+   {
+    "good": "blueCoralLamp",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -4806,6 +5082,12 @@
     "min": 609,
     "max": 1114,
     "quantity": 30
+   },
+   {
+    "good": "specialAbalone",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -4856,6 +5138,12 @@
     "min": 281,
     "max": 530,
     "quantity": 200
+   },
+   {
+    "good": "pearlRemembranceLamp",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -5088,6 +5376,24 @@
     "min": 850,
     "max": 1411,
     "quantity": 150
+   },
+   {
+    "good": "gun",
+    "min": null,
+    "max": null,
+    "quantity": null
+   },
+   {
+    "good": "ivory",
+    "min": null,
+    "max": null,
+    "quantity": null
+   },
+   {
+    "good": "wine",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -5224,6 +5530,12 @@
     "min": 462,
     "max": 845,
     "quantity": 50
+   },
+   {
+    "good": "pearlRemembranceLamp",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -5286,6 +5598,12 @@
     "min": 486,
     "max": 864,
     "quantity": 150
+   },
+   {
+    "good": "octopusleggedCandlestick",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -5348,6 +5666,12 @@
     "min": 319,
     "max": 593,
     "quantity": 150
+   },
+   {
+    "good": "premiumScallops",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -5699,6 +6023,12 @@
     "min": 781,
     "max": 1414,
     "quantity": 20
+   },
+   {
+    "good": "blueCoralLamp",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -5755,6 +6085,12 @@
     "min": 691,
     "max": 1306,
     "quantity": 20
+   },
+   {
+    "good": "premiumSeaPineapples",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -5885,6 +6221,12 @@
     "min": 81600,
     "max": 129600,
     "quantity": 1
+   },
+   {
+    "good": "redSeaweedBundle",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -5941,6 +6283,12 @@
     "min": 538,
     "max": 998,
     "quantity": 20
+   },
+   {
+    "good": "blueCoralLamp",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -6003,6 +6351,12 @@
     "min": 319,
     "max": 593,
     "quantity": 150
+   },
+   {
+    "good": "pearlRemembranceLamp",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -6065,6 +6419,12 @@
     "min": 462,
     "max": 845,
     "quantity": 50
+   },
+   {
+    "good": "pearlRemembranceLamp",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -6121,6 +6481,12 @@
     "min": 382,
     "max": 677,
     "quantity": 250
+   },
+   {
+    "good": "specialAbalone",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -6177,6 +6543,12 @@
     "min": 781,
     "max": 1414,
     "quantity": 20
+   },
+   {
+    "good": "premiumSeaPineapples",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -6364,6 +6736,12 @@
     "min": 538,
     "max": 998,
     "quantity": 20
+   },
+   {
+    "good": "premiumMussels",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -6414,6 +6792,12 @@
     "min": 850,
     "max": 1411,
     "quantity": 30
+   },
+   {
+    "good": "blueCoralLamp",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -6533,6 +6917,12 @@
     "min": 343,
     "max": 660,
     "quantity": 200
+   },
+   {
+    "good": "premiumMussels",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -6657,6 +7047,12 @@
     "min": 850,
     "max": 1411,
     "quantity": 30
+   },
+   {
+    "good": "octopusleggedCandlestick",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -6719,6 +7115,12 @@
     "min": 399,
     "max": 730,
     "quantity": 150
+   },
+   {
+    "good": "redSeaweedBundle",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -6927,6 +7329,12 @@
     "min": 1037,
     "max": 1757,
     "quantity": 30
+   },
+   {
+    "good": "octopusleggedCandlestick",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -6990,6 +7398,12 @@
     "min": 281,
     "max": 530,
     "quantity": 200
+   },
+   {
+    "good": "redSeaweedBundle",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -7052,6 +7466,12 @@
     "min": 382,
     "max": 677,
     "quantity": 250
+   },
+   {
+    "good": "premiumScallops",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -7343,6 +7763,12 @@
     "min": 399,
     "max": 722,
     "quantity": 150
+   },
+   {
+    "good": "kelpBundle",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -7417,6 +7843,12 @@
     "min": 965,
     "max": 1670,
     "quantity": 30
+   },
+   {
+    "good": "redSeaweedBundle",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -7467,6 +7899,12 @@
     "min": 281,
     "max": 530,
     "quantity": 200
+   },
+   {
+    "good": "premiumSeaPineapples",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -7517,6 +7955,12 @@
     "min": 281,
     "max": 530,
     "quantity": 200
+   },
+   {
+    "good": "kelpBundle",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -7573,6 +8017,12 @@
     "min": 965,
     "max": 1670,
     "quantity": 30
+   },
+   {
+    "good": "blueCoralLamp",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -7629,6 +8079,12 @@
     "min": 594,
     "max": 1056,
     "quantity": 50
+   },
+   {
+    "good": "premiumSeaPineapples",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -7685,6 +8141,12 @@
     "min": 965,
     "max": 1670,
     "quantity": 30
+   },
+   {
+    "good": "specialAbalone",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -7747,6 +8209,12 @@
     "min": 218,
     "max": 406,
     "quantity": 200
+   },
+   {
+    "good": "redSeaweedBundle",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -7803,6 +8271,12 @@
     "min": 779,
     "max": 1294,
     "quantity": 50
+   },
+   {
+    "good": "kelpBundle",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -7833,6 +8307,27 @@
     "min": 446,
     "max": 706,
     "quantity": 28
+   },
+   {
+    "good": "ceramic",
+    "min": 114,
+    "max": 114,
+    "quantity": 4200,
+    "observed": true
+   },
+   {
+    "good": "ginseng",
+    "min": 253,
+    "max": 253,
+    "quantity": 3600,
+    "observed": true
+   },
+   {
+    "good": "horseshoe",
+    "min": 166,
+    "max": 166,
+    "quantity": 3000,
+    "observed": true
    }
   ],
   "buys": [
@@ -7853,6 +8348,13 @@
     "min": 460,
     "max": 820,
     "quantity": 150
+   },
+   {
+    "good": "premiumMussels",
+    "min": 6281,
+    "max": 6281,
+    "quantity": 64,
+    "observed": true
    }
   ],
   "royalRequests": []
@@ -7915,6 +8417,12 @@
     "min": 883,
     "max": 1574,
     "quantity": 20
+   },
+   {
+    "good": "kelpBundle",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -7983,6 +8491,12 @@
     "min": 370,
     "max": 686,
     "quantity": 50
+   },
+   {
+    "good": "premiumScallops",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -8045,6 +8559,12 @@
     "min": 1037,
     "max": 1757,
     "quantity": 30
+   },
+   {
+    "good": "specialAbalone",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -8101,6 +8621,12 @@
     "min": 218,
     "max": 406,
     "quantity": 200
+   },
+   {
+    "good": "blueCoralLamp",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -8151,6 +8677,12 @@
     "min": 672,
     "max": 1229,
     "quantity": 20
+   },
+   {
+    "good": "specialAbalone",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -8219,6 +8751,12 @@
     "min": 376,
     "max": 707,
     "quantity": 150
+   },
+   {
+    "good": "premiumMussels",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -8275,6 +8813,12 @@
     "min": 634,
     "max": 1190,
     "quantity": 20
+   },
+   {
+    "good": "premiumScallops",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -8325,6 +8869,12 @@
     "min": 475,
     "max": 898,
     "quantity": 50
+   },
+   {
+    "good": "blueCoralLamp",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -8381,6 +8931,12 @@
     "min": 399,
     "max": 730,
     "quantity": 150
+   },
+   {
+    "good": "pearlRemembranceLamp",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -8449,6 +9005,12 @@
     "min": 370,
     "max": 686,
     "quantity": 50
+   },
+   {
+    "good": "pearlRemembranceLamp",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -8517,6 +9079,12 @@
     "min": 370,
     "max": 686,
     "quantity": 50
+   },
+   {
+    "good": "kelpBundle",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -8579,6 +9147,12 @@
     "min": 272,
     "max": 504,
     "quantity": 150
+   },
+   {
+    "good": "octopusleggedCandlestick",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -8641,6 +9215,12 @@
     "min": 487,
     "max": 905,
     "quantity": 200
+   },
+   {
+    "good": "octopusleggedCandlestick",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -8697,6 +9277,12 @@
     "min": 399,
     "max": 730,
     "quantity": 150
+   },
+   {
+    "good": "premiumMussels",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -8765,6 +9351,12 @@
     "min": 376,
     "max": 707,
     "quantity": 150
+   },
+   {
+    "good": "premiumScallops",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -8815,6 +9407,12 @@
     "min": 475,
     "max": 898,
     "quantity": 50
+   },
+   {
+    "good": "pearlRemembranceLamp",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -8871,6 +9469,12 @@
     "min": 626,
     "max": 1183,
     "quantity": 40
+   },
+   {
+    "good": "premiumSeaPineapples",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -8927,6 +9531,12 @@
     "min": 78336,
     "max": 124416,
     "quantity": 1
+   },
+   {
+    "good": "specialAbalone",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -8948,24 +9558,21 @@
   "sells": [
    {
     "good": "blueCoralLamp",
-    "min": 18386,
-    "max": 18386,
-    "quantity": 11,
-    "observed": true
+    "min": 12790,
+    "max": 19185,
+    "quantity": 11
    },
    {
     "good": "octopusleggedCandlestick",
-    "min": 12606,
-    "max": 12606,
-    "quantity": 17,
-    "observed": true
+    "min": 10397,
+    "max": 15596,
+    "quantity": 17
    },
    {
     "good": "pearlRemembranceLamp",
-    "min": 41190,
-    "max": 41190,
-    "quantity": 8,
-    "observed": true
+    "min": 31992,
+    "max": 47988,
+    "quantity": 8
    }
   ],
   "buys": [
@@ -9025,24 +9632,21 @@
   "sells": [
    {
     "good": "premiumMussels",
-    "min": 1866,
-    "max": 1866,
-    "quantity": 70,
-    "observed": true
+    "min": 1321,
+    "max": 1982,
+    "quantity": 70
    },
    {
     "good": "premiumScallops",
-    "min": 2352,
-    "max": 2352,
-    "quantity": 160,
-    "observed": true
+    "min": 1622,
+    "max": 2433,
+    "quantity": 160
    },
    {
     "good": "premiumSeaPineapples",
-    "min": 2033,
-    "max": 2033,
-    "quantity": 130,
-    "observed": true
+    "min": 1594,
+    "max": 2391,
+    "quantity": 130
    }
   ],
   "buys": [
@@ -9073,6 +9677,18 @@
     "max": 1788,
     "quantity": 200,
     "observed": true
+   },
+   {
+    "good": "compass",
+    "min": null,
+    "max": null,
+    "quantity": null
+   },
+   {
+    "good": "whiteDeerHide",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": [],
@@ -9095,24 +9711,21 @@
   "sells": [
    {
     "good": "kelpBundle",
-    "min": 2186,
-    "max": 2186,
-    "quantity": 160,
-    "observed": true
+    "min": 1521,
+    "max": 2282,
+    "quantity": 160
    },
    {
     "good": "redSeaweedBundle",
-    "min": 1514,
-    "max": 1514,
-    "quantity": 160,
-    "observed": true
+    "min": 1289,
+    "max": 1934,
+    "quantity": 160
    },
    {
     "good": "specialAbalone",
-    "min": 3398,
-    "max": 3398,
-    "quantity": 40,
-    "observed": true
+    "min": 3161,
+    "max": 4742,
+    "quantity": 40
    }
   ],
   "buys": [
@@ -9305,6 +9918,12 @@
     "min": 86400,
     "max": 122400,
     "quantity": 3
+   },
+   {
+    "good": "premiumScallops",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -9367,6 +9986,12 @@
     "min": 616,
     "max": 1058,
     "quantity": 150
+   },
+   {
+    "good": "premiumMussels",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -9423,6 +10048,12 @@
     "min": 382,
     "max": 677,
     "quantity": 200
+   },
+   {
+    "good": "kelpBundle",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -9479,6 +10110,12 @@
     "min": 752,
     "max": 1294,
     "quantity": 50
+   },
+   {
+    "good": "premiumScallops",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -9535,6 +10172,12 @@
     "min": 343,
     "max": 660,
     "quantity": 50
+   },
+   {
+    "good": "octopusleggedCandlestick",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -9597,6 +10240,12 @@
     "min": 634,
     "max": 1190,
     "quantity": 20
+   },
+   {
+    "good": "pearlRemembranceLamp",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -9647,6 +10296,13 @@
     "min": 349,
     "max": 660,
     "quantity": 150
+   },
+   {
+    "good": "pearlRemembranceLamp",
+    "min": 667513,
+    "max": 667513,
+    "quantity": 5,
+    "observed": true
    }
   ],
   "royalRequests": []
@@ -9703,6 +10359,12 @@
     "min": 320,
     "max": 601,
     "quantity": 30
+   },
+   {
+    "good": "premiumSeaPineapples",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -9765,6 +10427,12 @@
     "min": 450,
     "max": 800,
     "quantity": 150
+   },
+   {
+    "good": "blueCoralLamp",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -9815,6 +10483,12 @@
     "min": 513,
     "max": 912,
     "quantity": 150
+   },
+   {
+    "good": "premiumSeaPineapples",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -9865,6 +10539,12 @@
     "min": 810,
     "max": 1296,
     "quantity": 150
+   },
+   {
+    "good": "specialAbalone",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -9921,6 +10601,12 @@
     "min": 168960,
     "max": 284160,
     "quantity": 1
+   },
+   {
+    "good": "blueCoralLamp",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -9971,6 +10657,12 @@
     "min": 359,
     "max": 640,
     "quantity": 200
+   },
+   {
+    "good": "kelpBundle",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -10039,6 +10731,12 @@
     "min": 1608,
     "max": 2784,
     "quantity": 20
+   },
+   {
+    "good": "specialAbalone",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -10089,6 +10787,12 @@
     "min": 273,
     "max": 499,
     "quantity": 200
+   },
+   {
+    "good": "octopusleggedCandlestick",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -10139,6 +10843,12 @@
     "min": 359,
     "max": 640,
     "quantity": 200
+   },
+   {
+    "good": "redSeaweedBundle",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -10201,6 +10911,12 @@
     "min": 479,
     "max": 866,
     "quantity": 150
+   },
+   {
+    "good": "premiumMussels",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -10257,6 +10973,12 @@
     "min": 203,
     "max": 390,
     "quantity": 200
+   },
+   {
+    "good": "premiumScallops",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []
@@ -10325,6 +11047,12 @@
     "min": 103488,
     "max": 174048,
     "quantity": 1
+   },
+   {
+    "good": "redSeaweedBundle",
+    "min": null,
+    "max": null,
+    "quantity": null
    }
   ],
   "royalRequests": []

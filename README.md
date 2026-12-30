@@ -1,6 +1,6 @@
 # Crimson Trader
 
-A wagon-trading planner for **Crimson Desert**. It shows every trading location on the map of Pywel, traces
+A wagon-trading planner for **Crimson Desert**. It shows every trading location on the map of Pywel and the Great Ocean, traces
 road routes and distances between them, lists what each trader buys and sells with its price range, and
 plans the most profitable run from your wagon's starting point.
 
@@ -13,6 +13,7 @@ pnpm dev
 
 - **153 trading locations**: the 4 royal trading posts, the guild trade managers, the camp-supply posts, the
   1.16 trading stalls, and the 3 island posts. Stalls can be hidden from the map.
+- **Great Ocean**: the map covers the _Charting the Unknown_ DLC area and labels 17 islands. It opens on the mainland; the globe button shows everything.
 - **11 Wagon Masters** are the only starts in Plan and Route. Select a horse pin or use the shared selector. Travel to the first purchase counts towards the run. Older trader starts fall back to Hernand.
 - **Road routes**: estimated routes follow roads traced from zoom 16 map tiles. Distances are in game-world
   kilometres. Routes that leave the roads are flagged as off-road.
@@ -45,7 +46,16 @@ Sources:
 - Road routes: traced from MapGenie's world-map tiles (see the pipeline notes in `build_road_network.py`).
 - Goods names, tiers and patch history: `research/goods.md`, and trader notes in `research/traders.md`.
 
-The 55 regular and high-value goods have buy and sell ranges. The nine maritime goods have observed purchase prices only, including [Ludic’s stock at Xamaca](https://www.youtube.com/watch?v=YRQ6SPbV9i0). The four camp goods have no verified bounds. Island posts appear in search and the catalogue only, outside the mainland road graph.
+The 55 regular and high-value goods have buy and sell ranges. The four camp goods have no verified bounds. Island posts are on the map but outside the mainland road graph, so they are never part of a wagon run.
+
+### Sea goods
+
+`scripts/data/raw/dlcTradeListings.json` holds what the HYUN export lacks:
+
+- **Mainland buyers**: 108 of the 133 stalls each buy one of the nine maritime goods (12 stalls per good), from [crimsondb.gg](https://crimsondb.gg/shops). Its "Items for Sale" are what a trader buys from you: the land goods match HYUN's purchase lists. Page `trade-manager-78NN` is HYUN store `NN`. Two November 2026 captures (Vellua and store 118) show the listed sea good. Two others (Fort Manub and Izvatu Fortress) do not, so a stall may need DLC progress first.
+- **Mainland prices** are unpublished. These goods show "No price yet", apart from the two captures, and the planner ignores them until you enter a price.
+- **Island asking prices** start at the value listed by [TH.GL](https://crimsondesert.th.gl/db/vendors). The upper bound is inferred from the 0.8–1.2× base spread of every other high-value sale. The captured prices all fall inside it. Island purchase prices are single captures.
+- **Other changes**: Vellua also sells Ceramic, Red Ginseng and Horseshoe. Three guild managers and Satyros buy extra land goods with no published price. crimsondb.gg lists seven more land purchases at Vellua that a capture does not show, so they are left out.
 
 Prices move every refresh, so treat the ranges as bounds and the planner's `~` prices as estimates. Check the live
 price at the trader before you buy.

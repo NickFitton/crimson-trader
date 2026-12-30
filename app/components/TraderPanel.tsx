@@ -34,7 +34,7 @@ import {
 } from "../data/traders";
 import { asGoodsKey } from "../lib/planner";
 import { getRoute } from "../lib/routing";
-import { formatDistance, formatTravelTime, KindDot, PriceHint } from "./common";
+import { formatDistance, formatLinePrice, formatTravelTime, KindDot, PriceHint } from "./common";
 
 const parseNumber = (value: string): number | null => {
   if (!value.trim()) {
@@ -141,12 +141,16 @@ export const TraderPanel = ({
           </span>
         </button>
       ) : (
-        <p className="text-xs text-muted-foreground">No connected wagon route found on the map.</p>
+        <p className="text-xs text-muted-foreground">
+          {trader.kind === "island"
+            ? "Reached by ship. Island posts are not part of wagon runs."
+            : "No connected wagon route found on the map."}
+        </p>
       )}
 
       <GameDataLines
         title={
-          trader.kind === "island"
+          trader.sells[0]?.observed
             ? "Sells to you · observed prices"
             : "Sells to you · game-data ranges"
         }
@@ -444,16 +448,16 @@ const GameDataLines = ({
                   ? "This range is far below base price and conflicts with in-game captures; check the live price."
                   : line.observed
                     ? "Captured in game, not a game-data range"
-                    : undefined
+                    : line.min === null
+                      ? "Listed as bought here, but no price has been published. Enter the live price."
+                      : undefined
               }
             >
-              {line.min === line.max
-                ? line.min.toLocaleString()
-                : `${line.min.toLocaleString()}–${line.max.toLocaleString()}`}
+              {formatLinePrice(line)}
               {line.suspect ? " ?" : ""}
             </span>
             <span className="text-right text-muted-foreground tabular-nums">
-              {line.quantity ?? "∞"}
+              {line.quantity ?? (line.min === null ? "—" : "∞")}
             </span>
             <Button
               variant="ghost"
